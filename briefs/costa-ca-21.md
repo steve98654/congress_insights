@@ -1,6 +1,6 @@
 # Rep. Jim Costa (D-CA-21)
 
-Representative for CA-21 · 21.8 years in the House · Problem Solvers Caucus member
+Representative for CA-21 · 21.9 years in the House · Problem Solvers Caucus member
 
 **Priority tier A** · leverage score 63 (rank 171 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
 
@@ -34,7 +34,7 @@ Representative for CA-21 · 21.8 years in the House · Problem Solvers Caucus me
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 - 24 of your CA colleagues are on it: Ami Bera, Nanette Diaz Barragán, Judy Chu and others.
 
 **H.R. 3289, Fiscal Commission Act: Stabilize the national debt**
@@ -70,4 +70,4 @@ Representative for CA-21 · 21.8 years in the House · Problem Solvers Caucus me
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

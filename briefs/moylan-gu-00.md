@@ -1,6 +1,6 @@
 # Del. James C. Moylan (R-GU-00)
 
-Representative for GU-00 · 3.8 years in the House · Problem Solvers Caucus member
+Representative for GU-00 · 3.9 years in the House · Problem Solvers Caucus member
 
 **Priority tier A** · leverage score 67 (rank 100 of 439 in the House) · supports 2 of 20 caucus bills in their chamber
 
@@ -11,7 +11,7 @@ Representative for GU-00 · 3.8 years in the House · Problem Solvers Caucus mem
 1. **Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Education and Workforce, where you sit.** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 73_  
    Committee cosponsors decide whether a bill gets marked up. It has 49 sponsors and cosponsors (2 R, 47 D, 9 PSC).
 2. **Cosponsor H.R. 1464 (MODERN WIC Act). It is waiting in Education and Workforce, where you sit.** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 73_  
-   Committee cosponsors decide whether a bill gets marked up. It has 81 sponsors and cosponsors (10 R, 71 D, 16 PSC).
+   Committee cosponsors decide whether a bill gets marked up. It has 82 sponsors and cosponsors (10 R, 72 D, 16 PSC).
 3. **Press leadership to bring H.R. 3514 (Improving Seniors' Timely Access to Care Act) to the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 60_  
    You cosponsor it and it has cleared committee (committee vote 42-0).
 4. **Bring a cross-party colleague onto H.R. 2048: Rep. Wesley Bell (D-MO-01) is the closest fit.** _Protect access to care · [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048) · priority 30_  
@@ -25,11 +25,11 @@ Representative for GU-00 · 3.8 years in the House · Problem Solvers Caucus mem
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 
 **H.R. 3514, Improving Seniors' Timely Access to Care Act: Protect access to care**
 - Modernizes Medicare Advantage prior authorization so seniors are not delayed.
-- 309 members back it: 138 Republicans and 168 Democrats, including 39 Problem Solvers.
+- 313 members back it: 139 Republicans and 171 Democrats, including 39 Problem Solvers.
 - Your record: cosponsor.
 
 ## Position on each goal
@@ -60,4 +60,4 @@ Representative for GU-00 · 3.8 years in the House · Problem Solvers Caucus mem
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

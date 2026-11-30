@@ -15,7 +15,7 @@ Representative for NJ-01 · 12 years in the House · Problem Solvers Caucus Nati
 3. **Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Education and Workforce, where you sit.** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 73_  
    Committee cosponsors decide whether a bill gets marked up. It has 49 sponsors and cosponsors (2 R, 47 D, 9 PSC).
 4. **Cosponsor H.R. 1464 (MODERN WIC Act). It is waiting in Education and Workforce, where you sit.** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 73_  
-   Committee cosponsors decide whether a bill gets marked up. It has 81 sponsors and cosponsors (10 R, 71 D, 16 PSC).
+   Committee cosponsors decide whether a bill gets marked up. It has 82 sponsors and cosponsors (10 R, 72 D, 16 PSC).
 5. **Cosponsor H.R. 2036 (Credit for Caring Act).** _Cut costs for caregivers and young families · [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036) · priority 63_  
    It is PSC-endorsed and you are a caucus member. 6 of your state colleagues are already cosponsoring: Rep. Herbert C. Conaway, Jr. (D-NJ-03), Rep. Josh Gottheimer (D-NJ-05), Rep. Thomas H. Kean, Jr. (R-NJ-07), 3 more.
 6. **Cosponsor H.R. 3562 (DEFIANCE Act).** _Make AI safe and protect deepfake victims · [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562) · priority 63_  
@@ -40,7 +40,7 @@ Representative for NJ-01 · 12 years in the House · Problem Solvers Caucus Nati
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 - 2 of your NJ colleagues are on it: LaMonica McIver, Nellie Pou.
 
 ## Position on each goal
@@ -71,4 +71,4 @@ Representative for NJ-01 · 12 years in the House · Problem Solvers Caucus Nati
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

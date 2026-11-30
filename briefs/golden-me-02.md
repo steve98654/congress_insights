@@ -1,8 +1,8 @@
 # Rep. Jared F. Golden (D-ME-02)
 
-Representative for ME-02 · 7.8 years in the House · Problem Solvers Caucus member · Leaving Congress in January (retiring)
+Representative for ME-02 · 7.9 years in the House · Problem Solvers Caucus member · Leaving Congress in January (retiring)
 
-**Priority tier A** · leverage score 56 (rank 283 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 56 (rank 285 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
 **Committees:** Armed Services; Natural Resources
 
@@ -23,7 +23,7 @@ Representative for ME-02 · 7.8 years in the House · Problem Solvers Caucus mem
 7. **Cosponsor H.R. 3694 (VALID Act).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 45_  
    It is PSC-endorsed and you are a caucus member. It has 95 sponsors and cosponsors (37 R, 58 D, 20 PSC).
 8. **Cosponsor H.R. 1464 (MODERN WIC Act).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 45_  
-   It is PSC-endorsed and you are a caucus member. It has 81 sponsors and cosponsors (10 R, 71 D, 16 PSC).
+   It is PSC-endorsed and you are a caucus member. It has 82 sponsors and cosponsors (10 R, 72 D, 16 PSC).
 
 ## Talking points
 
@@ -36,7 +36,7 @@ Representative for ME-02 · 7.8 years in the House · Problem Solvers Caucus mem
 
 **H.R. 3514, Improving Seniors' Timely Access to Care Act: Protect access to care**
 - Modernizes Medicare Advantage prior authorization so seniors are not delayed.
-- 309 members back it: 138 Republicans and 168 Democrats, including 39 Problem Solvers.
+- 313 members back it: 139 Republicans and 171 Democrats, including 39 Problem Solvers.
 - 1 of your ME colleagues is on it: Chellie Pingree.
 
 **H.R. 2036, Credit for Caring Act: Cut costs for caregivers and young families**
@@ -72,4 +72,4 @@ Representative for ME-02 · 7.8 years in the House · Problem Solvers Caucus mem
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

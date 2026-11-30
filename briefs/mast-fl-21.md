@@ -1,6 +1,6 @@
 # Rep. Brian J. Mast (R-FL-21)
 
-Representative for FL-21 · 9.8 years in the House
+Representative for FL-21 · 9.9 years in the House
 
 **Priority tier B** · leverage score 58 (rank 237 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
@@ -19,7 +19,7 @@ Representative for FL-21 · 9.8 years in the House
 5. **Cosponsor H.R. 5269 (RESULTS Act).** _Protect access to care · [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269) · priority 48_  
    11 of your state colleagues are already cosponsoring: Rep. Gus M. Bilirakis (R-FL-12), Rep. Aaron Bean (R-FL-04), Rep. Kat Cammack (R-FL-03), 8 more.
 6. **Cosponsor H.R. 3562 (DEFIANCE Act).** _Make AI safe and protect deepfake victims · [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562) · priority 48_  
-   7 of your state colleagues are already cosponsoring: Rep. Vern Buchanan (R-FL-16), Rep. Kat Cammack (R-FL-03), Rep. Anna Paulina Luna (R-FL-13), 4 more.
+   8 of your state colleagues are already cosponsoring: Rep. Vern Buchanan (R-FL-16), Rep. Kat Cammack (R-FL-03), Rep. Anna Paulina Luna (R-FL-13), 5 more.
 7. **Cosponsor H.R. 3514 (Improving Seniors' Timely Access to Care Act) before it reaches the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 45_  
    It cleared committee (committee vote 42-0). 20 of your state colleagues are on it: Rep. Gus M. Bilirakis (R-FL-12), Rep. Aaron Bean (R-FL-04), Rep. Kat Cammack (R-FL-03), 17 more.
 8. **Cosponsor H.R. 3289 (Fiscal Commission Act).** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 42_  
@@ -69,4 +69,4 @@ Representative for FL-21 · 9.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

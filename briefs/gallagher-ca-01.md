@@ -1,6 +1,6 @@
 # Rep. James Gallagher (R-CA-01)
 
-Representative for CA-01 · 0.4 years in the House
+Representative for CA-01 · 0.5 years in the House
 
 **Priority tier B** · leverage score 58 (rank 220 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
 
@@ -23,7 +23,7 @@ Representative for CA-01 · 0.4 years in the House
 7. **Cosponsor H.R. 5269 (RESULTS Act).** _Protect access to care · [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269) · priority 48_  
    15 of your state colleagues are already cosponsoring: Rep. Julia Brownley (D-CA-26), Rep. Ami Bera (D-CA-06), Rep. Nanette Diaz Barragán (D-CA-44), 12 more.
 8. **Cosponsor H.R. 2048 (Metastatic Breast Cancer Access to Care Act).** _Protect access to care · [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048) · priority 48_  
-   45 of your state colleagues are already cosponsoring: Rep. Pete Aguilar (D-CA-33), Rep. Julia Brownley (D-CA-26), Rep. Ami Bera (D-CA-06), 42 more.
+   46 of your state colleagues are already cosponsoring: Rep. Pete Aguilar (D-CA-33), Rep. Julia Brownley (D-CA-26), Rep. Ami Bera (D-CA-06), 43 more.
 
 ## Talking points
 
@@ -70,4 +70,4 @@ Representative for CA-01 · 0.4 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

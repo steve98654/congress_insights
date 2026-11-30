@@ -1,8 +1,8 @@
 # Rep. Chuck Edwards (R-NC-11)
 
-Representative for NC-11 · 3.8 years in the House · Leaving Congress in January (retiring: Withdrew Aug 5, 2026 after winning the primary)
+Representative for NC-11 · 3.9 years in the House · Leaving Congress in January (retiring: Withdrew Aug 5, 2026 after winning the primary)
 
-**Priority tier B** · leverage score 60 (rank 211 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 60 (rank 212 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
 
 **Committees:** Appropriations; Budget
 
@@ -39,7 +39,7 @@ Representative for NC-11 · 3.8 years in the House · Leaving Congress in Januar
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 - 3 of your NC colleagues are on it: Alma S. Adams, Valerie P. Foushee, Deborah K. Ross.
 
 ## Position on each goal
@@ -70,4 +70,4 @@ Representative for NC-11 · 3.8 years in the House · Leaving Congress in Januar
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

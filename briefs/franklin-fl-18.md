@@ -1,6 +1,6 @@
 # Rep. Scott Franklin (R-FL-18)
 
-Representative for FL-18 · 5.8 years in the House
+Representative for FL-18 · 5.9 years in the House
 
 **Priority tier B** · leverage score 58 (rank 235 of 439 in the House) · supports 2 of 20 caucus bills in their chamber
 
@@ -21,7 +21,7 @@ Representative for FL-18 · 5.8 years in the House
 6. **Cosponsor H.R. 2048 (Metastatic Breast Cancer Access to Care Act).** _Protect access to care · [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048) · priority 48_  
    15 of your state colleagues are already cosponsoring: Rep. Vern Buchanan (R-FL-16), Rep. Kathy Castor (D-FL-14), Rep. Neal P. Dunn (R-FL-02), 12 more.
 7. **Cosponsor H.R. 3562 (DEFIANCE Act).** _Make AI safe and protect deepfake victims · [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562) · priority 48_  
-   7 of your state colleagues are already cosponsoring: Rep. Vern Buchanan (R-FL-16), Rep. Kat Cammack (R-FL-03), Rep. Anna Paulina Luna (R-FL-13), 4 more.
+   8 of your state colleagues are already cosponsoring: Rep. Vern Buchanan (R-FL-16), Rep. Kat Cammack (R-FL-03), Rep. Anna Paulina Luna (R-FL-13), 5 more.
 8. **Press leadership to bring H.R. 3514 (Improving Seniors' Timely Access to Care Act) to the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 45_  
    You cosponsor it and it has cleared committee (committee vote 42-0).
 
@@ -38,7 +38,7 @@ Representative for FL-18 · 5.8 years in the House
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 - 3 of your FL colleagues are on it: Maxwell Frost, Maria Elvira Salazar, Frederica S. Wilson.
 
 ## Position on each goal
@@ -69,4 +69,4 @@ Representative for FL-18 · 5.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

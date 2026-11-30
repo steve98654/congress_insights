@@ -1,8 +1,8 @@
 # Sen. Mitch McConnell (R-KY)
 
-Senator for KY · 41.8 years in the Senate · Leaving Congress in January (retiring: Announced Feb 20, 2025)
+Senator for KY · 41.9 years in the Senate · Leaving Congress in January (retiring: Announced Feb 20, 2025)
 
-**Priority tier A** · leverage score 48 (rank 92 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 48 (rank 93 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Joint Committee of Congress on the Library (Vice Chairman); Joint Committee on Printing (Chairman); Agriculture, Nutrition, and Forestry; Appropriations; Rules and Administration (Chairman)
 
@@ -19,7 +19,7 @@ Senator for KY · 41.8 years in the Senate · Leaving Congress in January (retir
 5. **Introduce a Senate companion to H.R. 10380 (Independent Commissions Act) with Sen. Amy Klobuchar (D-MN).** _End partisan gerrymandering · [H.R. 10380](https://www.congress.gov/bill/119th-congress/house-bill/10380) · priority 33_  
    There is no Senate version yet, and you sit on Rules and Administration (likely committee of jurisdiction). The House bill is in committee with 8 sponsors and cosponsors (4 R, 4 D, 8 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
 6. **Introduce a Senate companion to H.R. 1464 (MODERN WIC Act) with Sen. Amy Klobuchar (D-MN).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 24_  
-   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 81 sponsors and cosponsors (10 R, 71 D, 16 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
+   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 82 sponsors and cosponsors (10 R, 72 D, 16 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
 
 ## Talking points
 
@@ -59,8 +59,8 @@ Senator for KY · 41.8 years in the Senate · Leaving Congress in January (retir
 ## Cross-party partners
 
 - [Sen. Amy Klobuchar (D-MN)](klobuchar-mn.md): shared committees: Joint Committee of Congress on the Library, Agriculture, Nutrition, and Forestry, Rules and Administration
-- [Sen. Jeff Merkley (D-OR)](merkley-or.md): shared committees: Joint Committee on Printing, Appropriations, Rules and Administration
 - [Sen. Alex Padilla (D-CA)](padilla-ca.md): shared committees: Joint Committee of Congress on the Library, Joint Committee on Printing, Rules and Administration
+- [Sen. Jeff Merkley (D-OR)](merkley-or.md): shared committees: Joint Committee on Printing, Appropriations, Rules and Administration
 
 ## Sources
 
@@ -68,4 +68,4 @@ Senator for KY · 41.8 years in the Senate · Leaving Congress in January (retir
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

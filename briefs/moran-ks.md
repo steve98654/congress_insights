@@ -1,8 +1,8 @@
 # Sen. Jerry Moran (R-KS)
 
-Senator for KS · 15.8 years in the Senate
+Senator for KS · 15.9 years in the Senate
 
-**Priority tier A** · leverage score 60 (rank 49 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 60 (rank 50 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Agriculture, Nutrition, and Forestry; Appropriations; Commerce, Science, and Transportation; Indian Affairs; Veterans' Affairs (Chairman); Intelligence
 
@@ -17,7 +17,7 @@ Senator for KS · 15.8 years in the Senate
 4. **Introduce a Senate companion to H.R. 8870 (BUILD America 250 Act) with Sen. Ben Ray Luján (D-NM).** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 50_  
    There is no Senate version yet, and you sit on Commerce, Science, and Transportation (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 6 sponsors and cosponsors (4 R, 2 D, 0 PSC).
 5. **Introduce a Senate companion to H.R. 1464 (MODERN WIC Act) with Sen. Ben Ray Luján (D-NM).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 40_  
-   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 81 sponsors and cosponsors (10 R, 71 D, 16 PSC).
+   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 82 sponsors and cosponsors (10 R, 72 D, 16 PSC).
 6. **Cosponsor S. 1929 (SEPSIS Act); your home-state colleague Sen. Roger Marshall (R-KS) already has.** _Protect access to care · [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929) · priority 35_  
    It has 9 sponsors and cosponsors (4 R, 5 D, 0 PSC).
 
@@ -71,4 +71,4 @@ Senator for KS · 15.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

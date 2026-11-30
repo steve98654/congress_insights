@@ -1,8 +1,8 @@
 # Rep. Steven Horsford (D-NV-04)
 
-Representative for NV-04 · 13.8 years in the House · Problem Solvers Caucus member
+Representative for NV-04 · 13.9 years in the House · Problem Solvers Caucus member
 
-**Priority tier A** · leverage score 60 (rank 212 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 60 (rank 213 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
 
 **Committees:** Ways and Means
 
@@ -23,7 +23,7 @@ Representative for NV-04 · 13.8 years in the House · Problem Solvers Caucus me
 7. **Cosponsor H.R. 8870 (BUILD America 250 Act) before it reaches the floor.** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 50_  
    It cleared committee (committee vote 62-2).
 8. **Cosponsor H.R. 1464 (MODERN WIC Act).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 45_  
-   It is PSC-endorsed and you are a caucus member. It has 81 sponsors and cosponsors (10 R, 71 D, 16 PSC).
+   It is PSC-endorsed and you are a caucus member. It has 82 sponsors and cosponsors (10 R, 72 D, 16 PSC).
 
 ## Talking points
 
@@ -35,13 +35,13 @@ Representative for NV-04 · 13.8 years in the House · Problem Solvers Caucus me
 
 **H.R. 3514, Improving Seniors' Timely Access to Care Act: Protect access to care**
 - Modernizes Medicare Advantage prior authorization so seniors are not delayed.
-- 309 members back it: 138 Republicans and 168 Democrats, including 39 Problem Solvers.
+- 313 members back it: 139 Republicans and 171 Democrats, including 39 Problem Solvers.
 - 2 of your NV colleagues are on it: Mark E. Amodei, Dina Titus.
 - Your record: cosponsor.
 
 **H.R. 5269, RESULTS Act: Protect access to care**
 - Updates Medicare's clinical lab fee schedule and heads off cuts to hundreds of routine tests starting in 2027.
-- 130 members back it: 65 Republicans and 65 Democrats, including 29 Problem Solvers.
+- 132 members back it: 66 Republicans and 66 Democrats, including 29 Problem Solvers.
 - 1 of your NV colleagues is on it: Dina Titus.
 - Your record: cosponsor.
 
@@ -73,4 +73,4 @@ Representative for NV-04 · 13.8 years in the House · Problem Solvers Caucus me
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

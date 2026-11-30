@@ -1,8 +1,8 @@
 # Rep. Christopher R. Deluzio (D-PA-17)
 
-Representative for PA-17 · 3.8 years in the House
+Representative for PA-17 · 3.9 years in the House
 
-**Priority tier B** · leverage score 58 (rank 259 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 58 (rank 260 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
 
 **Committees:** Armed Services; Transportation and Infrastructure
 
@@ -34,7 +34,7 @@ Representative for PA-17 · 3.8 years in the House
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 - 6 of your PA colleagues are on it: Robert P. Bresnahan, Jr., Madeleine Dean, Dwight Evans and others.
 
 **H.R. 3289, Fiscal Commission Act: Stabilize the national debt**
@@ -70,4 +70,4 @@ Representative for PA-17 · 3.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

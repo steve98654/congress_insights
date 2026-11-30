@@ -1,8 +1,8 @@
 # Sen. Tommy Tuberville (R-AL)
 
-Senator for AL · 5.8 years in the Senate · Leaving Congress in January (seeking other office: Running for governor of Alabama)
+Senator for AL · 5.9 years in the Senate · Leaving Congress in January (seeking other office: Running for governor of Alabama)
 
-**Priority tier B** · leverage score 50 (rank 84 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 50 (rank 85 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Agriculture, Nutrition, and Forestry; Armed Services; Health, Education, Labor, and Pensions; Veterans' Affairs; Aging
 
@@ -17,7 +17,7 @@ Senator for AL · 5.8 years in the Senate · Leaving Congress in January (seekin
 4. **Introduce a Senate companion to H.R. 3694 (VALID Act) with Sen. Elissa Slotkin (D-MI).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 24_  
    There is no Senate version yet, and you sit on Veterans' Affairs (likely committee of jurisdiction). The House bill is in committee with 95 sponsors and cosponsors (37 R, 58 D, 20 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
 5. **Introduce a Senate companion to H.R. 1464 (MODERN WIC Act) with Sen. Elissa Slotkin (D-MI).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 24_  
-   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 81 sponsors and cosponsors (10 R, 71 D, 16 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
+   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 82 sponsors and cosponsors (10 R, 72 D, 16 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
 
 ## Talking points
 
@@ -57,8 +57,8 @@ Senator for AL · 5.8 years in the Senate · Leaving Congress in January (seekin
 ## Cross-party partners
 
 - [Sen. Elissa Slotkin (D-MI)](slotkin-mi.md): shared committees: Agriculture, Nutrition, and Forestry, Armed Services, Veterans' Affairs
+- [Sen. Angus S. King, Jr. (I-ME)](king-me.md): shared committees: Armed Services, Veterans' Affairs
 - [Sen. Andy Kim (D-NJ)](kim-nj.md): shared committees: Aging, Health, Education, Labor, and Pensions
-- [Sen. Angela D. Alsobrooks (D-MD)](alsobrooks-md.md): shared committees: Aging, Health, Education, Labor, and Pensions
 
 ## Sources
 
@@ -66,4 +66,4 @@ Senator for AL · 5.8 years in the Senate · Leaving Congress in January (seekin
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

@@ -1,6 +1,6 @@
 # Rep. Timothy M. Kennedy (D-NY-26)
 
-Representative for NY-26 · 2.5 years in the House
+Representative for NY-26 · 2.6 years in the House
 
 **Priority tier C** · leverage score 48 (rank 382 of 439 in the House) · supports 5 of 20 caucus bills in their chamber
 
@@ -34,12 +34,12 @@ Representative for NY-26 · 2.5 years in the House
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 - 8 of your NY colleagues are on it: Andrew R. Garbarino, Laura Gillen, Nick LaLota and others.
 
 **H.R. 3562, DEFIANCE Act: Make AI safe and protect deepfake victims**
 - Creates a civil right of action for victims of non-consensual intimate deepfakes.
-- 70 members back it: 34 Republicans and 36 Democrats, including 17 Problem Solvers.
+- 78 members back it: 38 Republicans and 40 Democrats, including 19 Problem Solvers.
 - 9 of your NY colleagues are on it: Andrew R. Garbarino, Nick LaLota, Michael Lawler and others.
 
 ## Position on each goal
@@ -70,4 +70,4 @@ Representative for NY-26 · 2.5 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

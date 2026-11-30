@@ -22,8 +22,8 @@ Representative for IL-11 · 18.7 years in the House
    12 of your state colleagues are already cosponsoring: Rep. Mike Bost (R-IL-12), Rep. Nikki Budzinski (D-IL-13), Rep. Sean Casten (D-IL-06), 9 more.
 7. **Press leadership to bring H.R. 3514 (Improving Seniors' Timely Access to Care Act) to the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 45_  
    You cosponsor it and it has cleared committee (committee vote 42-0).
-8. **Cosponsor H.R. 3289 (Fiscal Commission Act).** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 42_  
-   2 of your state colleagues are already cosponsoring: Rep. Mike Quigley (D-IL-05), Rep. Bradley Scott Schneider (D-IL-10).
+8. **Cosponsor H.R. 1464 (MODERN WIC Act).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 42_  
+   2 of your state colleagues are already cosponsoring: Rep. Eric Sorensen (D-IL-17), Rep. Lauren Underwood (D-IL-14).
 
 ## Talking points
 
@@ -69,4 +69,4 @@ Representative for IL-11 · 18.7 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

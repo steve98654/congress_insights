@@ -1,6 +1,6 @@
 # Rep. Julie Fedorchak (R-ND-00)
 
-Representative for ND-00 · 1.8 years in the House
+Representative for ND-00 · 1.9 years in the House
 
 **Priority tier B** · leverage score 63 (rank 181 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
@@ -33,7 +33,7 @@ Representative for ND-00 · 1.8 years in the House
 
 **H.R. 5269, RESULTS Act: Protect access to care**
 - Updates Medicare's clinical lab fee schedule and heads off cuts to hundreds of routine tests starting in 2027.
-- 130 members back it: 65 Republicans and 65 Democrats, including 29 Problem Solvers.
+- 132 members back it: 66 Republicans and 66 Democrats, including 29 Problem Solvers.
 - Your record: cosponsor.
 
 ## Position on each goal
@@ -56,7 +56,7 @@ Representative for ND-00 · 1.8 years in the House
 
 - [Rep. Debbie Dingell (D-MI-06)](dingell-mi-06.md): shared committees: Energy and Commerce; PSC member
 - [Rep. Greg Landsman (D-OH-01)](landsman-oh-01.md): shared committees: Energy and Commerce; PSC member
-- [Rep. Scott H. Peters (D-CA-50)](peters-ca-50.md): shared committees: Energy and Commerce; PSC member
+- [Rep. Darren Soto (D-FL-09)](soto-fl-09.md): shared committees: Energy and Commerce; PSC member
 
 ## Sources
 
@@ -64,4 +64,4 @@ Representative for ND-00 · 1.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

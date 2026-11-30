@@ -1,8 +1,8 @@
 # Rep. Debbie Wasserman Schultz (D-FL-25)
 
-Representative for FL-25 · 21.8 years in the House
+Representative for FL-25 · 21.9 years in the House
 
-**Priority tier C** · leverage score 49 (rank 336 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
+**Priority tier C** · leverage score 49 (rank 337 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
 **Committees:** Appropriations; Foreign Affairs
 
@@ -15,7 +15,7 @@ Representative for FL-25 · 21.8 years in the House
 3. **Cosponsor H.R. 1464 (MODERN WIC Act).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 48_  
    3 of your state colleagues are already cosponsoring: Rep. Maxwell Frost (D-FL-10), Rep. Maria Elvira Salazar (R-FL-27), Rep. Frederica S. Wilson (D-FL-24).
 4. **Cosponsor H.R. 3562 (DEFIANCE Act).** _Make AI safe and protect deepfake victims · [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562) · priority 48_  
-   7 of your state colleagues are already cosponsoring: Rep. Vern Buchanan (R-FL-16), Rep. Kat Cammack (R-FL-03), Rep. Anna Paulina Luna (R-FL-13), 4 more.
+   8 of your state colleagues are already cosponsoring: Rep. Vern Buchanan (R-FL-16), Rep. Kat Cammack (R-FL-03), Rep. Anna Paulina Luna (R-FL-13), 5 more.
 5. **Press leadership to bring H.R. 3514 (Improving Seniors' Timely Access to Care Act) to the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 45_  
    You cosponsor it and it has cleared committee (committee vote 42-0).
 6. **Cosponsor H.R. 3289 (Fiscal Commission Act).** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 42_  
@@ -34,13 +34,13 @@ Representative for FL-25 · 21.8 years in the House
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 - 3 of your FL colleagues are on it: Maxwell Frost, Maria Elvira Salazar, Frederica S. Wilson.
 
 **H.R. 3562, DEFIANCE Act: Make AI safe and protect deepfake victims**
 - Creates a civil right of action for victims of non-consensual intimate deepfakes.
-- 70 members back it: 34 Republicans and 36 Democrats, including 17 Problem Solvers.
-- 7 of your FL colleagues are on it: Vern Buchanan, Kat Cammack, Anna Paulina Luna and others.
+- 78 members back it: 38 Republicans and 40 Democrats, including 19 Problem Solvers.
+- 8 of your FL colleagues are on it: Vern Buchanan, Kat Cammack, Anna Paulina Luna and others.
 
 ## Position on each goal
 
@@ -70,4 +70,4 @@ Representative for FL-25 · 21.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

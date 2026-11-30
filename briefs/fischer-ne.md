@@ -1,8 +1,8 @@
 # Sen. Deb Fischer (R-NE)
 
-Senator for NE · 13.8 years in the Senate
+Senator for NE · 13.9 years in the Senate
 
-**Priority tier C** · leverage score 52 (rank 73 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier C** · leverage score 52 (rank 74 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Joint Committee of Congress on the Library; Joint Committee on Printing; Agriculture, Nutrition, and Forestry; Appropriations; Armed Services; Commerce, Science, and Transportation; Rules and Administration; Ethics
 
@@ -15,7 +15,7 @@ Senator for NE · 13.8 years in the Senate
 3. **Introduce a Senate companion to H.R. 8870 (BUILD America 250 Act) with Sen. Amy Klobuchar (D-MN).** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 50_  
    There is no Senate version yet, and you sit on Commerce, Science, and Transportation (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 6 sponsors and cosponsors (4 R, 2 D, 0 PSC).
 4. **Introduce a Senate companion to H.R. 1464 (MODERN WIC Act) with Sen. Amy Klobuchar (D-MN).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 40_  
-   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 81 sponsors and cosponsors (10 R, 71 D, 16 PSC).
+   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 82 sponsors and cosponsors (10 R, 72 D, 16 PSC).
 5. **Introduce a Senate companion to H.R. 10378 (TRUST Act) with Sen. Amy Klobuchar (D-MN).** _End partisan gerrymandering · [H.R. 10378](https://www.congress.gov/bill/119th-congress/house-bill/10378) · priority 40_  
    There is no Senate version yet, and you sit on Rules and Administration (likely committee of jurisdiction). The House bill is in committee with 11 sponsors and cosponsors (5 R, 6 D, 11 PSC).
 6. **Introduce a Senate companion to H.R. 10379 (MAPS Act) with Sen. Amy Klobuchar (D-MN).** _End partisan gerrymandering · [H.R. 10379](https://www.congress.gov/bill/119th-congress/house-bill/10379) · priority 40_  
@@ -43,7 +43,7 @@ Senator for NE · 13.8 years in the Senate
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 - 1 of your NE colleagues is on it: Don Bacon.
 
 ## Position on each goal
@@ -65,8 +65,8 @@ Senator for NE · 13.8 years in the Senate
 ## Cross-party partners
 
 - [Sen. Amy Klobuchar (D-MN)](klobuchar-mn.md): shared committees: Joint Committee of Congress on the Library, Agriculture, Nutrition, and Forestry, Commerce, Science, and Transportation, Rules and Administration
-- [Sen. Jeff Merkley (D-OR)](merkley-or.md): shared committees: Joint Committee on Printing, Appropriations, Rules and Administration
 - [Sen. Alex Padilla (D-CA)](padilla-ca.md): shared committees: Joint Committee of Congress on the Library, Joint Committee on Printing, Rules and Administration
+- [Sen. Jeanne Shaheen (D-NH)](shaheen-nh.md): shared committees: Ethics, Appropriations, Armed Services
 
 ## Sources
 
@@ -74,4 +74,4 @@ Senator for NE · 13.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-11-30 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
