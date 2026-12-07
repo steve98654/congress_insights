@@ -1,14 +1,14 @@
 # Sen. Bernie Moreno (R-OH)
 
-Senator for OH · 1.8 years in the Senate
+Senator for OH · 1.9 years in the Senate
 
-**Priority tier C** · leverage score 52 (rank 77 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier C** · leverage score 52 (rank 80 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Banking, Housing, and Urban Affairs; Commerce, Science, and Transportation; Homeland Security and Governmental Affairs; Budget; United States Senate Caucus on International Narcotics Control
 
 ## Top actions
 
-1. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. John W. Hickenlooper (D-CO).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
+1. **Help find the 4 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. John W. Hickenlooper (D-CO).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 2. **Introduce a Senate companion to H.R. 4642 (Fiscal Contingency Preparedness Act) with Sen. Andy Kim (D-NJ).** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 50_  
    There is no Senate version yet, and you sit on Homeland Security and Governmental Affairs (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 23 sponsors and cosponsors (12 R, 11 D, 10 PSC).
@@ -30,7 +30,7 @@ Senator for OH · 1.8 years in the Senate
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - 1 of your OH colleagues is on it: Jim Jordan.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -77,4 +77,4 @@ Senator for OH · 1.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

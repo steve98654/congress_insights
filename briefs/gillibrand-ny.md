@@ -1,8 +1,8 @@
 # Sen. Kirsten E. Gillibrand (D-NY)
 
-Senator for NY · 17.8 years in the Senate
+Senator for NY · 17.9 years in the Senate
 
-**Priority tier B** · leverage score 65 (rank 36 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 65 (rank 37 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Appropriations; Armed Services; Intelligence; Aging (Ranking Member)
 
@@ -11,7 +11,7 @@ Senator for NY · 17.8 years in the Senate
 1. **Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit).** _Fund the government on time · priority 80_  
    Your THUD subcommittee seat decides this. The PSC letter flags about $10B in highway cuts, $5B for airports and $4B for transit.
 2. **Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 80_  
-   You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.
+   You voted no on cloture. It passed the House 417-3 and needs 4 more votes in the Senate.
 3. **Cosponsor S. 1929 (SEPSIS Act); your home-state colleague Sen. Charles E. Schumer (D-NY) already has.** _Protect access to care · [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929) · priority 35_  
    It has 9 sponsors and cosponsors (4 R, 5 D, 0 PSC).
 
@@ -22,7 +22,7 @@ Senator for NY · 17.8 years in the Senate
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - 1 of your NY colleagues is on it: Michael Lawler.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted nay.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -60,4 +60,4 @@ Senator for NY · 17.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

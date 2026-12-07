@@ -1,8 +1,8 @@
 # Sen. Tim Scott (R-SC)
 
-Senator for SC · 13.8 years in the Senate · Senate Republican Committee Chair
+Senator for SC · 13.9 years in the Senate · Senate Republican Committee Chair
 
-**Priority tier A** · leverage score 62 (rank 45 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 62 (rank 47 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Banking, Housing, and Urban Affairs (Chairman); Finance; Health, Education, Labor, and Pensions; Small Business and Entrepreneurship
 
@@ -10,16 +10,16 @@ Senator for SC · 13.8 years in the Senate · Senate Republican Committee Chair
 
 1. **Introduce a Senate companion to H.R. 8870 (BUILD America 250 Act) with Sen. Andy Kim (D-NJ).** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 65_  
    There is no Senate version yet, and you sit on Banking, Housing, and Urban Affairs (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 6 sponsors and cosponsors (4 R, 2 D, 0 PSC).
-2. **Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit.** _Protect access to care · [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929) · priority 60_  
+2. **Move H.R. 3514 (Improving Seniors' Timely Access to Care Act) through Finance (likely committee of jurisdiction).** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 60_  
+   It passed the House (passed).
+3. **Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit.** _Protect access to care · [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929) · priority 60_  
    It has 9 sponsors and cosponsors (4 R, 5 D, 0 PSC).
-3. **Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit.** _Protect access to care · [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) · priority 60_  
-   It has 8 sponsors and cosponsors (4 R, 4 D, 0 PSC).
-4. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Adam B. Schiff (D-CA), Sen. Michael F. Bennet (D-CO).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
+4. **Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit.** _Protect access to care · [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) · priority 60_  
+   It has 21 sponsors and cosponsors (4 R, 17 D, 0 PSC).
+5. **Help find the 4 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Adam B. Schiff (D-CA), Sen. Michael F. Bennet (D-CO).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
-5. **Introduce a Senate companion to H.R. 3694 (VALID Act) with Sen. Andy Kim (D-NJ).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 55_  
+6. **Introduce a Senate companion to H.R. 3694 (VALID Act) with Sen. Andy Kim (D-NJ).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 55_  
    There is no Senate version yet, and you sit on Banking, Housing, and Urban Affairs (likely committee of jurisdiction). The House bill is in committee with 95 sponsors and cosponsors (37 R, 58 D, 20 PSC).
-6. **Introduce a Senate companion to H.R. 3514 (Improving Seniors' Timely Access to Care Act) with Sen. Bernard Sanders (I-VT).** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 50_  
-   There is no Senate version yet, and you sit on Finance (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 309 sponsors and cosponsors (138 R, 168 D, 39 PSC).
 7. **Introduce a Senate companion to H.R. 3876 (LIHEAP Staffing Support Act) with Sen. Andy Kim (D-NJ).** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 40_  
    There is no Senate version yet, and you sit on Health, Education, Labor, and Pensions (likely committee of jurisdiction). The House bill is in committee with 49 sponsors and cosponsors (2 R, 47 D, 9 PSC).
 8. **Introduce a Senate companion to H.R. 2036 (Credit for Caring Act) with Sen. Bernard Sanders (I-VT).** _Cut costs for caregivers and young families · [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036) · priority 40_  
@@ -33,13 +33,14 @@ Senator for SC · 13.8 years in the Senate · Senate Republican Committee Chair
 - CBO published a cost estimate on 2026-09-30 (as ordered reported by the House Committee on Transportation and Infrastructure on May 22, 2026).
 - [CBO cost estimate](https://www.cbo.gov/publication/62817)
 
+**H.R. 3514, Improving Seniors' Timely Access to Care Act: Protect access to care**
+- Modernizes Medicare Advantage prior authorization so seniors are not delayed.
+- 315 members back it: 139 Republicans and 173 Democrats, including 39 Problem Solvers.
+- 5 of your SC colleagues are on it: Sheri Biggs, Russell Fry, Nancy Mace and others.
+
 **S. 1929, SEPSIS Act: Protect access to care**
 - Senate companion to H.R. 7116.
 - 9 members back it: 4 Republicans and 5 Democrats.
-
-**S. 3442, Metastatic Breast Cancer Access to Care Act: Protect access to care**
-- Senate companion to H.R. 2048.
-- 8 members back it: 4 Republicans and 4 Democrats.
 
 ## Position on each goal
 
@@ -61,7 +62,7 @@ Senator for SC · 13.8 years in the Senate · Senate Republican Committee Chair
 
 - [Sen. Andy Kim (D-NJ)](kim-nj.md): shared committees: Banking, Housing, and Urban Affairs, Health, Education, Labor, and Pensions
 - [Sen. Angela D. Alsobrooks (D-MD)](alsobrooks-md.md): shared committees: Banking, Housing, and Urban Affairs, Health, Education, Labor, and Pensions
-- [Sen. Bernard Sanders (I-VT)](sanders-vt.md): shared committees: Finance, Health, Education, Labor, and Pensions
+- [Sen. Edward J. Markey (D-MA)](markey-ma.md): shared committees: Health, Education, Labor, and Pensions, Small Business and Entrepreneurship
 
 ## Sources
 
@@ -69,4 +70,4 @@ Senator for SC · 13.8 years in the Senate · Senate Republican Committee Chair
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

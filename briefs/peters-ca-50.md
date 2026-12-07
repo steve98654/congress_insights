@@ -1,8 +1,8 @@
 # Rep. Scott H. Peters (D-CA-50)
 
-Representative for CA-50 · 13.8 years in the House · Problem Solvers Caucus member
+Representative for CA-50 · 13.9 years in the House · Problem Solvers Caucus member
 
-**Priority tier A** · leverage score 70 (rank 34 of 439 in the House) · supports 7 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 70 (rank 33 of 439 in the House) · supports 7 of 20 caucus bills in their chamber
 
 **Committees:** Energy and Commerce; Budget
 
@@ -11,13 +11,13 @@ Representative for CA-50 · 13.8 years in the House · Problem Solvers Caucus me
 1. **Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Energy and Commerce, where you sit.** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 73_  
    Committee cosponsors decide whether a bill gets marked up. It has 49 sponsors and cosponsors (2 R, 47 D, 9 PSC).
 2. **Cosponsor H.R. 7116 (SEPSIS Act). It is waiting in Energy and Commerce, where you sit.** _Protect access to care · [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116) · priority 73_  
-   Committee cosponsors decide whether a bill gets marked up. It has 8 sponsors and cosponsors (5 R, 3 D, 6 PSC).
+   Committee cosponsors decide whether a bill gets marked up. It has 9 sponsors and cosponsors (5 R, 4 D, 6 PSC).
 3. **Cosponsor H.R. 3694 (VALID Act).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 63_  
    It is PSC-endorsed and you are a caucus member. 14 of your state colleagues are already cosponsoring: Rep. Ami Bera (D-CA-06), Rep. Jim Costa (D-CA-21), Rep. J. Luis Correa (D-CA-46), 11 more.
 4. **Cosponsor H.R. 2036 (Credit for Caring Act).** _Cut costs for caregivers and young families · [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036) · priority 63_  
    It is PSC-endorsed and you are a caucus member. 16 of your state colleagues are already cosponsoring: Rep. Nanette Diaz Barragán (D-CA-44), Rep. J. Luis Correa (D-CA-46), Rep. Salud O. Carbajal (D-CA-24), 13 more.
 5. **Cosponsor H.R. 3562 (DEFIANCE Act).** _Make AI safe and protect deepfake victims · [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562) · priority 63_  
-   It is PSC-endorsed and you are a caucus member. 6 of your state colleagues are already cosponsoring: Rep. Jim Costa (D-CA-21), Rep. J. Luis Correa (D-CA-46), Rep. Josh Harder (D-CA-09), 3 more.
+   It is PSC-endorsed and you are a caucus member. 7 of your state colleagues are already cosponsoring: Rep. Jim Costa (D-CA-21), Rep. J. Luis Correa (D-CA-46), Rep. Josh Harder (D-CA-09), 4 more.
 6. **Press for a markup of H.R. 3289 (Fiscal Commission Act) in Budget, where you sit.** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 60_  
    You already cosponsor it, and your committee is where it is stuck.
 7. **Press for a markup of H.R. 222 (Sustainable Budget Act) in Budget, where you sit.** _Stabilize the national debt · [H.R. 222](https://www.congress.gov/bill/119th-congress/house-bill/222) · priority 60_  
@@ -34,7 +34,7 @@ Representative for CA-50 · 13.8 years in the House · Problem Solvers Caucus me
 
 **H.R. 7116, SEPSIS Act: Protect access to care**
 - Strengthens the CDC and HHS response to sepsis and recognizes hospitals with effective programs.
-- 8 members back it: 5 Republicans and 3 Democrats, including 6 Problem Solvers.
+- 9 members back it: 5 Republicans and 4 Democrats, including 6 Problem Solvers.
 
 **H.R. 3694, VALID Act: Lower housing and home energy costs**
 - Improves veterans' access to and understanding of VA home loans.
@@ -69,4 +69,4 @@ Representative for CA-50 · 13.8 years in the House · Problem Solvers Caucus me
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

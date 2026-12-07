@@ -1,8 +1,8 @@
 # Sen. Ted Cruz (R-TX)
 
-Senator for TX · 13.8 years in the Senate
+Senator for TX · 13.9 years in the Senate
 
-**Priority tier A** · leverage score 56 (rank 67 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 56 (rank 71 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Commerce, Science, and Transportation (Chairman); Foreign Relations; Rules and Administration; Judiciary
 
@@ -10,7 +10,7 @@ Senator for TX · 13.8 years in the Senate
 
 1. **Introduce a Senate companion to H.R. 8870 (BUILD America 250 Act) with Sen. Amy Klobuchar (D-MN).** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 65_  
    There is no Senate version yet, and you sit on Commerce, Science, and Transportation (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 6 sponsors and cosponsors (4 R, 2 D, 0 PSC).
-2. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA), Sen. Michael F. Bennet (D-CO).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
+2. **Help find the 4 votes H.R. 9340 still needs: start with Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA), Sen. Michael F. Bennet (D-CO).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 3. **Introduce a Senate companion to H.R. 2979 (BUILD Act for police and fire facilities) with Sen. Amy Klobuchar (D-MN).** _Rebuild roads, transit and first-responder facilities · [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) · priority 40_  
    There is no Senate version yet, and you sit on Judiciary (likely committee of jurisdiction). The House bill is in committee with 8 sponsors and cosponsors (5 R, 3 D, 5 PSC).
@@ -38,7 +38,7 @@ Senator for TX · 13.8 years in the Senate
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - 6 of your TX colleagues are on it: Henry Cuellar, Monica De La Cruz, Pat Fallon and others.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -67,7 +67,7 @@ Senator for TX · 13.8 years in the Senate
 
 - [Sen. Amy Klobuchar (D-MN)](klobuchar-mn.md): shared committees: Commerce, Science, and Transportation, Judiciary, Rules and Administration
 - [Sen. Christopher A. Coons (D-DE)](coons-de.md): shared committees: Foreign Relations, Judiciary
-- [Sen. Jeff Merkley (D-OR)](merkley-or.md): shared committees: Foreign Relations, Rules and Administration
+- [Sen. Alex Padilla (D-CA)](padilla-ca.md): shared committees: Judiciary, Rules and Administration
 
 ## Sources
 
@@ -75,4 +75,4 @@ Senator for TX · 13.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

@@ -1,17 +1,17 @@
 # Sen. Amy Klobuchar (D-MN)
 
-Senator for MN · 19.8 years in the Senate · Senate Democratic Steering Committee Chair
+Senator for MN · 19.9 years in the Senate · Senate Democratic Steering Committee Chair
 
-**Priority tier A** · leverage score 53 (rank 71 of 100 in the Senate) · supports 3 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 53 (rank 74 of 100 in the Senate) · supports 4 of 5 caucus bills in their chamber
 
 **Committees:** Joint Committee of Congress on the Library; Joint Economic Committee; Agriculture, Nutrition, and Forestry (Ranking Member); Commerce, Science, and Transportation; Rules and Administration; Judiciary
 
 ## Top actions
 
-1. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Tina Smith (D-MN).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
+1. **Help find the 4 votes H.R. 9340 still needs: start with Sen. Tina Smith (D-MN).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 2. **Introduce a Senate companion to H.R. 1464 (MODERN WIC Act) with Sen. Deb Fischer (R-NE).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 55_  
-   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 81 sponsors and cosponsors (10 R, 71 D, 16 PSC).
+   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 82 sponsors and cosponsors (10 R, 72 D, 16 PSC).
 3. **Introduce a Senate companion to H.R. 8870 (BUILD America 250 Act) with Sen. Deb Fischer (R-NE).** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 50_  
    There is no Senate version yet, and you sit on Commerce, Science, and Transportation (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 6 sponsors and cosponsors (4 R, 2 D, 0 PSC).
 4. **Introduce a Senate companion to H.R. 2979 (BUILD Act for police and fire facilities) with Sen. Eric Schmitt (R-MO).** _Rebuild roads, transit and first-responder facilities · [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) · priority 40_  
@@ -32,14 +32,14 @@ Senator for MN · 19.8 years in the Senate · Senate Democratic Steering Committ
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - 1 of your MN colleagues is on it: Brad Finstad.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 
 **H.R. 8870, BUILD America 250 Act: Rebuild roads, transit and first-responder facilities**
 - Multi-year surface transportation reauthorization with faster project approvals and more state flexibility.
@@ -75,4 +75,4 @@ Senator for MN · 19.8 years in the Senate · Senate Democratic Steering Committ
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

@@ -1,6 +1,6 @@
 {
  "id": "hr3514",
- "title": "Improving Seniors’ Timely Access to Care Act of 2025",
+ "title": "Improving Seniors’ Timely Access to Care Act of 2026",
  "sponsor": {
   "bioguide": "K000376",
   "name": "Rep. Kelly, Mike [R-PA-16]",
@@ -10,14 +10,43 @@
  "introduced": "2025-05-20",
  "committees": [
   "HSIF",
-  "HSWM"
+  "HSWM",
+  "SSFI"
  ],
  "latest": {
-  "date": "2026-07-15",
-  "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0."
+  "date": "2026-12-03",
+  "text": "Received in the Senate and Read twice and referred to the Committee on Finance."
  },
  "votes": [],
  "actions": [
+  {
+   "date": "2026-12-03",
+   "text": "Received in the Senate and Read twice and referred to the Committee on Finance."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6489-6490)"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6489-6490)"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 3514."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Considered under suspension of the rules. (consideration: CR H6489-6493)"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended."
+  },
   {
    "date": "2026-07-15",
    "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0."
@@ -1903,6 +1932,42 @@
    "party": "R",
    "state": "SC",
    "date": "2026-10-19"
+  },
+  {
+   "bioguide": "W000788",
+   "party": "D",
+   "state": "GA",
+   "date": "2026-11-09"
+  },
+  {
+   "bioguide": "T000474",
+   "party": "D",
+   "state": "CA",
+   "date": "2026-11-09"
+  },
+  {
+   "bioguide": "M001246",
+   "party": "D",
+   "state": "NJ",
+   "date": "2026-11-09"
+  },
+  {
+   "bioguide": "S001189",
+   "party": "R",
+   "state": "GA",
+   "date": "2026-11-17"
+  },
+  {
+   "bioguide": "M001241",
+   "party": "D",
+   "state": "CA",
+   "date": "2026-11-30"
+  },
+  {
+   "bioguide": "K000009",
+   "party": "D",
+   "state": "OH",
+   "date": "2026-12-02"
   }
  ],
  "cosponsors_complete": true,
@@ -1913,8 +1978,8 @@
  },
  "cbo": [],
  "policy_area": "Health",
- "status": "reported",
+ "status": "passed_house",
  "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3514.xml",
- "fetched": "2026-11-04",
+ "fetched": "2026-12-07",
  "fetched_via": "govinfo BILLSTATUS XML"
 }

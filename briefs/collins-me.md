@@ -1,6 +1,6 @@
 # Sen. Susan M. Collins (R-ME)
 
-Senator for ME · 29.8 years in the Senate
+Senator for ME · 29.9 years in the Senate
 
 **Priority tier A** · leverage score 70 (rank 15 of 100 in the Senate) · supports 3 of 5 caucus bills in their chamber
 
@@ -10,7 +10,7 @@ Senator for ME · 29.8 years in the Senate
 
 1. **Move all 12 FY2027 appropriations bills on regular order and on time.** _Fund the government on time · priority 90_  
    As chair you set the schedule. The PSC is asking for no shutdown and no year-long stopgap.
-2. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Angus S. King, Jr. (I-ME).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
+2. **Help find the 4 votes H.R. 9340 still needs: start with Sen. Angus S. King, Jr. (I-ME).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 3. **Press for a markup of S. 1929 in Health, Education, Labor, and Pensions.** _Protect access to care · [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929) · priority 45_  
    You cosponsor it and sit on the committee holding it.
@@ -23,7 +23,7 @@ Senator for ME · 29.8 years in the Senate
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -55,8 +55,8 @@ Senator for ME · 29.8 years in the Senate
 
 ## Cross-party partners
 
-- [Sen. Christopher Murphy (D-CT)](murphy-ct.md): shared committees: Appropriations, Health, Education, Labor, and Pensions
 - [Sen. Angus S. King, Jr. (I-ME)](king-me.md): same state; shared committees: Intelligence
+- [Sen. Christopher Murphy (D-CT)](murphy-ct.md): shared committees: Appropriations, Health, Education, Labor, and Pensions
 - [Sen. Kirsten E. Gillibrand (D-NY)](gillibrand-ny.md): shared committees: Intelligence, Appropriations
 
 ## Sources
@@ -65,4 +65,4 @@ Senator for ME · 29.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

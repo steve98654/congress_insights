@@ -1,15 +1,15 @@
 # Sen. Patty Murray (D-WA)
 
-Senator for WA · 33.8 years in the Senate
+Senator for WA · 33.9 years in the Senate
 
-**Priority tier A** · leverage score 73 (rank 7 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 73 (rank 9 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
 
 **Committees:** Appropriations (Ranking Member); Health, Education, Labor, and Pensions; Veterans' Affairs; Budget
 
 ## Top actions
 
 1. **Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 80_  
-   You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.
+   You voted no on cloture. It passed the House 417-3 and needs 4 more votes in the Senate.
 2. **Negotiate bipartisan toplines so all 12 bills can move on time.** _Fund the government on time · priority 75_  
    The PSC is pushing regular order, and the ranking member's agreement is needed to get there.
 3. **Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit.** _Protect access to care · [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929) · priority 60_  
@@ -32,7 +32,7 @@ Senator for WA · 33.8 years in the Senate
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - 1 of your WA colleagues is on it: Michael Baumgartner.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted nay.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -76,4 +76,4 @@ Senator for WA · 33.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

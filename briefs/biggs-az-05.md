@@ -1,8 +1,8 @@
 # Rep. Andy Biggs (R-AZ-05)
 
-Representative for AZ-05 · 9.8 years in the House · Leaving Congress in January (seeking other office: Running for governor of Arizona)
+Representative for AZ-05 · 9.9 years in the House · Leaving Congress in January (seeking other office: Running for governor of Arizona)
 
-**Priority tier B** · leverage score 68 (rank 41 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 68 (rank 39 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
 
 **Committees:** Oversight and Government Reform; Judiciary
 
@@ -22,8 +22,8 @@ Representative for AZ-05 · 9.8 years in the House · Leaving Congress in Januar
    Committee cosponsors decide whether a bill gets marked up. It has 6 sponsors and cosponsors (5 R, 1 D, 6 PSC).
 7. **Cosponsor H.R. 2048 (Metastatic Breast Cancer Access to Care Act).** _Protect access to care · [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048) · priority 48_  
    3 of your state colleagues are already cosponsoring: Rep. Juan Ciscomani (R-AZ-06), Rep. Adelita S. Grijalva (D-AZ-07), Rep. Greg Stanton (D-AZ-04).
-8. **Cosponsor H.R. 3514 (Improving Seniors' Timely Access to Care Act) before it reaches the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 45_  
-   It cleared committee (committee vote 42-0). 4 of your state colleagues are on it: Rep. Juan Ciscomani (R-AZ-06), Rep. Adelita S. Grijalva (D-AZ-07), Rep. David Schweikert (R-AZ-01), 1 more.
+8. **Cosponsor H.R. 3876 (LIHEAP Staffing Support Act).** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 42_  
+   2 of your state colleagues are already cosponsoring: Rep. Yassamin Ansari (D-AZ-03), Rep. Greg Stanton (D-AZ-04).
 
 ## Talking points
 
@@ -67,4 +67,4 @@ Representative for AZ-05 · 9.8 years in the House · Leaving Congress in Januar
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

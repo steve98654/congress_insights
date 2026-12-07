@@ -1,8 +1,8 @@
 # Rep. Jimmy Panetta (D-CA-19)
 
-Representative for CA-19 · 9.8 years in the House · Problem Solvers Caucus member
+Representative for CA-19 · 9.9 years in the House · Problem Solvers Caucus member
 
-**Priority tier A** · leverage score 68 (rank 44 of 439 in the House) · supports 8 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 68 (rank 42 of 439 in the House) · supports 8 of 20 caucus bills in their chamber
 
 **Committees:** Ways and Means; Budget
 
@@ -18,12 +18,12 @@ Representative for CA-19 · 9.8 years in the House · Problem Solvers Caucus mem
    You already cosponsor it, and your committee is where it is stuck.
 5. **Press for a markup of H.R. 3289 (Fiscal Commission Act) in Budget, where you sit.** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 60_  
    You already cosponsor it, and your committee is where it is stuck.
-6. **Press leadership to bring H.R. 3514 (Improving Seniors' Timely Access to Care Act) to the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 60_  
-   You cosponsor it and it has cleared committee (committee vote 42-0).
-7. **Press for a markup of H.R. 5269 (RESULTS Act) in Ways and Means, where you sit.** _Protect access to care · [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269) · priority 60_  
+6. **Press for a markup of H.R. 5269 (RESULTS Act) in Ways and Means, where you sit.** _Protect access to care · [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269) · priority 60_  
    You already cosponsor it, and your committee is where it is stuck.
-8. **Press for a markup of H.R. 2048 (Metastatic Breast Cancer Access to Care Act) in Ways and Means, where you sit.** _Protect access to care · [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048) · priority 60_  
+7. **Press for a markup of H.R. 2048 (Metastatic Breast Cancer Access to Care Act) in Ways and Means, where you sit.** _Protect access to care · [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048) · priority 60_  
    You already cosponsor it, and your committee is where it is stuck.
+8. **Cosponsor H.R. 4642 (Fiscal Contingency Preparedness Act) before it reaches the floor.** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 55_  
+   It cleared committee (committee vote 39-1). 1 of your state colleagues is on it: Rep. Scott H. Peters (D-CA-50).
 
 ## Talking points
 
@@ -39,7 +39,7 @@ Representative for CA-19 · 9.8 years in the House · Problem Solvers Caucus mem
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 - 24 of your CA colleagues are on it: Ami Bera, Nanette Diaz Barragán, Judy Chu and others.
 
 ## Position on each goal
@@ -70,4 +70,4 @@ Representative for CA-19 · 9.8 years in the House · Problem Solvers Caucus mem
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

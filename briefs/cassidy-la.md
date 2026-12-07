@@ -1,8 +1,8 @@
 # Sen. Bill Cassidy (R-LA)
 
-Senator for LA · 11.8 years in the Senate · Leaving Congress in January (lost primary: Finished third in the Louisiana primary)
+Senator for LA · 11.9 years in the Senate · Leaving Congress in January (lost primary: Finished third in the Louisiana primary)
 
-**Priority tier A** · leverage score 76 (rank 1 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 76 (rank 2 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Energy and Natural Resources; Finance; Health, Education, Labor, and Pensions (Chairman); Veterans' Affairs
 
@@ -10,16 +10,16 @@ Senator for LA · 11.8 years in the Senate · Leaving Congress in January (lost 
 
 1. **Mark up S. 1929 (SEPSIS Act) in Health, Education, Labor, and Pensions.** _Protect access to care · [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929) · priority 90_  
    You chair the committee holding it. It has 9 sponsors and cosponsors (4 R, 5 D, 0 PSC).
-2. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. Michael F. Bennet (D-CO).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 65_  
+2. **Help find the 4 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. Michael F. Bennet (D-CO).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 65_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
-3. **Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit.** _Protect access to care · [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) · priority 60_  
-   It has 8 sponsors and cosponsors (4 R, 4 D, 0 PSC).
-4. **Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.** _Speed up permits for energy and infrastructure · [S. 5653](https://www.congress.gov/bill/119th-congress/senate-bill/5653) · priority 60_  
+3. **Move H.R. 3514 (Improving Seniors' Timely Access to Care Act) through Finance (likely committee of jurisdiction).** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 60_  
+   It passed the House (passed).
+4. **Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit.** _Protect access to care · [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) · priority 60_  
+   It has 21 sponsors and cosponsors (4 R, 17 D, 0 PSC).
+5. **Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.** _Speed up permits for energy and infrastructure · [S. 5653](https://www.congress.gov/bill/119th-congress/senate-bill/5653) · priority 60_  
    It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).
-5. **Introduce a Senate companion to H.R. 3876 (LIHEAP Staffing Support Act) with Sen. Bernard Sanders (I-VT).** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 33_  
+6. **Introduce a Senate companion to H.R. 3876 (LIHEAP Staffing Support Act) with Sen. Bernard Sanders (I-VT).** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 33_  
    There is no Senate version yet, and you sit on Health, Education, Labor, and Pensions (likely committee of jurisdiction). The House bill is in committee with 49 sponsors and cosponsors (2 R, 47 D, 9 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
-6. **Introduce a Senate companion to H.R. 3514 (Improving Seniors' Timely Access to Care Act) with Sen. Bernard Sanders (I-VT).** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 30_  
-   There is no Senate version yet, and you sit on Finance (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 309 sponsors and cosponsors (138 R, 168 D, 39 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
 7. **Introduce a Senate companion to H.R. 3694 (VALID Act) with Sen. Bernard Sanders (I-VT).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 24_  
    There is no Senate version yet, and you sit on Veterans' Affairs (likely committee of jurisdiction). The House bill is in committee with 95 sponsors and cosponsors (37 R, 58 D, 20 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
 8. **Introduce a Senate companion to H.R. 2036 (Credit for Caring Act) with Sen. Bernard Sanders (I-VT).** _Cut costs for caregivers and young families · [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036) · priority 24_  
@@ -35,14 +35,15 @@ Senator for LA · 11.8 years in the Senate · Leaving Congress in January (lost 
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
 
-**S. 3442, Metastatic Breast Cancer Access to Care Act: Protect access to care**
-- Senate companion to H.R. 2048.
-- 8 members back it: 4 Republicans and 4 Democrats.
+**H.R. 3514, Improving Seniors' Timely Access to Care Act: Protect access to care**
+- Modernizes Medicare Advantage prior authorization so seniors are not delayed.
+- 315 members back it: 139 Republicans and 173 Democrats, including 39 Problem Solvers.
+- 3 of your LA colleagues are on it: Troy A. Carter, Cleo Fields, Julia Letlow.
 
 ## Position on each goal
 
@@ -72,4 +73,4 @@ Senator for LA · 11.8 years in the Senate · Leaving Congress in January (lost 
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

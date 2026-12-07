@@ -1,14 +1,14 @@
 # Sen. Dan Sullivan (R-AK)
 
-Senator for AK · 11.8 years in the Senate
+Senator for AK · 11.9 years in the Senate
 
-**Priority tier C** · leverage score 50 (rank 83 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier C** · leverage score 50 (rank 84 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Armed Services; Commerce, Science, and Transportation; Environment and Public Works; Veterans' Affairs
 
 ## Top actions
 
-1. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
+1. **Help find the 4 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 2. **Introduce a Senate companion to H.R. 8870 (BUILD America 250 Act) with Sen. Tammy Duckworth (D-IL).** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 50_  
    There is no Senate version yet, and you sit on Commerce, Science, and Transportation (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 6 sponsors and cosponsors (4 R, 2 D, 0 PSC).
@@ -17,7 +17,7 @@ Senator for AK · 11.8 years in the Senate
 4. **Cosponsor S. 1929 (SEPSIS Act); your home-state colleague Sen. Lisa Murkowski (R-AK) already has.** _Protect access to care · [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929) · priority 35_  
    It has 9 sponsors and cosponsors (4 R, 5 D, 0 PSC).
 5. **Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act); your home-state colleague Sen. Lisa Murkowski (R-AK) already has.** _Protect access to care · [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) · priority 35_  
-   It has 8 sponsors and cosponsors (4 R, 4 D, 0 PSC).
+   It has 21 sponsors and cosponsors (4 R, 17 D, 0 PSC).
 
 ## Talking points
 
@@ -25,7 +25,7 @@ Senator for AK · 11.8 years in the Senate
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -61,7 +61,7 @@ Senator for AK · 11.8 years in the Senate
 
 - [Sen. Tammy Duckworth (D-IL)](duckworth-il.md): shared committees: Armed Services, Commerce, Science, and Transportation, Veterans' Affairs
 - [Sen. Angus S. King, Jr. (I-ME)](king-me.md): shared committees: Armed Services, Veterans' Affairs
-- [Sen. Bernard Sanders (I-VT)](sanders-vt.md): shared committees: Environment and Public Works, Veterans' Affairs
+- [Sen. Edward J. Markey (D-MA)](markey-ma.md): shared committees: Commerce, Science, and Transportation, Environment and Public Works
 
 ## Sources
 
@@ -69,4 +69,4 @@ Senator for AK · 11.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

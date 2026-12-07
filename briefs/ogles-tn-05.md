@@ -1,8 +1,8 @@
 # Rep. Andrew Ogles (R-TN-05)
 
-Representative for TN-05 · 3.8 years in the House · Leaving Congress in January (lost primary: Lost renomination to Charlie Hatcher)
+Representative for TN-05 · 3.9 years in the House · Leaving Congress in January (lost primary: Lost renomination to Charlie Hatcher)
 
-**Priority tier B** · leverage score 57 (rank 270 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 56 (rank 280 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
 
 **Committees:** Financial Services; Homeland Security
 
@@ -12,13 +12,11 @@ Representative for TN-05 · 3.8 years in the House · Leaving Congress in Januar
    Committee cosponsors decide whether a bill gets marked up. It has 95 sponsors and cosponsors (37 R, 58 D, 20 PSC).
 2. **Cosponsor H.R. 2048 (Metastatic Breast Cancer Access to Care Act).** _Protect access to care · [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048) · priority 48_  
    5 of your state colleagues are already cosponsoring: Rep. Tim Burchett (R-TN-02), Rep. Steve Cohen (D-TN-09), Rep. Charles J. "Chuck" Fleischmann (R-TN-03), 2 more.
-3. **Cosponsor H.R. 3514 (Improving Seniors' Timely Access to Care Act) before it reaches the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 45_  
-   It cleared committee (committee vote 42-0). 4 of your state colleagues are on it: Rep. Steve Cohen (D-TN-09), Rep. Charles J. "Chuck" Fleischmann (R-TN-03), Rep. Diana Harshbarger (R-TN-01), 1 more.
-4. **Cosponsor H.R. 2036 (Credit for Caring Act).** _Cut costs for caregivers and young families · [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036) · priority 42_  
+3. **Cosponsor H.R. 2036 (Credit for Caring Act).** _Cut costs for caregivers and young families · [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036) · priority 42_  
    2 of your state colleagues are already cosponsoring: Rep. Tim Burchett (R-TN-02), Rep. Steve Cohen (D-TN-09).
-5. **Cosponsor H.R. 4642 (Fiscal Contingency Preparedness Act) before it reaches the floor.** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 40_  
+4. **Cosponsor H.R. 4642 (Fiscal Contingency Preparedness Act) before it reaches the floor.** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 40_  
    It cleared committee (committee vote 39-1). 1 of your state colleagues is on it: Rep. Matt Van Epps (R-TN-07).
-6. **Cosponsor H.R. 8870 (BUILD America 250 Act) before it reaches the floor.** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 35_  
+5. **Cosponsor H.R. 8870 (BUILD America 250 Act) before it reaches the floor.** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 35_  
    It cleared committee (committee vote 62-2).
 
 ## Talking points
@@ -30,13 +28,13 @@ Representative for TN-05 · 3.8 years in the House · Leaving Congress in Januar
 
 **H.R. 2048, Metastatic Breast Cancer Access to Care Act: Protect access to care**
 - Ends the waiting periods for Social Security disability benefits and Medicare for people with metastatic breast cancer.
-- 272 members back it: 79 Republicans and 189 Democrats, including 40 Problem Solvers.
+- 274 members back it: 80 Republicans and 190 Democrats, including 40 Problem Solvers.
 - 5 of your TN colleagues are on it: Tim Burchett, Steve Cohen, Charles J. "Chuck" Fleischmann and others.
 
-**H.R. 3514, Improving Seniors' Timely Access to Care Act: Protect access to care**
-- Modernizes Medicare Advantage prior authorization so seniors are not delayed.
-- 309 members back it: 138 Republicans and 168 Democrats, including 39 Problem Solvers.
-- 4 of your TN colleagues are on it: Steve Cohen, Charles J. "Chuck" Fleischmann, Diana Harshbarger and others.
+**H.R. 2036, Credit for Caring Act: Cut costs for caregivers and young families**
+- A tax credit of up to $5,000 a year for working family caregivers' costs such as home care, adult day care and respite care.
+- 146 members back it: 46 Republicans and 98 Democrats, including 23 Problem Solvers.
+- 2 of your TN colleagues are on it: Tim Burchett, Steve Cohen.
 
 ## Position on each goal
 
@@ -66,4 +64,4 @@ Representative for TN-05 · 3.8 years in the House · Leaving Congress in Januar
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

@@ -1,8 +1,8 @@
 # Rep. John Joyce (R-PA-13)
 
-Representative for PA-13 · 7.8 years in the House
+Representative for PA-13 · 7.9 years in the House
 
-**Priority tier B** · leverage score 64 (rank 159 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 64 (rank 153 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
 
 **Committees:** Energy and Commerce
 
@@ -11,7 +11,7 @@ Representative for PA-13 · 7.8 years in the House
 1. **Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Energy and Commerce, where you sit.** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 68_  
    Committee cosponsors decide whether a bill gets marked up. It has 49 sponsors and cosponsors (2 R, 47 D, 9 PSC).
 2. **Cosponsor H.R. 7116 (SEPSIS Act). It is waiting in Energy and Commerce, where you sit.** _Protect access to care · [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116) · priority 68_  
-   Committee cosponsors decide whether a bill gets marked up. It has 8 sponsors and cosponsors (5 R, 3 D, 6 PSC).
+   Committee cosponsors decide whether a bill gets marked up. It has 9 sponsors and cosponsors (5 R, 4 D, 6 PSC).
 3. **Press for a markup of H.R. 5269 (RESULTS Act) in Energy and Commerce, where you sit.** _Protect access to care · [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269) · priority 55_  
    You already cosponsor it, and your committee is where it is stuck.
 4. **Cosponsor H.R. 3694 (VALID Act).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 48_  
@@ -34,12 +34,12 @@ Representative for PA-13 · 7.8 years in the House
 
 **H.R. 7116, SEPSIS Act: Protect access to care**
 - Strengthens the CDC and HHS response to sepsis and recognizes hospitals with effective programs.
-- 8 members back it: 5 Republicans and 3 Democrats, including 6 Problem Solvers.
+- 9 members back it: 5 Republicans and 4 Democrats, including 6 Problem Solvers.
 - 1 of your PA colleagues is on it: Brian K. Fitzpatrick.
 
 **H.R. 5269, RESULTS Act: Protect access to care**
 - Updates Medicare's clinical lab fee schedule and heads off cuts to hundreds of routine tests starting in 2027.
-- 130 members back it: 65 Republicans and 65 Democrats, including 29 Problem Solvers.
+- 132 members back it: 66 Republicans and 66 Democrats, including 29 Problem Solvers.
 - 7 of your PA colleagues are on it: Brendan F. Boyle, Robert P. Bresnahan, Jr., Madeleine Dean and others.
 - Your record: cosponsor.
 
@@ -63,7 +63,7 @@ Representative for PA-13 · 7.8 years in the House
 
 - [Rep. Debbie Dingell (D-MI-06)](dingell-mi-06.md): shared committees: Energy and Commerce; PSC member
 - [Rep. Greg Landsman (D-OH-01)](landsman-oh-01.md): shared committees: Energy and Commerce; PSC member
-- [Rep. Scott H. Peters (D-CA-50)](peters-ca-50.md): shared committees: Energy and Commerce; PSC member
+- [Rep. Darren Soto (D-FL-09)](soto-fl-09.md): shared committees: Energy and Commerce; PSC member
 
 ## Sources
 
@@ -71,4 +71,4 @@ Representative for PA-13 · 7.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

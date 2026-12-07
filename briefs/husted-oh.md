@@ -1,8 +1,8 @@
 # Sen. Jon Husted (R-OH)
 
-Senator for OH · 1.8 years in the Senate
+Senator for OH · 1.9 years in the Senate
 
-**Priority tier B** · leverage score 56 (rank 64 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 56 (rank 69 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Appropriations; Environment and Public Works; Health, Education, Labor, and Pensions; Small Business and Entrepreneurship; Aging
 
@@ -10,7 +10,7 @@ Senator for OH · 1.8 years in the Senate
 
 1. **Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit.** _Protect access to care · [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929) · priority 60_  
    It has 9 sponsors and cosponsors (4 R, 5 D, 0 PSC).
-2. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
+2. **Help find the 4 votes H.R. 9340 still needs: start with Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 3. **Back on-time passage of all 12 appropriations bills in committee.** _Fund the government on time · priority 50_  
    You sit on Appropriations, where this goal is decided.
@@ -30,7 +30,7 @@ Senator for OH · 1.8 years in the Senate
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - 1 of your OH colleagues is on it: Jim Jordan.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -62,7 +62,7 @@ Senator for OH · 1.8 years in the Senate
 
 - [Sen. Angela D. Alsobrooks (D-MD)](alsobrooks-md.md): shared committees: Aging, Environment and Public Works, Health, Education, Labor, and Pensions
 - [Sen. Edward J. Markey (D-MA)](markey-ma.md): shared committees: Environment and Public Works, Health, Education, Labor, and Pensions, Small Business and Entrepreneurship
-- [Sen. Christopher Murphy (D-CT)](murphy-ct.md): shared committees: Appropriations, Health, Education, Labor, and Pensions
+- [Sen. Christopher A. Coons (D-DE)](coons-de.md): shared committees: Appropriations, Small Business and Entrepreneurship
 
 ## Sources
 
@@ -70,4 +70,4 @@ Senator for OH · 1.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

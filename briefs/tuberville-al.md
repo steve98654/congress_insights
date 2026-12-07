@@ -1,8 +1,8 @@
 # Sen. Tommy Tuberville (R-AL)
 
-Senator for AL · 5.8 years in the Senate · Leaving Congress in January (seeking other office: Running for governor of Alabama)
+Senator for AL · 5.9 years in the Senate · Leaving Congress in January (seeking other office: Running for governor of Alabama)
 
-**Priority tier B** · leverage score 50 (rank 84 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 50 (rank 85 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Agriculture, Nutrition, and Forestry; Armed Services; Health, Education, Labor, and Pensions; Veterans' Affairs; Aging
 
@@ -10,14 +10,14 @@ Senator for AL · 5.8 years in the Senate · Leaving Congress in January (seekin
 
 1. **Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit.** _Protect access to care · [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929) · priority 60_  
    It has 9 sponsors and cosponsors (4 R, 5 D, 0 PSC).
-2. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Adam B. Schiff (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
+2. **Help find the 4 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Adam B. Schiff (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 3. **Introduce a Senate companion to H.R. 3876 (LIHEAP Staffing Support Act) with Sen. Andy Kim (D-NJ).** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 24_  
    There is no Senate version yet, and you sit on Health, Education, Labor, and Pensions (likely committee of jurisdiction). The House bill is in committee with 49 sponsors and cosponsors (2 R, 47 D, 9 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
 4. **Introduce a Senate companion to H.R. 3694 (VALID Act) with Sen. Elissa Slotkin (D-MI).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 24_  
    There is no Senate version yet, and you sit on Veterans' Affairs (likely committee of jurisdiction). The House bill is in committee with 95 sponsors and cosponsors (37 R, 58 D, 20 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
 5. **Introduce a Senate companion to H.R. 1464 (MODERN WIC Act) with Sen. Elissa Slotkin (D-MI).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 24_  
-   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 81 sponsors and cosponsors (10 R, 71 D, 16 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
+   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 82 sponsors and cosponsors (10 R, 72 D, 16 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.
 
 ## Talking points
 
@@ -29,7 +29,7 @@ Senator for AL · 5.8 years in the Senate · Leaving Congress in January (seekin
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -57,8 +57,8 @@ Senator for AL · 5.8 years in the Senate · Leaving Congress in January (seekin
 ## Cross-party partners
 
 - [Sen. Elissa Slotkin (D-MI)](slotkin-mi.md): shared committees: Agriculture, Nutrition, and Forestry, Armed Services, Veterans' Affairs
+- [Sen. Angus S. King, Jr. (I-ME)](king-me.md): shared committees: Armed Services, Veterans' Affairs
 - [Sen. Andy Kim (D-NJ)](kim-nj.md): shared committees: Aging, Health, Education, Labor, and Pensions
-- [Sen. Angela D. Alsobrooks (D-MD)](alsobrooks-md.md): shared committees: Aging, Health, Education, Labor, and Pensions
 
 ## Sources
 
@@ -66,4 +66,4 @@ Senator for AL · 5.8 years in the Senate · Leaving Congress in January (seekin
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

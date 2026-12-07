@@ -1,14 +1,14 @@
 # Sen. Mike Rounds (R-SD)
 
-Senator for SD · 11.8 years in the Senate
+Senator for SD · 11.9 years in the Senate
 
-**Priority tier C** · leverage score 52 (rank 78 of 100 in the Senate) · supports 2 of 5 caucus bills in their chamber
+**Priority tier C** · leverage score 52 (rank 81 of 100 in the Senate) · supports 2 of 5 caucus bills in their chamber
 
 **Committees:** Commission on Security and Cooperation in Europe; Appropriations; Armed Services; Banking, Housing, and Urban Affairs; Indian Affairs; Intelligence
 
 ## Top actions
 
-1. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Michael F. Bennet (D-CO).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
+1. **Help find the 4 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Michael F. Bennet (D-CO).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 2. **Back on-time passage of all 12 appropriations bills in committee.** _Fund the government on time · priority 50_  
    You sit on Appropriations, where this goal is decided.
@@ -23,7 +23,7 @@ Senator for SD · 11.8 years in the Senate
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -57,8 +57,8 @@ Senator for SD · 11.8 years in the Senate
 ## Cross-party partners
 
 - [Sen. Jack Reed (D-RI)](reed-ri.md): shared committees: Intelligence, Appropriations, Armed Services, Banking, Housing, and Urban Affairs
-- [Sen. Kirsten E. Gillibrand (D-NY)](gillibrand-ny.md): shared committees: Intelligence, Appropriations, Armed Services
 - [Sen. Jeanne Shaheen (D-NH)](shaheen-nh.md): shared committees: Commission on Security and Cooperation in Europe, Appropriations, Armed Services
+- [Sen. Kirsten E. Gillibrand (D-NY)](gillibrand-ny.md): shared committees: Intelligence, Appropriations, Armed Services
 
 ## Sources
 
@@ -66,4 +66,4 @@ Senator for SD · 11.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

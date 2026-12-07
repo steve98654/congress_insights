@@ -1,15 +1,15 @@
 # Sen. Christopher A. Coons (D-DE)
 
-Senator for DE · 16 years in the Senate
+Senator for DE · 16.1 years in the Senate
 
-**Priority tier B** · leverage score 66 (rank 30 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 66 (rank 32 of 100 in the Senate) · supports 2 of 5 caucus bills in their chamber
 
 **Committees:** Appropriations; Foreign Relations; Small Business and Entrepreneurship; Judiciary; Ethics (Vice Chairman)
 
 ## Top actions
 
 1. **Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 80_  
-   You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.
+   You voted no on cloture. It passed the House 417-3 and needs 4 more votes in the Senate.
 2. **Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit).** _Fund the government on time · priority 65_  
    Your THUD subcommittee seat decides this. The PSC letter flags about $10B in highway cuts, $5B for airports and $4B for transit.
 3. **Introduce a Senate companion to H.R. 2979 (BUILD Act for police and fire facilities) with Sen. Mike Lee (R-UT).** _Rebuild roads, transit and first-responder facilities · [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) · priority 40_  
@@ -31,7 +31,7 @@ Senator for DE · 16 years in the Senate
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted nay.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -72,4 +72,4 @@ Senator for DE · 16 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

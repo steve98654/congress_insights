@@ -1,14 +1,14 @@
 # Sen. Roger F. Wicker (R-MS)
 
-Senator for MS · 18.8 years in the Senate
+Senator for MS · 18.9 years in the Senate
 
-**Priority tier C** · leverage score 50 (rank 88 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier C** · leverage score 50 (rank 89 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Commission on Security and Cooperation in Europe (Cochairman); Armed Services (Chairman); Commerce, Science, and Transportation; Environment and Public Works; Rules and Administration; Intelligence (Ex Officio)
 
 ## Top actions
 
-1. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
+1. **Help find the 4 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 2. **Introduce a Senate companion to H.R. 8870 (BUILD America 250 Act) with Sen. Amy Klobuchar (D-MN).** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 50_  
    There is no Senate version yet, and you sit on Commerce, Science, and Transportation (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 6 sponsors and cosponsors (4 R, 2 D, 0 PSC).
@@ -25,7 +25,7 @@ Senator for MS · 18.8 years in the Senate
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -60,7 +60,7 @@ Senator for MS · 18.8 years in the Senate
 
 - [Sen. Mark Kelly (D-AZ)](kelly-az.md): shared committees: Intelligence, Armed Services, Environment and Public Works
 - [Sen. Amy Klobuchar (D-MN)](klobuchar-mn.md): shared committees: Commerce, Science, and Transportation, Rules and Administration
-- [Sen. Charles E. Schumer (D-NY)](schumer-ny.md): shared committees: Intelligence, Rules and Administration
+- [Sen. Angus S. King, Jr. (I-ME)](king-me.md): shared committees: Intelligence, Armed Services
 
 ## Sources
 
@@ -68,4 +68,4 @@ Senator for MS · 18.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

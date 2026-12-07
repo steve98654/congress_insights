@@ -1,8 +1,8 @@
 # Rep. Mary E. Miller (R-IL-15)
 
-Representative for IL-15 · 5.8 years in the House
+Representative for IL-15 · 5.9 years in the House
 
-**Priority tier B** · leverage score 63 (rank 178 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 169 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
 
 **Committees:** Agriculture; Education and Workforce; House Administration; Joint Committee on Printing
 
@@ -11,7 +11,7 @@ Representative for IL-15 · 5.8 years in the House
 1. **Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Education and Workforce, where you sit.** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 68_  
    Committee cosponsors decide whether a bill gets marked up. It has 49 sponsors and cosponsors (2 R, 47 D, 9 PSC).
 2. **Cosponsor H.R. 1464 (MODERN WIC Act). It is waiting in Education and Workforce, where you sit.** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 68_  
-   Committee cosponsors decide whether a bill gets marked up. It has 81 sponsors and cosponsors (10 R, 71 D, 16 PSC).
+   Committee cosponsors decide whether a bill gets marked up. It has 82 sponsors and cosponsors (10 R, 72 D, 16 PSC).
 3. **Cosponsor H.R. 3694 (VALID Act).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 48_  
    9 of your state colleagues are already cosponsoring: Rep. Sean Casten (D-IL-06), Rep. Danny K. Davis (D-IL-07), Rep. Jesús G. "Chuy" García (D-IL-04), 6 more.
 4. **Cosponsor H.R. 2036 (Credit for Caring Act).** _Cut costs for caregivers and young families · [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036) · priority 48_  
@@ -20,10 +20,10 @@ Representative for IL-15 · 5.8 years in the House
    4 of your state colleagues are already cosponsoring: Rep. Danny K. Davis (D-IL-07), Rep. Raja Krishnamoorthi (D-IL-08), Rep. Darin LaHood (R-IL-16), 1 more.
 6. **Cosponsor H.R. 2048 (Metastatic Breast Cancer Access to Care Act).** _Protect access to care · [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048) · priority 48_  
    12 of your state colleagues are already cosponsoring: Rep. Mike Bost (R-IL-12), Rep. Nikki Budzinski (D-IL-13), Rep. Sean Casten (D-IL-06), 9 more.
-7. **Cosponsor H.R. 3514 (Improving Seniors' Timely Access to Care Act) before it reaches the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 45_  
-   It cleared committee (committee vote 42-0). 13 of your state colleagues are on it: Rep. Mike Bost (R-IL-12), Rep. Nikki Budzinski (D-IL-13), Rep. Danny K. Davis (D-IL-07), 10 more.
-8. **Cosponsor H.R. 3289 (Fiscal Commission Act).** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 42_  
+7. **Cosponsor H.R. 3289 (Fiscal Commission Act).** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 42_  
    2 of your state colleagues are already cosponsoring: Rep. Mike Quigley (D-IL-05), Rep. Bradley Scott Schneider (D-IL-10).
+8. **Cosponsor H.R. 4642 (Fiscal Contingency Preparedness Act) before it reaches the floor.** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 35_  
+   It cleared committee (committee vote 39-1).
 
 ## Talking points
 
@@ -34,8 +34,8 @@ Representative for IL-15 · 5.8 years in the House
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
-- 1 of your IL colleagues is on it: Lauren Underwood.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
+- 2 of your IL colleagues are on it: Eric Sorensen, Lauren Underwood.
 
 **H.R. 3694, VALID Act: Lower housing and home energy costs**
 - Improves veterans' access to and understanding of VA home loans.
@@ -70,4 +70,4 @@ Representative for IL-15 · 5.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

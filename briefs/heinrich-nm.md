@@ -1,15 +1,15 @@
 # Sen. Martin Heinrich (D-NM)
 
-Senator for NM · 13.8 years in the Senate
+Senator for NM · 13.9 years in the Senate
 
-**Priority tier A** · leverage score 68 (rank 21 of 100 in the Senate) · supports 2 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 68 (rank 25 of 100 in the Senate) · supports 2 of 5 caucus bills in their chamber
 
 **Committees:** Joint Economic Committee; Appropriations; Energy and Natural Resources (Ranking Member); Intelligence
 
 ## Top actions
 
 1. **Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 85_  
-   You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.
+   You voted no on cloture. It passed the House 417-3 and needs 4 more votes in the Senate.
 2. **Ask Sen. Mike Lee to mark up S. 5653.** _Speed up permits for energy and infrastructure · [S. 5653](https://www.congress.gov/bill/119th-congress/senate-bill/5653) · priority 72_  
    As ranking member you can bring the minority votes. It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).
 3. **Back on-time passage of all 12 appropriations bills in committee.** _Fund the government on time · priority 50_  
@@ -21,7 +21,7 @@ Senator for NM · 13.8 years in the Senate
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted nay.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -59,4 +59,4 @@ Senator for NM · 13.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

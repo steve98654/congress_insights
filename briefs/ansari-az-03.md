@@ -1,8 +1,8 @@
 # Rep. Yassamin Ansari (D-AZ-03)
 
-Representative for AZ-03 · 1.8 years in the House
+Representative for AZ-03 · 1.9 years in the House
 
-**Priority tier C** · leverage score 44 (rank 417 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
+**Priority tier C** · leverage score 38 (rank 423 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
 
 **Committees:** Natural Resources; Oversight and Government Reform
 
@@ -10,30 +10,29 @@ Representative for AZ-03 · 1.8 years in the House
 
 1. **Cosponsor H.R. 2048 (Metastatic Breast Cancer Access to Care Act).** _Protect access to care · [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048) · priority 48_  
    3 of your state colleagues are already cosponsoring: Rep. Juan Ciscomani (R-AZ-06), Rep. Adelita S. Grijalva (D-AZ-07), Rep. Greg Stanton (D-AZ-04).
-2. **Cosponsor H.R. 3514 (Improving Seniors' Timely Access to Care Act) before it reaches the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 45_  
-   It cleared committee (committee vote 42-0). 4 of your state colleagues are on it: Rep. Juan Ciscomani (R-AZ-06), Rep. Adelita S. Grijalva (D-AZ-07), Rep. David Schweikert (R-AZ-01), 1 more.
-3. **Cosponsor H.R. 4642 (Fiscal Contingency Preparedness Act) before it reaches the floor.** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 35_  
+2. **Cosponsor H.R. 4642 (Fiscal Contingency Preparedness Act) before it reaches the floor.** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 35_  
    It cleared committee (committee vote 39-1).
-4. **Cosponsor H.R. 8870 (BUILD America 250 Act) before it reaches the floor.** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 35_  
+3. **Cosponsor H.R. 8870 (BUILD America 250 Act) before it reaches the floor.** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 35_  
    It cleared committee (committee vote 62-2).
 
 ## Talking points
 
 **H.R. 2048, Metastatic Breast Cancer Access to Care Act: Protect access to care**
 - Ends the waiting periods for Social Security disability benefits and Medicare for people with metastatic breast cancer.
-- 272 members back it: 79 Republicans and 189 Democrats, including 40 Problem Solvers.
+- 274 members back it: 80 Republicans and 190 Democrats, including 40 Problem Solvers.
 - 3 of your AZ colleagues are on it: Juan Ciscomani, Adelita S. Grijalva, Greg Stanton.
-
-**H.R. 3514, Improving Seniors' Timely Access to Care Act: Protect access to care**
-- Modernizes Medicare Advantage prior authorization so seniors are not delayed.
-- 309 members back it: 138 Republicans and 168 Democrats, including 39 Problem Solvers.
-- 4 of your AZ colleagues are on it: Juan Ciscomani, Adelita S. Grijalva, David Schweikert and others.
 
 **H.R. 4642, Fiscal Contingency Preparedness Act: Stabilize the national debt**
 - Requires annual fiscal stress tests of the government's ability to handle downturns, security threats and other emergencies.
 - 23 members back it: 12 Republicans and 11 Democrats, including 10 Problem Solvers.
 - CBO published a cost estimate on 2026-04-13 (as ordered reported by the House Committee on Oversight and Government Reform on March 18, 2026).
 - [CBO cost estimate](https://www.cbo.gov/publication/62331)
+
+**H.R. 8870, BUILD America 250 Act: Rebuild roads, transit and first-responder facilities**
+- Multi-year surface transportation reauthorization with faster project approvals and more state flexibility.
+- 6 members back it: 4 Republicans and 2 Democrats.
+- CBO published a cost estimate on 2026-09-30 (as ordered reported by the House Committee on Transportation and Infrastructure on May 22, 2026).
+- [CBO cost estimate](https://www.cbo.gov/publication/62817)
 
 ## Position on each goal
 
@@ -63,4 +62,4 @@ Representative for AZ-03 · 1.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

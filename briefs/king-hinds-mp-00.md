@@ -1,8 +1,8 @@
 # Del. Kimberlyn King-Hinds (R-MP-00)
 
-Representative for MP-00 · 1.8 years in the House
+Representative for MP-00 · 1.9 years in the House
 
-**Priority tier B** · leverage score 34 (rank 437 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 34 (rank 430 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
 
 **Committees:** Small Business; Transportation and Infrastructure; Veterans' Affairs
 
@@ -45,4 +45,4 @@ Representative for MP-00 · 1.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

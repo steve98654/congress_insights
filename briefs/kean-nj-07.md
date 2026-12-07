@@ -1,8 +1,8 @@
 # Rep. Thomas H. Kean, Jr. (R-NJ-07)
 
-Representative for NJ-07 · 3.8 years in the House · Problem Solvers Caucus member
+Representative for NJ-07 · 3.9 years in the House · Problem Solvers Caucus member
 
-**Priority tier A** · leverage score 66 (rank 120 of 439 in the House) · supports 9 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 66 (rank 115 of 439 in the House) · supports 9 of 20 caucus bills in their chamber
 
 **Committees:** Energy and Commerce; Foreign Affairs
 
@@ -10,20 +10,20 @@ Representative for NJ-07 · 3.8 years in the House · Problem Solvers Caucus mem
 
 1. **Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Energy and Commerce, where you sit.** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 73_  
    Committee cosponsors decide whether a bill gets marked up. It has 49 sponsors and cosponsors (2 R, 47 D, 9 PSC).
-2. **Press leadership to bring H.R. 3514 (Improving Seniors' Timely Access to Care Act) to the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 60_  
-   You cosponsor it and it has cleared committee (committee vote 42-0).
-3. **Press for a markup of H.R. 5269 (RESULTS Act) in Energy and Commerce, where you sit.** _Protect access to care · [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269) · priority 60_  
+2. **Press for a markup of H.R. 5269 (RESULTS Act) in Energy and Commerce, where you sit.** _Protect access to care · [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269) · priority 60_  
    You already cosponsor it, and your committee is where it is stuck.
-4. **Press for a markup of H.R. 7116 (SEPSIS Act) in Energy and Commerce, where you sit.** _Protect access to care · [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116) · priority 60_  
+3. **Press for a markup of H.R. 7116 (SEPSIS Act) in Energy and Commerce, where you sit.** _Protect access to care · [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116) · priority 60_  
    You already cosponsor it, and your committee is where it is stuck.
-5. **Cosponsor H.R. 1464 (MODERN WIC Act).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 57_  
+4. **Cosponsor H.R. 1464 (MODERN WIC Act).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 57_  
    It is PSC-endorsed and you are a caucus member. 2 of your state colleagues are already cosponsoring: Rep. LaMonica McIver (D-NJ-10), Rep. Nellie Pou (D-NJ-09).
-6. **Cosponsor H.R. 3289 (Fiscal Commission Act).** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 51_  
+5. **Cosponsor H.R. 3289 (Fiscal Commission Act).** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 51_  
    It is PSC-endorsed and you are a caucus member. 1 of your state colleagues is already cosponsoring: Rep. Herbert C. Conaway, Jr. (D-NJ-03).
-7. **Cosponsor H.R. 10378 (TRUST Act).** _End partisan gerrymandering · [H.R. 10378](https://www.congress.gov/bill/119th-congress/house-bill/10378) · priority 51_  
+6. **Cosponsor H.R. 10378 (TRUST Act).** _End partisan gerrymandering · [H.R. 10378](https://www.congress.gov/bill/119th-congress/house-bill/10378) · priority 51_  
    It is PSC-endorsed and you are a caucus member. 1 of your state colleagues is already cosponsoring: Rep. Donald Norcross (D-NJ-01).
-8. **Cosponsor H.R. 10379 (MAPS Act).** _End partisan gerrymandering · [H.R. 10379](https://www.congress.gov/bill/119th-congress/house-bill/10379) · priority 51_  
+7. **Cosponsor H.R. 10379 (MAPS Act).** _End partisan gerrymandering · [H.R. 10379](https://www.congress.gov/bill/119th-congress/house-bill/10379) · priority 51_  
    It is PSC-endorsed and you are a caucus member. 1 of your state colleagues is already cosponsoring: Rep. Donald Norcross (D-NJ-01).
+8. **Cosponsor H.R. 4642 (Fiscal Contingency Preparedness Act) before it reaches the floor.** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 50_  
+   It cleared committee (committee vote 39-1).
 
 ## Talking points
 
@@ -32,16 +32,16 @@ Representative for NJ-07 · 3.8 years in the House · Problem Solvers Caucus mem
 - 49 members back it: 2 Republicans and 47 Democrats, including 9 Problem Solvers.
 - 1 of your NJ colleagues is on it: Josh Gottheimer.
 
-**H.R. 3514, Improving Seniors' Timely Access to Care Act: Protect access to care**
-- Modernizes Medicare Advantage prior authorization so seniors are not delayed.
-- 309 members back it: 138 Republicans and 168 Democrats, including 39 Problem Solvers.
-- 8 of your NJ colleagues are on it: Herbert C. Conaway, Jr., Josh Gottheimer, Robert Menendez and others.
-- Your record: cosponsor.
-
 **H.R. 5269, RESULTS Act: Protect access to care**
 - Updates Medicare's clinical lab fee schedule and heads off cuts to hundreds of routine tests starting in 2027.
-- 130 members back it: 65 Republicans and 65 Democrats, including 29 Problem Solvers.
+- 132 members back it: 66 Republicans and 66 Democrats, including 29 Problem Solvers.
 - 6 of your NJ colleagues are on it: Herbert C. Conaway, Jr., Josh Gottheimer, Analilia Mejia and others.
+- Your record: cosponsor.
+
+**H.R. 7116, SEPSIS Act: Protect access to care**
+- Strengthens the CDC and HHS response to sepsis and recognizes hospitals with effective programs.
+- 9 members back it: 5 Republicans and 4 Democrats, including 6 Problem Solvers.
+- 2 of your NJ colleagues are on it: Josh Gottheimer, Donald Norcross.
 - Your record: cosponsor.
 
 ## Position on each goal
@@ -72,4 +72,4 @@ Representative for NJ-07 · 3.8 years in the House · Problem Solvers Caucus mem
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

@@ -1,8 +1,8 @@
 # Rep. Linda T. Sánchez (D-CA-38)
 
-Representative for CA-38 · 23.8 years in the House
+Representative for CA-38 · 23.9 years in the House
 
-**Priority tier C** · leverage score 54 (rank 306 of 439 in the House) · supports 5 of 20 caucus bills in their chamber
+**Priority tier C** · leverage score 54 (rank 291 of 439 in the House) · supports 5 of 20 caucus bills in their chamber
 
 **Committees:** Ways and Means
 
@@ -21,9 +21,9 @@ Representative for CA-38 · 23.8 years in the House
 6. **Cosponsor H.R. 3289 (Fiscal Commission Act).** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 48_  
    6 of your state colleagues are already cosponsoring: Rep. Adam Gray (D-CA-13), Rep. Jay Obernolte (R-CA-23), Rep. Scott H. Peters (D-CA-50), 3 more.
 7. **Cosponsor H.R. 3562 (DEFIANCE Act).** _Make AI safe and protect deepfake victims · [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562) · priority 48_  
-   6 of your state colleagues are already cosponsoring: Rep. Jim Costa (D-CA-21), Rep. J. Luis Correa (D-CA-46), Rep. Josh Harder (D-CA-09), 3 more.
-8. **Press leadership to bring H.R. 3514 (Improving Seniors' Timely Access to Care Act) to the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 45_  
-   You cosponsor it and it has cleared committee (committee vote 42-0).
+   7 of your state colleagues are already cosponsoring: Rep. Jim Costa (D-CA-21), Rep. J. Luis Correa (D-CA-46), Rep. Josh Harder (D-CA-09), 4 more.
+8. **Cosponsor H.R. 4642 (Fiscal Contingency Preparedness Act) before it reaches the floor.** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 40_  
+   It cleared committee (committee vote 39-1). 1 of your state colleagues is on it: Rep. Scott H. Peters (D-CA-50).
 
 ## Talking points
 
@@ -35,14 +35,14 @@ Representative for CA-38 · 23.8 years in the House
 
 **H.R. 5269, RESULTS Act: Protect access to care**
 - Updates Medicare's clinical lab fee schedule and heads off cuts to hundreds of routine tests starting in 2027.
-- 130 members back it: 65 Republicans and 65 Democrats, including 29 Problem Solvers.
+- 132 members back it: 66 Republicans and 66 Democrats, including 29 Problem Solvers.
 - 14 of your CA colleagues are on it: Julia Brownley, Ami Bera, Nanette Diaz Barragán and others.
 - Your record: cosponsor.
 
 **H.R. 2048, Metastatic Breast Cancer Access to Care Act: Protect access to care**
 - Ends the waiting periods for Social Security disability benefits and Medicare for people with metastatic breast cancer.
-- 272 members back it: 79 Republicans and 189 Democrats, including 40 Problem Solvers.
-- 44 of your CA colleagues are on it: Pete Aguilar, Julia Brownley, Ami Bera and others.
+- 274 members back it: 80 Republicans and 190 Democrats, including 40 Problem Solvers.
+- 45 of your CA colleagues are on it: Pete Aguilar, Julia Brownley, Ami Bera and others.
 - Your record: cosponsor.
 
 ## Position on each goal
@@ -73,4 +73,4 @@ Representative for CA-38 · 23.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

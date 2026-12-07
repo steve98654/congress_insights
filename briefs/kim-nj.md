@@ -1,15 +1,15 @@
 # Sen. Andy Kim (D-NJ)
 
-Senator for NJ · 1.9 years in the Senate
+Senator for NJ · 2 years in the Senate
 
-**Priority tier B** · leverage score 64 (rank 38 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 64 (rank 39 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Banking, Housing, and Urban Affairs; Commerce, Science, and Transportation; Health, Education, Labor, and Pensions; Homeland Security and Governmental Affairs; Aging
 
 ## Top actions
 
 1. **Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 80_  
-   You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.
+   You voted no on cloture. It passed the House 417-3 and needs 4 more votes in the Senate.
 2. **Introduce a Senate companion to H.R. 4642 (Fiscal Contingency Preparedness Act) with Sen. Ashley Moody (R-FL).** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 50_  
    There is no Senate version yet, and you sit on Homeland Security and Governmental Affairs (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 23 sponsors and cosponsors (12 R, 11 D, 10 PSC).
 3. **Introduce a Senate companion to H.R. 8870 (BUILD America 250 Act) with Sen. Bernie Moreno (R-OH).** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 50_  
@@ -32,7 +32,7 @@ Senator for NJ · 1.9 years in the Senate
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - 4 of your NJ colleagues are on it: Josh Gottheimer, Thomas H. Kean, Jr., Christopher H. Smith and others.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted nay.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -77,4 +77,4 @@ Senator for NJ · 1.9 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

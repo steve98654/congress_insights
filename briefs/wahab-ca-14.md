@@ -1,8 +1,8 @@
 # Rep. Aisha Wahab (D-CA-14)
 
-Representative for CA-14 · 0.2 years in the House
+Representative for CA-14 · 0.3 years in the House
 
-**Priority tier C** · leverage score 48 (rank 356 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
+**Priority tier C** · leverage score 48 (rank 350 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
 
 ## Top actions
 
@@ -19,9 +19,9 @@ Representative for CA-14 · 0.2 years in the House
 6. **Cosponsor H.R. 5269 (RESULTS Act).** _Protect access to care · [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269) · priority 48_  
    15 of your state colleagues are already cosponsoring: Rep. Julia Brownley (D-CA-26), Rep. Ami Bera (D-CA-06), Rep. Nanette Diaz Barragán (D-CA-44), 12 more.
 7. **Cosponsor H.R. 2048 (Metastatic Breast Cancer Access to Care Act).** _Protect access to care · [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048) · priority 48_  
-   45 of your state colleagues are already cosponsoring: Rep. Pete Aguilar (D-CA-33), Rep. Julia Brownley (D-CA-26), Rep. Ami Bera (D-CA-06), 42 more.
+   46 of your state colleagues are already cosponsoring: Rep. Pete Aguilar (D-CA-33), Rep. Julia Brownley (D-CA-26), Rep. Ami Bera (D-CA-06), 43 more.
 8. **Cosponsor H.R. 3562 (DEFIANCE Act).** _Make AI safe and protect deepfake victims · [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562) · priority 48_  
-   6 of your state colleagues are already cosponsoring: Rep. Jim Costa (D-CA-21), Rep. J. Luis Correa (D-CA-46), Rep. Josh Harder (D-CA-09), 3 more.
+   7 of your state colleagues are already cosponsoring: Rep. Jim Costa (D-CA-21), Rep. J. Luis Correa (D-CA-46), Rep. Josh Harder (D-CA-09), 4 more.
 
 ## Talking points
 
@@ -68,4 +68,4 @@ Representative for CA-14 · 0.2 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

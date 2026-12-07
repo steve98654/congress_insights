@@ -2,14 +2,14 @@
 
 Senator for HI · 13.9 years in the Senate · Senate Democratic Conference Deputy Secretary
 
-**Priority tier B** · leverage score 64 (rank 37 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 64 (rank 38 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
 
 **Committees:** Appropriations; Commerce, Science, and Transportation; Foreign Relations; Indian Affairs (Vice Chairman); Ethics
 
 ## Top actions
 
 1. **Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 80_  
-   You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.
+   You voted no on cloture. It passed the House 417-3 and needs 4 more votes in the Senate.
 2. **Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit).** _Fund the government on time · priority 65_  
    Your THUD subcommittee seat decides this. The PSC letter flags about $10B in highway cuts, $5B for airports and $4B for transit.
 3. **Introduce a Senate companion to H.R. 8870 (BUILD America 250 Act) with Sen. Deb Fischer (R-NE).** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 50_  
@@ -21,7 +21,7 @@ Senator for HI · 13.9 years in the Senate · Senate Democratic Conference Deput
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted nay.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -60,4 +60,4 @@ Senator for HI · 13.9 years in the Senate · Senate Democratic Conference Deput
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

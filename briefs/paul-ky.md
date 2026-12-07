@@ -1,8 +1,8 @@
 # Sen. Rand Paul (R-KY)
 
-Senator for KY · 15.8 years in the Senate
+Senator for KY · 15.9 years in the Senate
 
-**Priority tier A** · leverage score 61 (rank 46 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 61 (rank 49 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Foreign Relations; Health, Education, Labor, and Pensions; Homeland Security and Governmental Affairs (Chairman); Small Business and Entrepreneurship
 
@@ -12,7 +12,7 @@ Senator for KY · 15.8 years in the Senate
    There is no Senate version yet, and you sit on Homeland Security and Governmental Affairs (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 23 sponsors and cosponsors (12 R, 11 D, 10 PSC).
 2. **Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit.** _Protect access to care · [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929) · priority 60_  
    It has 9 sponsors and cosponsors (4 R, 5 D, 0 PSC).
-3. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Adam B. Schiff (D-CA), Sen. John W. Hickenlooper (D-CO).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
+3. **Help find the 4 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Adam B. Schiff (D-CA), Sen. John W. Hickenlooper (D-CO).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 4. **Introduce a Senate companion to H.R. 3289 (Fiscal Commission Act) with Sen. Andy Kim (D-NJ).** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 55_  
    There is no Senate version yet, and you sit on Homeland Security and Governmental Affairs (likely committee of jurisdiction). The House bill is in committee with 43 sponsors and cosponsors (22 R, 21 D, 13 PSC).
@@ -38,7 +38,7 @@ Senator for KY · 15.8 years in the Senate
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 4 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -61,9 +61,9 @@ Senator for KY · 15.8 years in the Senate
 
 ## Cross-party partners
 
+- [Sen. Christopher A. Coons (D-DE)](coons-de.md): shared committees: Foreign Relations, Small Business and Entrepreneurship
 - [Sen. Christopher Murphy (D-CT)](murphy-ct.md): shared committees: Foreign Relations, Health, Education, Labor, and Pensions
 - [Sen. Andy Kim (D-NJ)](kim-nj.md): shared committees: Homeland Security and Governmental Affairs, Health, Education, Labor, and Pensions
-- [Sen. Christopher A. Coons (D-DE)](coons-de.md): shared committees: Foreign Relations, Small Business and Entrepreneurship
 
 ## Sources
 
@@ -71,4 +71,4 @@ Senator for KY · 15.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

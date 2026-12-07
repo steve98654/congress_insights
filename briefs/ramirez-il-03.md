@@ -1,8 +1,8 @@
 # Rep. Delia C. Ramirez (D-IL-03)
 
-Representative for IL-03 · 3.8 years in the House
+Representative for IL-03 · 3.9 years in the House
 
-**Priority tier C** · leverage score 48 (rank 371 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
+**Priority tier C** · leverage score 48 (rank 362 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
 **Committees:** Homeland Security; Veterans' Affairs
 
@@ -16,8 +16,8 @@ Representative for IL-03 · 3.8 years in the House
    4 of your state colleagues are already cosponsoring: Rep. Danny K. Davis (D-IL-07), Rep. Raja Krishnamoorthi (D-IL-08), Rep. Darin LaHood (R-IL-16), 1 more.
 4. **Cosponsor H.R. 2048 (Metastatic Breast Cancer Access to Care Act).** _Protect access to care · [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048) · priority 48_  
    12 of your state colleagues are already cosponsoring: Rep. Mike Bost (R-IL-12), Rep. Nikki Budzinski (D-IL-13), Rep. Sean Casten (D-IL-06), 9 more.
-5. **Cosponsor H.R. 3514 (Improving Seniors' Timely Access to Care Act) before it reaches the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 45_  
-   It cleared committee (committee vote 42-0). 13 of your state colleagues are on it: Rep. Mike Bost (R-IL-12), Rep. Nikki Budzinski (D-IL-13), Rep. Danny K. Davis (D-IL-07), 10 more.
+5. **Cosponsor H.R. 1464 (MODERN WIC Act).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 42_  
+   2 of your state colleagues are already cosponsoring: Rep. Eric Sorensen (D-IL-17), Rep. Lauren Underwood (D-IL-14).
 6. **Cosponsor H.R. 3289 (Fiscal Commission Act).** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 42_  
    2 of your state colleagues are already cosponsoring: Rep. Mike Quigley (D-IL-05), Rep. Bradley Scott Schneider (D-IL-10).
 7. **Cosponsor H.R. 4642 (Fiscal Contingency Preparedness Act) before it reaches the floor.** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 35_  
@@ -39,7 +39,7 @@ Representative for IL-03 · 3.8 years in the House
 
 **H.R. 5269, RESULTS Act: Protect access to care**
 - Updates Medicare's clinical lab fee schedule and heads off cuts to hundreds of routine tests starting in 2027.
-- 130 members back it: 65 Republicans and 65 Democrats, including 29 Problem Solvers.
+- 132 members back it: 66 Republicans and 66 Democrats, including 29 Problem Solvers.
 - 4 of your IL colleagues are on it: Danny K. Davis, Raja Krishnamoorthi, Darin LaHood and others.
 
 ## Position on each goal
@@ -49,7 +49,7 @@ Representative for IL-03 · 3.8 years in the House
 | Fund the government on time | committee work | - | 0 |
 | Keep data center power costs off household bills | [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) | voted nay | 0 |
 | Lower housing and home energy costs | [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876), [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) | - | 48 |
-| Cut costs for caregivers and young families | [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036), [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) | cosponsor | 0 |
+| Cut costs for caregivers and young families | [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036), [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) | cosponsor | 42 |
 | Stabilize the national debt | [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289), [H.R. 222](https://www.congress.gov/bill/119th-congress/house-bill/222), [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) | - | 42 |
 | Protect access to care | [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514), [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269), [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116), [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929), [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048), [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) | - | 48 |
 | Rebuild roads, transit and first-responder facilities | [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870), [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) | - | 35 |
@@ -70,4 +70,4 @@ Representative for IL-03 · 3.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

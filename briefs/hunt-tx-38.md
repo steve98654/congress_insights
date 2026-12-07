@@ -1,8 +1,8 @@
 # Rep. Wesley Hunt (R-TX-38)
 
-Representative for TX-38 · 3.8 years in the House · Leaving Congress in January (seeking other office: Ran for U.S. Senate)
+Representative for TX-38 · 3.9 years in the House · Leaving Congress in January (seeking other office: Ran for U.S. Senate)
 
-**Priority tier B** · leverage score 68 (rank 88 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 68 (rank 86 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
 
 **Committees:** Natural Resources; Judiciary
 
@@ -67,4 +67,4 @@ Representative for TX-38 · 3.8 years in the House · Leaving Congress in Januar
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

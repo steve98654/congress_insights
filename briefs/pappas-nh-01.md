@@ -1,8 +1,8 @@
 # Rep. Chris Pappas (D-NH-01)
 
-Representative for NH-01 · 7.8 years in the House · Problem Solvers Caucus member · Leaving Congress in January (seeking other office: Running for U.S. Senate)
+Representative for NH-01 · 7.9 years in the House · Problem Solvers Caucus member · Leaving Congress in January (seeking other office: Running for U.S. Senate)
 
-**Priority tier A** · leverage score 81 (rank 18 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 80 (rank 20 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
 
 **Committees:** Transportation and Infrastructure; Veterans' Affairs
 
@@ -12,8 +12,8 @@ Representative for NH-01 · 7.8 years in the House · Problem Solvers Caucus mem
    You lead the bill. It has 8 sponsors and cosponsors (5 R, 3 D, 5 PSC) and has not had a committee vote.
 2. **Ask leadership for a lame-duck vote on H.R. 2979 (BUILD Act for police and fire facilities) as a legacy item, and name a returning lead sponsor for 2027: Rep. Jimmy Panetta (D-CA-19), Rep. Brian K. Fitzpatrick (R-PA-01), 4 more.** _Rebuild roads, transit and first-responder facilities · [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) · priority 88_  
    You are running for another office, and the 119th Congress ends January 3, 2027. Bills not enacted by then die and have to be reintroduced. It is in committee with 8 sponsors and cosponsors (5 R, 3 D, 5 PSC).
-3. **Press leadership to bring H.R. 3514 (Improving Seniors' Timely Access to Care Act) to the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 60_  
-   You cosponsor it and it has cleared committee (committee vote 42-0).
+3. **Use your remaining weeks to press for a vote on H.R. 3514 (Improving Seniors' Timely Access to Care Act) before January 3, 2027.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 55_  
+   You are running for another office, and the 119th Congress ends January 3, 2027. Bills not enacted by then die and have to be reintroduced. Departing members can speak freely on the floor and in conference.
 4. **Cosponsor H.R. 2036 (Credit for Caring Act).** _Cut costs for caregivers and young families · [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036) · priority 51_  
    It is PSC-endorsed and you are a caucus member. 1 of your state colleagues is already cosponsoring: Rep. Maggie Goodlander (D-NH-02).
 5. **Cosponsor H.R. 4642 (Fiscal Contingency Preparedness Act) before it reaches the floor.** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 50_  
@@ -35,7 +35,7 @@ Representative for NH-01 · 7.8 years in the House · Problem Solvers Caucus mem
 
 **H.R. 3514, Improving Seniors' Timely Access to Care Act: Protect access to care**
 - Modernizes Medicare Advantage prior authorization so seniors are not delayed.
-- 309 members back it: 138 Republicans and 168 Democrats, including 39 Problem Solvers.
+- 315 members back it: 139 Republicans and 173 Democrats, including 39 Problem Solvers.
 - 1 of your NH colleagues is on it: Maggie Goodlander.
 - Your record: cosponsor.
 
@@ -53,7 +53,7 @@ Representative for NH-01 · 7.8 years in the House · Problem Solvers Caucus mem
 | Lower housing and home energy costs | [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876), [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) | cosponsor | 18 |
 | Cut costs for caregivers and young families | [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036), [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) | cosponsor | 51 |
 | Stabilize the national debt | [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289), [H.R. 222](https://www.congress.gov/bill/119th-congress/house-bill/222), [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) | - | 50 |
-| Protect access to care | [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514), [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269), [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116), [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929), [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048), [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) | cosponsor | 60 |
+| Protect access to care | [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514), [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269), [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116), [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929), [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048), [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) | cosponsor | 55 |
 | Rebuild roads, transit and first-responder facilities | [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870), [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) | sponsor | 90 |
 | Make AI safe and protect deepfake victims | [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562), [S. 1837](https://www.congress.gov/bill/119th-congress/senate-bill/1837) | - | 45 |
 | Speed up permits for energy and infrastructure | [S. 5653](https://www.congress.gov/bill/119th-congress/senate-bill/5653) | - | 0 |
@@ -72,4 +72,4 @@ Representative for NH-01 · 7.8 years in the House · Problem Solvers Caucus mem
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-07 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
