@@ -1,6 +1,6 @@
 # Rep. Brendan F. Boyle (D-PA-02)
 
-Representative for PA-02 · 11.8 years in the House
+Representative for PA-02 · 12 years in the House
 
 **Priority tier A** · leverage score 74 (rank 29 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
@@ -9,7 +9,7 @@ Representative for PA-02 · 11.8 years in the House
 ## Top actions
 
 1. **Ask Rep. Jodey C. Arrington to schedule a markup of H.R. 3289, and cosponsor it.** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 80_  
-   As ranking member you can offer minority votes to get it marked up. It has 43 sponsors and cosponsors (22 R, 21 D, 13 PSC).
+   As ranking member you can offer minority votes to get it marked up. It has 45 sponsors and cosponsors (23 R, 22 D, 14 PSC).
 2. **Ask Rep. Jodey C. Arrington to schedule a markup of H.R. 222, and cosponsor it.** _Stabilize the national debt · [H.R. 222](https://www.congress.gov/bill/119th-congress/house-bill/222) · priority 80_  
    As ranking member you can offer minority votes to get it marked up. It has 8 sponsors and cosponsors (6 R, 2 D, 5 PSC).
 3. **Press for a markup of H.R. 2036 (Credit for Caring Act) in Ways and Means, where you sit.** _Cut costs for caregivers and young families · [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036) · priority 55_  
@@ -29,7 +29,7 @@ Representative for PA-02 · 11.8 years in the House
 
 **H.R. 3289, Fiscal Commission Act: Stabilize the national debt**
 - Creates a congressionally led bipartisan commission to propose ways to stabilize the debt.
-- 43 members back it: 22 Republicans and 21 Democrats, including 13 Problem Solvers.
+- 45 members back it: 23 Republicans and 22 Democrats, including 14 Problem Solvers.
 - 3 of your PA colleagues are on it: Brian K. Fitzpatrick, Chrissy Houlahan, Lloyd Smucker.
 
 **H.R. 222, Sustainable Budget Act: Stabilize the national debt**
@@ -71,4 +71,4 @@ Representative for PA-02 · 11.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-21 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

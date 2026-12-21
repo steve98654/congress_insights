@@ -903,11 +903,15 @@
   }
  ],
  "cosponsors_complete": true,
- "summary": null,
+ "summary": {
+  "text": "Credit for Caring Act of 2025 This bill allows&nbsp;a federal tax credit for eligible caregivers for 30% of the long-term care expenses that exceed $2,000 in a taxable year&nbsp;and are paid to provide care to certain relatives. The tax credit may not exceed $5,000 per&nbsp;year (adjusted for inflation). (Conditions and limitations apply.) The bill defines an eligible caregiver as an individual who has earned income exceeding $7,500 and incurs qualified expenses (e.g., travel costs, counseling, and assistive technologies) providing care to an individual who is certified by a licensed health care practitioner as needing long-term care for a specified period and is any of the following with respect to the taxpayer: spouse; child or grandchild; brother, sister, stepbrother, or stepsister; father or mother or an ancestor of either; stepfather or stepmother; niece or nephew; aunt or uncle; in-law; or member of the household. The tax credit is reduced for individuals with a modified adjusted gross income (MAGI) exceeding $75,000 (adjusted for inflation) or married individuals with a MAGI exceeding $150,000 (adjusted for inflation) and a joint tax return.",
+  "version": "Introduced in House",
+  "date": "2025-03-11"
+ },
  "cbo": [],
  "policy_area": "Taxation",
  "status": "in_committee",
  "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2036.xml",
- "fetched": "2026-11-04",
+ "fetched": "2026-12-21",
  "fetched_via": "govinfo BILLSTATUS XML"
 }

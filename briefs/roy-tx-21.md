@@ -1,15 +1,15 @@
 # Rep. Chip Roy (R-TX-21)
 
-Representative for TX-21 · 7.8 years in the House · Leaving Congress in January (seeking other office: Running for Texas attorney general)
+Representative for TX-21 · 8 years in the House · Leaving Congress in January (seeking other office: Running for Texas attorney general)
 
-**Priority tier B** · leverage score 68 (rank 83 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 68 (rank 81 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
 
 **Committees:** Rules; Budget; Judiciary
 
 ## Top actions
 
 1. **Cosponsor H.R. 3289 (Fiscal Commission Act). It is waiting in Rules, where you sit.** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 68_  
-   Committee cosponsors decide whether a bill gets marked up. It has 43 sponsors and cosponsors (22 R, 21 D, 13 PSC).
+   Committee cosponsors decide whether a bill gets marked up. It has 45 sponsors and cosponsors (23 R, 22 D, 14 PSC).
 2. **Cosponsor H.R. 222 (Sustainable Budget Act). It is waiting in Rules, where you sit.** _Stabilize the national debt · [H.R. 222](https://www.congress.gov/bill/119th-congress/house-bill/222) · priority 68_  
    Committee cosponsors decide whether a bill gets marked up. It has 8 sponsors and cosponsors (6 R, 2 D, 5 PSC).
 3. **Cosponsor H.R. 2979 (BUILD Act for police and fire facilities). It is waiting in Judiciary, where you sit.** _Rebuild roads, transit and first-responder facilities · [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) · priority 68_  
@@ -29,7 +29,7 @@ Representative for TX-21 · 7.8 years in the House · Leaving Congress in Januar
 
 **H.R. 3289, Fiscal Commission Act: Stabilize the national debt**
 - Creates a congressionally led bipartisan commission to propose ways to stabilize the debt.
-- 43 members back it: 22 Republicans and 21 Democrats, including 13 Problem Solvers.
+- 45 members back it: 23 Republicans and 22 Democrats, including 14 Problem Solvers.
 - 2 of your TX colleagues are on it: Henry Cuellar, Marc A. Veasey.
 
 **H.R. 222, Sustainable Budget Act: Stabilize the national debt**
@@ -49,7 +49,7 @@ Representative for TX-21 · 7.8 years in the House · Leaving Congress in Januar
 | Lower housing and home energy costs | [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876), [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) | - | 48 |
 | Cut costs for caregivers and young families | [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036), [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) | - | 48 |
 | Stabilize the national debt | [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289), [H.R. 222](https://www.congress.gov/bill/119th-congress/house-bill/222), [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) | - | 68 |
-| Protect access to care | [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514), [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269), [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116), [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929), [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048), [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) | - | 60 |
+| Protect access to care | [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514), [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269), [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116), [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929), [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048), [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) | - | 48 |
 | Rebuild roads, transit and first-responder facilities | [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870), [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) | - | 68 |
 | Make AI safe and protect deepfake victims | [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562), [S. 1837](https://www.congress.gov/bill/119th-congress/senate-bill/1837) | - | 0 |
 | Speed up permits for energy and infrastructure | [S. 5653](https://www.congress.gov/bill/119th-congress/senate-bill/5653) | - | 0 |
@@ -68,4 +68,4 @@ Representative for TX-21 · 7.8 years in the House · Leaving Congress in Januar
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-21 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

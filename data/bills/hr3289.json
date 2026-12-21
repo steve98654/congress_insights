@@ -287,6 +287,18 @@
    "party": "D",
    "state": "GA",
    "date": "2026-03-03"
+  },
+  {
+   "bioguide": "D000629",
+   "party": "D",
+   "state": "KS",
+   "date": "2026-12-17"
+  },
+  {
+   "bioguide": "L000598",
+   "party": "R",
+   "state": "NY",
+   "date": "2026-12-17"
   }
  ],
  "cosponsors_complete": true,
@@ -295,6 +307,6 @@
  "policy_area": "Congress",
  "status": "in_committee",
  "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3289.xml",
- "fetched": "2026-11-04",
+ "fetched": "2026-12-21",
  "fetched_via": "govinfo BILLSTATUS XML"
 }

@@ -1,8 +1,8 @@
 # Rep. Paul Tonko (D-NY-20)
 
-Representative for NY-20 · 17.8 years in the House
+Representative for NY-20 · 18 years in the House
 
-**Priority tier B** · leverage score 68 (rank 72 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 68 (rank 70 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
 
 **Committees:** Energy and Commerce; Budget
 
@@ -11,15 +11,15 @@ Representative for NY-20 · 17.8 years in the House
 1. **Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Energy and Commerce, where you sit.** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 68_  
    Committee cosponsors decide whether a bill gets marked up. It has 49 sponsors and cosponsors (2 R, 47 D, 9 PSC).
 2. **Cosponsor H.R. 3289 (Fiscal Commission Act). It is waiting in Budget, where you sit.** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 68_  
-   Committee cosponsors decide whether a bill gets marked up. It has 43 sponsors and cosponsors (22 R, 21 D, 13 PSC).
+   Committee cosponsors decide whether a bill gets marked up. It has 45 sponsors and cosponsors (23 R, 22 D, 14 PSC).
 3. **Cosponsor H.R. 222 (Sustainable Budget Act). It is waiting in Budget, where you sit.** _Stabilize the national debt · [H.R. 222](https://www.congress.gov/bill/119th-congress/house-bill/222) · priority 68_  
    Committee cosponsors decide whether a bill gets marked up. It has 8 sponsors and cosponsors (6 R, 2 D, 5 PSC).
 4. **Cosponsor H.R. 7116 (SEPSIS Act). It is waiting in Energy and Commerce, where you sit.** _Protect access to care · [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116) · priority 68_  
-   Committee cosponsors decide whether a bill gets marked up. It has 8 sponsors and cosponsors (5 R, 3 D, 6 PSC).
+   Committee cosponsors decide whether a bill gets marked up. It has 9 sponsors and cosponsors (5 R, 4 D, 6 PSC).
 5. **Press for a markup of H.R. 5269 (RESULTS Act) in Energy and Commerce, where you sit.** _Protect access to care · [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269) · priority 55_  
    You already cosponsor it, and your committee is where it is stuck.
 6. **Cosponsor H.R. 3562 (DEFIANCE Act).** _Make AI safe and protect deepfake victims · [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562) · priority 48_  
-   9 of your state colleagues are already cosponsoring: Rep. Andrew R. Garbarino (R-NY-02), Rep. Nick LaLota (R-NY-01), Rep. Michael Lawler (R-NY-17), 6 more.
+   10 of your state colleagues are already cosponsoring: Rep. Andrew R. Garbarino (R-NY-02), Rep. Nick LaLota (R-NY-01), Rep. Michael Lawler (R-NY-17), 7 more.
 7. **Cosponsor H.R. 10378 (TRUST Act).** _End partisan gerrymandering · [H.R. 10378](https://www.congress.gov/bill/119th-congress/house-bill/10378) · priority 48_  
    3 of your state colleagues are already cosponsoring: Rep. Nick LaLota (R-NY-01), Rep. Michael Lawler (R-NY-17), Rep. Thomas R. Suozzi (D-NY-03).
 8. **Cosponsor H.R. 10379 (MAPS Act).** _End partisan gerrymandering · [H.R. 10379](https://www.congress.gov/bill/119th-congress/house-bill/10379) · priority 48_  
@@ -34,8 +34,8 @@ Representative for NY-20 · 17.8 years in the House
 
 **H.R. 3289, Fiscal Commission Act: Stabilize the national debt**
 - Creates a congressionally led bipartisan commission to propose ways to stabilize the debt.
-- 43 members back it: 22 Republicans and 21 Democrats, including 13 Problem Solvers.
-- 1 of your NY colleagues is on it: Thomas R. Suozzi.
+- 45 members back it: 23 Republicans and 22 Democrats, including 14 Problem Solvers.
+- 2 of your NY colleagues are on it: Nick LaLota, Thomas R. Suozzi.
 
 **H.R. 222, Sustainable Budget Act: Stabilize the national debt**
 - Sets up a bipartisan panel to draft a plan to balance the budget within 10 years.
@@ -70,4 +70,4 @@ Representative for NY-20 · 17.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-21 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

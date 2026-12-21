@@ -1,6 +1,6 @@
 # Rep. Jodey C. Arrington (R-TX-19)
 
-Representative for TX-19 · 9.8 years in the House · Leaving Congress in January (retiring)
+Representative for TX-19 · 10 years in the House · Leaving Congress in January (retiring)
 
 **Priority tier A** · leverage score 88 (rank 10 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
@@ -9,27 +9,27 @@ Representative for TX-19 · 9.8 years in the House · Leaving Congress in Januar
 ## Top actions
 
 1. **Schedule a markup of H.R. 3289 (Fiscal Commission Act) in Budget.** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 95_  
-   As chair you control the committee calendar. The bill is PSC-endorsed with 43 sponsors and cosponsors (22 R, 21 D, 13 PSC).
+   As chair you control the committee calendar. The bill is PSC-endorsed with 45 sponsors and cosponsors (23 R, 22 D, 14 PSC).
 2. **Schedule a markup of H.R. 222 (Sustainable Budget Act) in Budget.** _Stabilize the national debt · [H.R. 222](https://www.congress.gov/bill/119th-congress/house-bill/222) · priority 95_  
    As chair you control the committee calendar. The bill is PSC-endorsed with 8 sponsors and cosponsors (6 R, 2 D, 5 PSC).
 3. **Cosponsor H.R. 2036 (Credit for Caring Act). It is waiting in Ways and Means, where you sit.** _Cut costs for caregivers and young families · [H.R. 2036](https://www.congress.gov/bill/119th-congress/house-bill/2036) · priority 68_  
    Committee cosponsors decide whether a bill gets marked up. It has 146 sponsors and cosponsors (46 R, 98 D, 23 PSC).
 4. **Cosponsor H.R. 5269 (RESULTS Act). It is waiting in Ways and Means, where you sit.** _Protect access to care · [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269) · priority 68_  
-   Committee cosponsors decide whether a bill gets marked up. It has 130 sponsors and cosponsors (65 R, 65 D, 29 PSC).
+   Committee cosponsors decide whether a bill gets marked up. It has 133 sponsors and cosponsors (67 R, 66 D, 29 PSC).
 5. **Cosponsor H.R. 2048 (Metastatic Breast Cancer Access to Care Act). It is waiting in Ways and Means, where you sit.** _Protect access to care · [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048) · priority 68_  
-   Committee cosponsors decide whether a bill gets marked up. It has 272 sponsors and cosponsors (79 R, 189 D, 40 PSC).
-6. **Cosponsor H.R. 3694 (VALID Act).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 48_  
+   Committee cosponsors decide whether a bill gets marked up. It has 274 sponsors and cosponsors (80 R, 190 D, 40 PSC).
+6. **Use your remaining weeks to press for a vote on H.R. 3514 (Improving Seniors' Timely Access to Care Act) before January 3, 2027.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 55_  
+   You are retiring, and the 119th Congress ends January 3, 2027. Bills not enacted by then die and have to be reintroduced. Departing members can speak freely on the floor and in conference.
+7. **Cosponsor H.R. 3694 (VALID Act).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 48_  
    6 of your state colleagues are already cosponsoring: Rep. John R. Carter (R-TX-31), Rep. Joaquin Castro (D-TX-20), Rep. Vicente Gonzalez (D-TX-34), 3 more.
-7. **Cosponsor H.R. 3562 (DEFIANCE Act).** _Make AI safe and protect deepfake victims · [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562) · priority 48_  
+8. **Cosponsor H.R. 3562 (DEFIANCE Act).** _Make AI safe and protect deepfake victims · [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562) · priority 48_  
    4 of your state colleagues are already cosponsoring: Rep. Jasmine Crockett (D-TX-30), Rep. Monica De La Cruz (R-TX-15), Rep. Lance Gooden (R-TX-05), 1 more.
-8. **Press leadership to bring H.R. 3514 (Improving Seniors' Timely Access to Care Act) to the floor.** _Protect access to care · [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) · priority 45_  
-   You cosponsor it and it has cleared committee (committee vote 42-0).
 
 ## Talking points
 
 **H.R. 3289, Fiscal Commission Act: Stabilize the national debt**
 - Creates a congressionally led bipartisan commission to propose ways to stabilize the debt.
-- 43 members back it: 22 Republicans and 21 Democrats, including 13 Problem Solvers.
+- 45 members back it: 23 Republicans and 22 Democrats, including 14 Problem Solvers.
 - 2 of your TX colleagues are on it: Henry Cuellar, Marc A. Veasey.
 
 **H.R. 222, Sustainable Budget Act: Stabilize the national debt**
@@ -69,4 +69,4 @@ Representative for TX-19 · 9.8 years in the House · Leaving Congress in Januar
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-21 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

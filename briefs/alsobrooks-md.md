@@ -1,20 +1,20 @@
 # Sen. Angela D. Alsobrooks (D-MD)
 
-Senator for MD · 1.8 years in the Senate
+Senator for MD · 2 years in the Senate
 
-**Priority tier B** · leverage score 66 (rank 32 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 66 (rank 34 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Banking, Housing, and Urban Affairs; Environment and Public Works; Health, Education, Labor, and Pensions; Aging
 
 ## Top actions
 
 1. **Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 80_  
-   You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.
+   You voted no on cloture. It passed the House 417-3 and needs 5 more votes in the Senate.
 2. **Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit.** _Protect access to care · [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929) · priority 60_  
    It has 9 sponsors and cosponsors (4 R, 5 D, 0 PSC).
 3. **Introduce a Senate companion to H.R. 8870 (BUILD America 250 Act) with Sen. Jim Banks (R-IN).** _Rebuild roads, transit and first-responder facilities · [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870) · priority 50_  
    There is no Senate version yet, and you sit on Banking, Housing, and Urban Affairs (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 6 sponsors and cosponsors (4 R, 2 D, 0 PSC).
-4. **Introduce a Senate companion to H.R. 3876 (LIHEAP Staffing Support Act) with Sen. Jon Husted (R-OH).** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 40_  
+4. **Introduce a Senate companion to H.R. 3876 (LIHEAP Staffing Support Act) with Sen. Jim Banks (R-IN).** _Lower housing and home energy costs · [H.R. 3876](https://www.congress.gov/bill/119th-congress/house-bill/3876) · priority 40_  
    There is no Senate version yet, and you sit on Health, Education, Labor, and Pensions (likely committee of jurisdiction). The House bill is in committee with 49 sponsors and cosponsors (2 R, 47 D, 9 PSC).
 5. **Introduce a Senate companion to H.R. 3694 (VALID Act) with Sen. Jim Banks (R-IN).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 40_  
    There is no Senate version yet, and you sit on Banking, Housing, and Urban Affairs (likely committee of jurisdiction). The House bill is in committee with 95 sponsors and cosponsors (37 R, 58 D, 20 PSC).
@@ -25,7 +25,7 @@ Senator for MD · 1.8 years in the Senate
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 5 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted nay.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -58,9 +58,9 @@ Senator for MD · 1.8 years in the Senate
 
 ## Cross-party partners
 
-- [Sen. Jon Husted (R-OH)](husted-oh.md): shared committees: Aging, Environment and Public Works, Health, Education, Labor, and Pensions
 - [Sen. Jim Banks (R-IN)](banks-in.md): shared committees: Banking, Housing, and Urban Affairs, Health, Education, Labor, and Pensions
 - [Sen. Ashley Moody (R-FL)](moody-fl.md): shared committees: Aging, Health, Education, Labor, and Pensions
+- [Sen. Cynthia M. Lummis (R-WY)](lummis-wy.md): shared committees: Banking, Housing, and Urban Affairs, Environment and Public Works
 
 ## Sources
 
@@ -68,4 +68,4 @@ Senator for MD · 1.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-21 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

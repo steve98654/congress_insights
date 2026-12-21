@@ -1,8 +1,8 @@
 # Sen. John Kennedy (R-LA)
 
-Senator for LA · 9.8 years in the Senate
+Senator for LA · 10 years in the Senate
 
-**Priority tier B** · leverage score 59 (rank 52 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 59 (rank 56 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Appropriations; Banking, Housing, and Urban Affairs; Budget; Judiciary
 
@@ -10,7 +10,7 @@ Senator for LA · 9.8 years in the Senate
 
 1. **Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit).** _Fund the government on time · priority 65_  
    Your THUD subcommittee seat decides this. The PSC letter flags about $10B in highway cuts, $5B for airports and $4B for transit.
-2. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
+2. **Help find the 5 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 55_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 3. **Introduce a Senate companion to H.R. 4642 (Fiscal Contingency Preparedness Act) with Sen. Chris Van Hollen (D-MD).** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 50_  
    There is no Senate version yet, and you sit on Budget (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 23 sponsors and cosponsors (12 R, 11 D, 10 PSC).
@@ -19,7 +19,7 @@ Senator for LA · 9.8 years in the Senate
 5. **Introduce a Senate companion to H.R. 3694 (VALID Act) with Sen. Chris Van Hollen (D-MD).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 40_  
    There is no Senate version yet, and you sit on Banking, Housing, and Urban Affairs (likely committee of jurisdiction). The House bill is in committee with 95 sponsors and cosponsors (37 R, 58 D, 20 PSC).
 6. **Introduce a Senate companion to H.R. 3289 (Fiscal Commission Act) with Sen. Chris Van Hollen (D-MD).** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 40_  
-   There is no Senate version yet, and you sit on Budget (likely committee of jurisdiction). The House bill is in committee with 43 sponsors and cosponsors (22 R, 21 D, 13 PSC).
+   There is no Senate version yet, and you sit on Budget (likely committee of jurisdiction). The House bill is in committee with 45 sponsors and cosponsors (23 R, 22 D, 14 PSC).
 7. **Introduce a Senate companion to H.R. 222 (Sustainable Budget Act) with Sen. Chris Van Hollen (D-MD).** _Stabilize the national debt · [H.R. 222](https://www.congress.gov/bill/119th-congress/house-bill/222) · priority 40_  
    There is no Senate version yet, and you sit on Budget (likely committee of jurisdiction). The House bill is in committee with 8 sponsors and cosponsors (6 R, 2 D, 5 PSC).
 8. **Introduce a Senate companion to H.R. 2979 (BUILD Act for police and fire facilities) with Sen. Christopher A. Coons (D-DE).** _Rebuild roads, transit and first-responder facilities · [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) · priority 40_  
@@ -31,7 +31,7 @@ Senator for LA · 9.8 years in the Senate
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
 - 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 5 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -68,7 +68,7 @@ Senator for LA · 9.8 years in the Senate
 
 - [Sen. Chris Van Hollen (D-MD)](van-hollen-md.md): shared committees: Appropriations, Banking, Housing, and Urban Affairs, Budget
 - [Sen. Christopher A. Coons (D-DE)](coons-de.md): shared committees: Appropriations, Judiciary
-- [Sen. Jeff Merkley (D-OR)](merkley-or.md): shared committees: Appropriations, Budget
+- [Sen. Richard J. Durbin (D-IL)](durbin-il.md): shared committees: Appropriations, Judiciary
 
 ## Sources
 
@@ -76,4 +76,4 @@ Senator for LA · 9.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-21 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
