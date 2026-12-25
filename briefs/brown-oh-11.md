@@ -1,6 +1,6 @@
 # Rep. Shontel M. Brown (D-OH-11)
 
-Representative for OH-11 · 5 years in the House
+Representative for OH-11 · 5.1 years in the House
 
 **Priority tier C** · leverage score 48 (rank 383 of 439 in the House) · supports 2 of 20 caucus bills in their chamber
 
@@ -68,4 +68,4 @@ Representative for OH-11 · 5 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

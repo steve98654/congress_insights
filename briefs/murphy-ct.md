@@ -1,8 +1,8 @@
 # Sen. Christopher Murphy (D-CT)
 
-Senator for CT · 13.8 years in the Senate · Senate Democratic Conference Deputy Secretary
+Senator for CT · 14 years in the Senate · Senate Democratic Conference Deputy Secretary
 
-**Priority tier B** · leverage score 67 (rank 26 of 100 in the Senate) · supports 2 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 67 (rank 21 of 100 in the Senate) · supports 2 of 5 caucus bills in their chamber
 
 **Committees:** Appropriations; Foreign Relations; Health, Education, Labor, and Pensions
 
@@ -66,4 +66,4 @@ Senator for CT · 13.8 years in the Senate · Senate Democratic Conference Deput
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

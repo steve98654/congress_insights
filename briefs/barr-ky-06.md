@@ -1,6 +1,6 @@
 # Rep. Andy Barr (R-KY-06)
 
-Representative for KY-06 · 13.8 years in the House · Leaving Congress in January (seeking other office: Running for U.S. Senate)
+Representative for KY-06 · 14 years in the House · Leaving Congress in January (seeking other office: Running for U.S. Senate)
 
 **Priority tier B** · leverage score 56 (rank 282 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
@@ -64,4 +64,4 @@ Representative for KY-06 · 13.8 years in the House · Leaving Congress in Janua
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

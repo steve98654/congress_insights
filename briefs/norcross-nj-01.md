@@ -1,6 +1,6 @@
 # Rep. Donald Norcross (D-NJ-01)
 
-Representative for NJ-01 · 12 years in the House · Problem Solvers Caucus National Security Working Group Co-Chair
+Representative for NJ-01 · 12.1 years in the House · Problem Solvers Caucus National Security Working Group Co-Chair
 
 **Priority tier A** · leverage score 83 (rank 13 of 439 in the House) · supports 7 of 20 caucus bills in their chamber
 
@@ -71,4 +71,4 @@ Representative for NJ-01 · 12 years in the House · Problem Solvers Caucus Nati
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

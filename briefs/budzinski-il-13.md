@@ -1,6 +1,6 @@
 # Rep. Nikki Budzinski (D-IL-13)
 
-Representative for IL-13 · 3.8 years in the House
+Representative for IL-13 · 4 years in the House
 
 **Priority tier C** · leverage score 47 (rank 391 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
@@ -67,4 +67,4 @@ Representative for IL-13 · 3.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

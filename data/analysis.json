@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-04",
+ "generated": "2026-12-25",
  "whip": [
   {
    "goal": "data-center-ratepayers",
@@ -466,7 +466,7 @@
    "to_majority": 0,
    "to_suspension": 0,
    "bipartisan": true,
-   "days_since_intro": 533,
+   "days_since_intro": 584,
    "discharge_ready": false,
    "complete": true
   },
@@ -480,7 +480,7 @@
    "to_majority": 0,
    "to_suspension": 26,
    "bipartisan": true,
-   "days_since_intro": 603,
+   "days_since_intro": 654,
    "discharge_ready": true,
    "complete": true
   },
@@ -494,7 +494,7 @@
    "to_majority": 75,
    "to_suspension": 147,
    "bipartisan": true,
-   "days_since_intro": 603,
+   "days_since_intro": 654,
    "discharge_ready": true,
    "complete": true
   },
@@ -508,7 +508,7 @@
    "to_majority": 90,
    "to_suspension": 162,
    "bipartisan": true,
-   "days_since_intro": 420,
+   "days_since_intro": 471,
    "discharge_ready": true,
    "complete": true
   },
@@ -522,7 +522,7 @@
    "to_majority": 125,
    "to_suspension": 197,
    "bipartisan": true,
-   "days_since_intro": 519,
+   "days_since_intro": 570,
    "discharge_ready": true,
    "complete": true
   },
@@ -536,7 +536,7 @@
    "to_majority": 138,
    "to_suspension": 210,
    "bipartisan": true,
-   "days_since_intro": 621,
+   "days_since_intro": 672,
    "discharge_ready": true,
    "complete": true
   },
@@ -550,7 +550,7 @@
    "to_majority": 149,
    "to_suspension": 221,
    "bipartisan": true,
-   "days_since_intro": 532,
+   "days_since_intro": 583,
    "discharge_ready": true,
    "complete": true
   },
@@ -564,7 +564,7 @@
    "to_majority": 170,
    "to_suspension": 242,
    "bipartisan": true,
-   "days_since_intro": 512,
+   "days_since_intro": 563,
    "discharge_ready": true,
    "complete": true
   },
@@ -578,7 +578,7 @@
    "to_majority": 175,
    "to_suspension": 247,
    "bipartisan": true,
-   "days_since_intro": 139,
+   "days_since_intro": 190,
    "discharge_ready": false,
    "complete": true
   },
@@ -592,7 +592,7 @@
    "to_majority": 175,
    "to_suspension": 247,
    "bipartisan": true,
-   "days_since_intro": 545,
+   "days_since_intro": 596,
    "discharge_ready": true,
    "complete": true
   },
@@ -606,7 +606,7 @@
    "to_majority": 195,
    "to_suspension": 267,
    "bipartisan": true,
-   "days_since_intro": 469,
+   "days_since_intro": 520,
    "discharge_ready": false,
    "complete": true
   },
@@ -620,8 +620,8 @@
    "to_majority": 207,
    "to_suspension": 279,
    "bipartisan": true,
-   "days_since_intro": 50,
-   "discharge_ready": false,
+   "days_since_intro": 101,
+   "discharge_ready": true,
    "complete": true
   },
   {
@@ -634,8 +634,8 @@
    "to_majority": 207,
    "to_suspension": 279,
    "bipartisan": true,
-   "days_since_intro": 50,
-   "discharge_ready": false,
+   "days_since_intro": 101,
+   "discharge_ready": true,
    "complete": true
   },
   {
@@ -648,7 +648,7 @@
    "to_majority": 210,
    "to_suspension": 282,
    "bipartisan": true,
-   "days_since_intro": 666,
+   "days_since_intro": 717,
    "discharge_ready": true,
    "complete": true
   },
@@ -662,7 +662,7 @@
    "to_majority": 210,
    "to_suspension": 282,
    "bipartisan": true,
-   "days_since_intro": 562,
+   "days_since_intro": 613,
    "discharge_ready": true,
    "complete": true
   },
@@ -676,8 +676,8 @@
    "to_majority": 210,
    "to_suspension": 282,
    "bipartisan": true,
-   "days_since_intro": 50,
-   "discharge_ready": false,
+   "days_since_intro": 101,
+   "discharge_ready": true,
    "complete": true
   },
   {
@@ -690,7 +690,7 @@
    "to_majority": 211,
    "to_suspension": 283,
    "bipartisan": true,
-   "days_since_intro": 293,
+   "days_since_intro": 344,
    "discharge_ready": true,
    "complete": true
   },
@@ -704,8 +704,8 @@
    "to_majority": 212,
    "to_suspension": 284,
    "bipartisan": false,
-   "days_since_intro": 50,
-   "discharge_ready": false,
+   "days_since_intro": 101,
+   "discharge_ready": true,
    "complete": true
   },
   {
@@ -718,7 +718,7 @@
    "to_majority": 213,
    "to_suspension": 285,
    "bipartisan": true,
-   "days_since_intro": 169,
+   "days_since_intro": 220,
    "discharge_ready": false,
    "complete": true
   },
@@ -732,7 +732,7 @@
    "to_majority": 213,
    "to_suspension": 285,
    "bipartisan": true,
-   "days_since_intro": 670,
+   "days_since_intro": 721,
    "discharge_ready": true,
    "complete": true
   }
@@ -3959,40 +3959,6 @@
    ],
    "waiting": 1,
    "bottleneck": 1.08
-  },
-  {
-   "code": "SSEG",
-   "name": "Energy and Natural Resources",
-   "chamber": "senate",
-   "size": 20,
-   "chair": {
-    "slug": "lee-ut",
-    "name": "Mike Lee",
-    "label": "R-UT",
-    "party": "R",
-    "psc": false
-   },
-   "ranking": {
-    "slug": "heinrich-nm",
-    "name": "Martin Heinrich",
-    "label": "D-NM",
-    "party": "D",
-    "psc": false
-   },
-   "bills": [
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "stage": "in_committee",
-     "supporters": 4,
-     "committee_supporters": 2,
-     "committee_share": 0.1
-    }
-   ],
-   "waiting": 1,
-   "bottleneck": 1.04
   },
   {
    "code": "HSGO",
@@ -12163,7 +12129,7 @@
    "label": "H.R. 2036",
    "short": "Credit for Caring Act",
    "dated": true,
-   "recent": 60,
+   "recent": 58,
    "recent_members": [
     {
      "slug": "mcclain-delaney-md-06",
@@ -12233,87 +12199,12 @@
    "last_added": "2026-10-29"
   },
   {
-   "goal": "data-center-ratepayers",
-   "bill": "hr9340",
-   "label": "H.R. 9340",
-   "short": "Ratepayer Protection Act",
-   "dated": true,
-   "recent": 25,
-   "recent_members": [
-    {
-     "slug": "huizenga-mi-04",
-     "name": "Bill Huizenga",
-     "label": "R-MI-04",
-     "party": "R",
-     "psc": false,
-     "date": "2026-09-10"
-    },
-    {
-     "slug": "hurd-co-03",
-     "name": "Jeff Hurd",
-     "label": "R-CO-03",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-10"
-    },
-    {
-     "slug": "valadao-ca-22",
-     "name": "David G. Valadao",
-     "label": "R-CA-22",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-10"
-    },
-    {
-     "slug": "barrett-mi-07",
-     "name": "Tom Barrett",
-     "label": "R-MI-07",
-     "party": "R",
-     "psc": false,
-     "date": "2026-09-10"
-    },
-    {
-     "slug": "de-la-cruz-tx-15",
-     "name": "Monica De La Cruz",
-     "label": "R-TX-15",
-     "party": "R",
-     "psc": false,
-     "date": "2026-09-10"
-    },
-    {
-     "slug": "fallon-tx-04",
-     "name": "Pat Fallon",
-     "label": "R-TX-04",
-     "party": "R",
-     "psc": false,
-     "date": "2026-09-10"
-    },
-    {
-     "slug": "flood-ne-01",
-     "name": "Mike Flood",
-     "label": "R-NE-01",
-     "party": "R",
-     "psc": false,
-     "date": "2026-09-10"
-    },
-    {
-     "slug": "goodlander-nh-02",
-     "name": "Maggie Goodlander",
-     "label": "D-NH-02",
-     "party": "D",
-     "psc": false,
-     "date": "2026-09-04"
-    }
-   ],
-   "last_added": "2026-09-10"
-  },
-  {
    "goal": "health-access",
    "bill": "hr5269",
    "label": "H.R. 5269",
    "short": "RESULTS Act",
    "dated": true,
-   "recent": 18,
+   "recent": 8,
    "recent_members": [
     {
      "slug": "ruiz-ca-25",
@@ -12383,162 +12274,12 @@
    "last_added": "2026-11-02"
   },
   {
-   "goal": "health-access",
-   "bill": "hr3514",
-   "label": "H.R. 3514",
-   "short": "Improving Seniors' Timely Access to Care Act",
-   "dated": true,
-   "recent": 10,
-   "recent_members": [
-    {
-     "slug": "moylan-gu-00",
-     "name": "James C. Moylan",
-     "label": "R-GU-00",
-     "party": "R",
-     "psc": true,
-     "date": "2026-10-19"
-    },
-    {
-     "slug": "fry-sc-07",
-     "name": "Russell Fry",
-     "label": "R-SC-07",
-     "party": "R",
-     "psc": false,
-     "date": "2026-10-19"
-    },
-    {
-     "slug": "bell-mo-01",
-     "name": "Wesley Bell",
-     "label": "D-MO-01",
-     "party": "D",
-     "psc": false,
-     "date": "2026-10-01"
-    },
-    {
-     "slug": "mcdowell-nc-06",
-     "name": "Addison P. McDowell",
-     "label": "R-NC-06",
-     "party": "R",
-     "psc": false,
-     "date": "2026-09-21"
-    },
-    {
-     "slug": "knott-nc-13",
-     "name": "Brad Knott",
-     "label": "R-NC-13",
-     "party": "R",
-     "psc": false,
-     "date": "2026-09-16"
-    },
-    {
-     "slug": "patronis-fl-01",
-     "name": "Jimmy Patronis",
-     "label": "R-FL-01",
-     "party": "R",
-     "psc": false,
-     "date": "2026-09-14"
-    },
-    {
-     "slug": "franklin-fl-18",
-     "name": "Scott Franklin",
-     "label": "R-FL-18",
-     "party": "R",
-     "psc": false,
-     "date": "2026-08-31"
-    },
-    {
-     "slug": "mccormick-ga-07",
-     "name": "Richard McCormick",
-     "label": "R-GA-07",
-     "party": "R",
-     "psc": false,
-     "date": "2026-08-20"
-    }
-   ],
-   "last_added": "2026-10-19"
-  },
-  {
-   "goal": "health-access",
-   "bill": "hr2048",
-   "label": "H.R. 2048",
-   "short": "Metastatic Breast Cancer Access to Care Act",
-   "dated": true,
-   "recent": 10,
-   "recent_members": [
-    {
-     "slug": "davis-il-07",
-     "name": "Danny K. Davis",
-     "label": "D-IL-07",
-     "party": "D",
-     "psc": false,
-     "date": "2026-09-28"
-    },
-    {
-     "slug": "crockett-tx-30",
-     "name": "Jasmine Crockett",
-     "label": "D-TX-30",
-     "party": "D",
-     "psc": false,
-     "date": "2026-09-28"
-    },
-    {
-     "slug": "menefee-tx-18",
-     "name": "Christian D. Menefee",
-     "label": "D-TX-18",
-     "party": "D",
-     "psc": false,
-     "date": "2026-09-24"
-    },
-    {
-     "slug": "mcdowell-nc-06",
-     "name": "Addison P. McDowell",
-     "label": "R-NC-06",
-     "party": "R",
-     "psc": false,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "cleaver-mo-05",
-     "name": "Emanuel Cleaver",
-     "label": "D-MO-05",
-     "party": "D",
-     "psc": false,
-     "date": "2026-08-31"
-    },
-    {
-     "slug": "norman-sc-05",
-     "name": "Ralph Norman",
-     "label": "R-SC-05",
-     "party": "R",
-     "psc": false,
-     "date": "2026-08-31"
-    },
-    {
-     "slug": "kustoff-tn-08",
-     "name": "David Kustoff",
-     "label": "R-TN-08",
-     "party": "R",
-     "psc": false,
-     "date": "2026-08-27"
-    },
-    {
-     "slug": "degette-co-01",
-     "name": "Diana DeGette",
-     "label": "D-CO-01",
-     "party": "D",
-     "psc": false,
-     "date": "2026-08-20"
-    }
-   ],
-   "last_added": "2026-09-28"
-  },
-  {
    "goal": "online-safety-ai",
    "bill": "hr3562",
    "label": "H.R. 3562",
    "short": "DEFIANCE Act",
    "dated": true,
-   "recent": 10,
+   "recent": 4,
    "recent_members": [
     {
      "slug": "miller-wv-01",
@@ -12571,360 +12312,44 @@
      "party": "R",
      "psc": false,
      "date": "2026-10-22"
-    },
-    {
-     "slug": "joyce-oh-14",
-     "name": "David P. Joyce",
-     "label": "R-OH-14",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-01"
-    },
-    {
-     "slug": "delbene-wa-01",
-     "name": "Suzan K. DelBene",
-     "label": "D-WA-01",
-     "party": "D",
-     "psc": false,
-     "date": "2026-09-01"
-    },
-    {
-     "slug": "baird-in-04",
-     "name": "James R. Baird",
-     "label": "R-IN-04",
-     "party": "R",
-     "psc": false,
-     "date": "2026-08-27"
-    },
-    {
-     "slug": "omar-mn-05",
-     "name": "Ilhan Omar",
-     "label": "D-MN-05",
-     "party": "D",
-     "psc": false,
-     "date": "2026-08-27"
     }
    ],
    "last_added": "2026-10-26"
   },
   {
-   "goal": "redistricting-reform",
-   "bill": "hr10378",
-   "label": "H.R. 10378",
-   "short": "TRUST Act",
+   "goal": "health-access",
+   "bill": "hr3514",
+   "label": "H.R. 3514",
+   "short": "Improving Seniors' Timely Access to Care Act",
    "dated": true,
-   "recent": 10,
+   "recent": 3,
    "recent_members": [
     {
-     "slug": "carbajal-ca-24",
-     "name": "Salud O. Carbajal",
-     "label": "D-CA-24",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "dingell-mi-06",
-     "name": "Debbie Dingell",
-     "label": "D-MI-06",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "norcross-nj-01",
-     "name": "Donald Norcross",
-     "label": "D-NJ-01",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "soto-fl-09",
-     "name": "Darren Soto",
-     "label": "D-FL-09",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "suozzi-ny-03",
-     "name": "Thomas R. Suozzi",
-     "label": "D-NY-03",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "fitzpatrick-pa-01",
-     "name": "Brian K. Fitzpatrick",
-     "label": "R-PA-01",
+     "slug": "moylan-gu-00",
+     "name": "James C. Moylan",
+     "label": "R-GU-00",
      "party": "R",
      "psc": true,
-     "date": "2026-09-15"
+     "date": "2026-10-19"
     },
     {
-     "slug": "hurd-co-03",
-     "name": "Jeff Hurd",
-     "label": "R-CO-03",
+     "slug": "fry-sc-07",
+     "name": "Russell Fry",
+     "label": "R-SC-07",
      "party": "R",
-     "psc": true,
-     "date": "2026-09-15"
+     "psc": false,
+     "date": "2026-10-19"
     },
     {
-     "slug": "lalota-ny-01",
-     "name": "Nick LaLota",
-     "label": "R-NY-01",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-15"
-    }
-   ],
-   "last_added": "2026-09-15"
-  },
-  {
-   "goal": "redistricting-reform",
-   "bill": "hr10379",
-   "label": "H.R. 10379",
-   "short": "MAPS Act",
-   "dated": true,
-   "recent": 10,
-   "recent_members": [
-    {
-     "slug": "carbajal-ca-24",
-     "name": "Salud O. Carbajal",
-     "label": "D-CA-24",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "fitzpatrick-pa-01",
-     "name": "Brian K. Fitzpatrick",
-     "label": "R-PA-01",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "suozzi-ny-03",
-     "name": "Thomas R. Suozzi",
-     "label": "D-NY-03",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "hurd-co-03",
-     "name": "Jeff Hurd",
-     "label": "R-CO-03",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "case-hi-01",
-     "name": "Ed Case",
-     "label": "D-HI-01",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "lalota-ny-01",
-     "name": "Nick LaLota",
-     "label": "R-NY-01",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "dingell-mi-06",
-     "name": "Debbie Dingell",
-     "label": "D-MI-06",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "mackenzie-pa-07",
-     "name": "Ryan Mackenzie",
-     "label": "R-PA-07",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-15"
-    }
-   ],
-   "last_added": "2026-09-15"
-  },
-  {
-   "goal": "redistricting-reform",
-   "bill": "hr10380",
-   "label": "H.R. 10380",
-   "short": "Independent Commissions Act",
-   "dated": true,
-   "recent": 7,
-   "recent_members": [
-    {
-     "slug": "mackenzie-pa-07",
-     "name": "Ryan Mackenzie",
-     "label": "R-PA-07",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-21"
-    },
-    {
-     "slug": "dingell-mi-06",
-     "name": "Debbie Dingell",
-     "label": "D-MI-06",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "hurd-co-03",
-     "name": "Jeff Hurd",
-     "label": "R-CO-03",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "carbajal-ca-24",
-     "name": "Salud O. Carbajal",
-     "label": "D-CA-24",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "lawler-ny-17",
-     "name": "Michael Lawler",
-     "label": "R-NY-17",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "case-hi-01",
-     "name": "Ed Case",
-     "label": "D-HI-01",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "suozzi-ny-03",
-     "name": "Thomas R. Suozzi",
-     "label": "D-NY-03",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    }
-   ],
-   "last_added": "2026-09-21"
-  },
-  {
-   "goal": "family-costs",
-   "bill": "hr1464",
-   "label": "H.R. 1464",
-   "short": "MODERN WIC Act",
-   "dated": true,
-   "recent": 5,
-   "recent_members": [
-    {
-     "slug": "wilson-fl-24",
-     "name": "Frederica S. Wilson",
-     "label": "D-FL-24",
+     "slug": "bell-mo-01",
+     "name": "Wesley Bell",
+     "label": "D-MO-01",
      "party": "D",
      "psc": false,
-     "date": "2026-10-15"
-    },
-    {
-     "slug": "gillen-ny-04",
-     "name": "Laura Gillen",
-     "label": "D-NY-04",
-     "party": "D",
-     "psc": false,
-     "date": "2026-09-24"
-    },
-    {
-     "slug": "bishop-ga-02",
-     "name": "Sanford D. Bishop, Jr.",
-     "label": "D-GA-02",
-     "party": "D",
-     "psc": false,
-     "date": "2026-09-04"
-    },
-    {
-     "slug": "min-ca-47",
-     "name": "Dave Min",
-     "label": "D-CA-47",
-     "party": "D",
-     "psc": false,
-     "date": "2026-08-27"
-    },
-    {
-     "slug": "bera-ca-06",
-     "name": "Ami Bera",
-     "label": "D-CA-06",
-     "party": "D",
-     "psc": false,
-     "date": "2026-08-17"
+     "date": "2026-10-01"
     }
    ],
-   "last_added": "2026-10-15"
-  },
-  {
-   "goal": "redistricting-reform",
-   "bill": "hr10381",
-   "label": "H.R. 10381",
-   "short": "COURTS Act",
-   "dated": true,
-   "recent": 5,
-   "recent_members": [
-    {
-     "slug": "case-hi-01",
-     "name": "Ed Case",
-     "label": "D-HI-01",
-     "party": "D",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "fitzpatrick-pa-01",
-     "name": "Brian K. Fitzpatrick",
-     "label": "R-PA-01",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "hurd-co-03",
-     "name": "Jeff Hurd",
-     "label": "R-CO-03",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "lalota-ny-01",
-     "name": "Nick LaLota",
-     "label": "R-NY-01",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-15"
-    },
-    {
-     "slug": "lawler-ny-17",
-     "name": "Michael Lawler",
-     "label": "R-NY-17",
-     "party": "R",
-     "psc": true,
-     "date": "2026-09-15"
-    }
-   ],
-   "last_added": "2026-09-15"
+   "last_added": "2026-10-19"
   },
   {
    "goal": "permitting-reform",
@@ -12963,22 +12388,59 @@
   },
   {
    "goal": "health-access",
-   "bill": "s1929",
-   "label": "S. 1929",
-   "short": "SEPSIS Act",
+   "bill": "hr2048",
+   "label": "H.R. 2048",
+   "short": "Metastatic Breast Cancer Access to Care Act",
+   "dated": true,
+   "recent": 2,
+   "recent_members": [
+    {
+     "slug": "davis-il-07",
+     "name": "Danny K. Davis",
+     "label": "D-IL-07",
+     "party": "D",
+     "psc": false,
+     "date": "2026-09-28"
+    },
+    {
+     "slug": "crockett-tx-30",
+     "name": "Jasmine Crockett",
+     "label": "D-TX-30",
+     "party": "D",
+     "psc": false,
+     "date": "2026-09-28"
+    }
+   ],
+   "last_added": "2026-09-28"
+  },
+  {
+   "goal": "family-costs",
+   "bill": "hr1464",
+   "label": "H.R. 1464",
+   "short": "MODERN WIC Act",
    "dated": true,
    "recent": 1,
    "recent_members": [
     {
-     "slug": "marshall-ks",
-     "name": "Roger Marshall",
-     "label": "R-KS",
-     "party": "R",
+     "slug": "wilson-fl-24",
+     "name": "Frederica S. Wilson",
+     "label": "D-FL-24",
+     "party": "D",
      "psc": false,
-     "date": "2026-09-15"
+     "date": "2026-10-15"
     }
    ],
-   "last_added": "2026-09-15"
+   "last_added": "2026-10-15"
+  },
+  {
+   "goal": "data-center-ratepayers",
+   "bill": "hr9340",
+   "label": "H.R. 9340",
+   "short": "Ratepayer Protection Act",
+   "dated": true,
+   "recent": 0,
+   "recent_members": [],
+   "last_added": "2026-09-10"
   },
   {
    "goal": "energy-housing-costs",
@@ -13042,6 +12504,16 @@
   },
   {
    "goal": "health-access",
+   "bill": "s1929",
+   "label": "S. 1929",
+   "short": "SEPSIS Act",
+   "dated": true,
+   "recent": 0,
+   "recent_members": [],
+   "last_added": "2026-09-15"
+  },
+  {
+   "goal": "health-access",
    "bill": "s3442",
    "label": "S. 3442",
    "short": "Metastatic Breast Cancer Access to Care Act",
@@ -13089,6 +12561,46 @@
    "recent": 0,
    "recent_members": [],
    "last_added": "2025-11-07"
+  },
+  {
+   "goal": "redistricting-reform",
+   "bill": "hr10378",
+   "label": "H.R. 10378",
+   "short": "TRUST Act",
+   "dated": true,
+   "recent": 0,
+   "recent_members": [],
+   "last_added": "2026-09-15"
+  },
+  {
+   "goal": "redistricting-reform",
+   "bill": "hr10379",
+   "label": "H.R. 10379",
+   "short": "MAPS Act",
+   "dated": true,
+   "recent": 0,
+   "recent_members": [],
+   "last_added": "2026-09-15"
+  },
+  {
+   "goal": "redistricting-reform",
+   "bill": "hr10380",
+   "label": "H.R. 10380",
+   "short": "Independent Commissions Act",
+   "dated": true,
+   "recent": 0,
+   "recent_members": [],
+   "last_added": "2026-09-21"
+  },
+  {
+   "goal": "redistricting-reform",
+   "bill": "hr10381",
+   "label": "H.R. 10381",
+   "short": "COURTS Act",
+   "dated": true,
+   "recent": 0,
+   "recent_members": [],
+   "last_added": "2026-09-15"
   }
  ],
  "lame_duck": {
@@ -14795,17 +14307,6 @@
     "short": "Metastatic Breast Cancer Access to Care Act",
     "stage": "in_committee",
     "supporters": 8,
-    "departing": 0,
-    "sponsor_departing": false,
-    "departing_members": []
-   },
-   {
-    "goal": "permitting-reform",
-    "bill": "s5653",
-    "label": "S. 5653",
-    "short": "Bipartisan American Affordability and Jobs Act of 2026",
-    "stage": "in_committee",
-    "supporters": 4,
     "departing": 0,
     "sponsor_departing": false,
     "departing_members": []

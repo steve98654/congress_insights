@@ -1,6 +1,6 @@
 # Rep. Thomas Massie (R-KY-04)
 
-Representative for KY-04 · 14 years in the House · Leaving Congress in January (lost primary: Lost renomination to Ed Gallrein)
+Representative for KY-04 · 14.1 years in the House · Leaving Congress in January (lost primary: Lost renomination to Ed Gallrein)
 
 **Priority tier B** · leverage score 68 (rank 61 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
 
@@ -67,4 +67,4 @@ Representative for KY-04 · 14 years in the House · Leaving Congress in January
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

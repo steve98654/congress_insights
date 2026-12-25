@@ -1,6 +1,6 @@
 # Rep. Ron Estes (R-KS-04)
 
-Representative for KS-04 · 9.5 years in the House
+Representative for KS-04 · 9.7 years in the House
 
 **Priority tier B** · leverage score 68 (rank 60 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
@@ -68,4 +68,4 @@ Representative for KS-04 · 9.5 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

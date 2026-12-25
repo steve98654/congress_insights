@@ -1,8 +1,8 @@
 # Sen. Elizabeth Warren (D-MA)
 
-Senator for MA · 13.8 years in the Senate · Senate Democratic Conference Vice Chair
+Senator for MA · 14 years in the Senate · Senate Democratic Conference Vice Chair
 
-**Priority tier A** · leverage score 71 (rank 12 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 71 (rank 8 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
 
 **Committees:** Armed Services; Banking, Housing, and Urban Affairs (Ranking Member); Finance; Aging
 
@@ -72,4 +72,4 @@ Senator for MA · 13.8 years in the Senate · Senate Democratic Conference Vice 
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
