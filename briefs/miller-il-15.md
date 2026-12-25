@@ -2,7 +2,7 @@
 
 Representative for IL-15 · 6 years in the House
 
-**Priority tier B** · leverage score 63 (rank 178 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 177 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
 
 **Committees:** Agriculture; Education and Workforce; House Administration; Joint Committee on Printing
 

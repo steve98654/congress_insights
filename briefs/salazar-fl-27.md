@@ -1,6 +1,6 @@
 # Rep. Maria Elvira Salazar (R-FL-27)
 
-Representative for FL-27 · 6 years in the House · Problem Solvers Caucus member
+Representative for FL-27 · 6 years in the House · Problem Solvers Caucus Vice Chair
 
 **Priority tier A** · leverage score 59 (rank 216 of 439 in the House) · supports 7 of 20 caucus bills in their chamber
 

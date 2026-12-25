@@ -2,7 +2,7 @@
 
 Representative for CA-09 · 8 years in the House · Problem Solvers Caucus member
 
-**Priority tier A** · leverage score 63 (rank 170 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 63 (rank 169 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
 
 **Committees:** Appropriations
 

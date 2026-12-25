@@ -2,7 +2,7 @@
 
 Representative for CA-40 · 6 years in the House · Problem Solvers Caucus member
 
-**Priority tier A** · leverage score 63 (rank 173 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 63 (rank 172 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
 **Committees:** Financial Services; Foreign Affairs; Strategic Competition Between the United States and the Chinese Communist Party
 

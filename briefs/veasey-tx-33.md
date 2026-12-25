@@ -2,7 +2,7 @@
 
 Representative for TX-33 · 14 years in the House · Leaving Congress in January (retiring)
 
-**Priority tier B** · leverage score 64 (rank 165 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 64 (rank 164 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
 **Committees:** Energy and Commerce
 

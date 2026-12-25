@@ -2,7 +2,7 @@
 
 Representative for WI-04 · 22 years in the House
 
-**Priority tier B** · leverage score 64 (rank 169 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 64 (rank 168 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
 
 **Committees:** Ways and Means; Joint Economic Committee
 

@@ -1,6 +1,6 @@
 # Rep. Susie Lee (D-NV-03)
 
-Representative for NV-03 · 8 years in the House · Problem Solvers Caucus member
+Representative for NV-03 · 8 years in the House · Problem Solvers Caucus Vice Chair
 
 **Priority tier A** · leverage score 59 (rank 218 of 439 in the House) · supports 2 of 20 caucus bills in their chamber
 

@@ -2,7 +2,7 @@
 
 Representative for AR-03 · 16 years in the House
 
-**Priority tier B** · leverage score 62 (rank 189 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 62 (rank 188 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
 **Committees:** Appropriations
 

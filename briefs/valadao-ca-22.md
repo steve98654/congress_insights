@@ -2,7 +2,7 @@
 
 Representative for CA-22 · 14 years in the House · Problem Solvers Caucus member
 
-**Priority tier A** · leverage score 62 (rank 191 of 439 in the House) · supports 8 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 62 (rank 190 of 439 in the House) · supports 8 of 20 caucus bills in their chamber
 
 **Committees:** Agriculture; Appropriations; Joint Committee of Congress on the Library
 

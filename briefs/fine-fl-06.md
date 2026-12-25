@@ -2,7 +2,7 @@
 
 Representative for FL-06 · 1.7 years in the House
 
-**Priority tier B** · leverage score 63 (rank 174 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 173 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
 **Committees:** Education and Workforce; Foreign Affairs
 

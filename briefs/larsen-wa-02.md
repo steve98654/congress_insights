@@ -2,7 +2,7 @@
 
 Representative for WA-02 · 26 years in the House
 
-**Priority tier A** · leverage score 64 (rank 168 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 64 (rank 167 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
 **Committees:** Transportation and Infrastructure (Ranking Member)
 

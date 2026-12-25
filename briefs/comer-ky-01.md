@@ -2,7 +2,7 @@
 
 Representative for KY-01 · 10.1 years in the House
 
-**Priority tier A** · leverage score 62 (rank 192 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 62 (rank 191 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
 
 **Committees:** Education and Workforce; Oversight and Government Reform (Chair)
 

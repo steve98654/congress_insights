@@ -2,7 +2,7 @@
 
 Representative for ND-00 · 2 years in the House
 
-**Priority tier B** · leverage score 63 (rank 181 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 180 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
 **Committees:** Energy and Commerce
 

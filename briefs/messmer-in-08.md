@@ -2,7 +2,7 @@
 
 Representative for IN-08 · 2 years in the House
 
-**Priority tier B** · leverage score 63 (rank 179 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 178 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
 **Committees:** Agriculture; Armed Services; Education and Workforce
 

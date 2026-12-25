@@ -2,7 +2,7 @@
 
 Representative for TX-35 · 4 years in the House
 
-**Priority tier B** · leverage score 63 (rank 187 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 186 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
 **Committees:** Education and Workforce; Oversight and Government Reform
 

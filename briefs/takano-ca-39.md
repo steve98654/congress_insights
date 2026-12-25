@@ -2,7 +2,7 @@
 
 Representative for CA-39 · 14 years in the House
 
-**Priority tier B** · leverage score 63 (rank 172 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 171 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
 **Committees:** Education and Workforce; Veterans' Affairs (Ranking Member)
 

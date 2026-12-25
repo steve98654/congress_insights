@@ -2,7 +2,7 @@
 
 Representative for NY-24 · 10 years in the House
 
-**Priority tier B** · leverage score 65 (rank 134 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 65 (rank 133 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
 **Committees:** Science, Space, and Technology; Ways and Means; Intelligence
 

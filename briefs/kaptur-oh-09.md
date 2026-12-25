@@ -2,7 +2,7 @@
 
 Representative for OH-09 · 44 years in the House
 
-**Priority tier B** · leverage score 63 (rank 183 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 182 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
 **Committees:** Appropriations; Budget
 

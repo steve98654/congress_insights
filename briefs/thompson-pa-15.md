@@ -2,7 +2,7 @@
 
 Representative for PA-15 · 18 years in the House
 
-**Priority tier B** · leverage score 63 (rank 184 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 183 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
 
 **Committees:** Agriculture (Chair); Education and Workforce
 

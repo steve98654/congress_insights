@@ -2,7 +2,7 @@
 
 Representative for WA-03 · 4 years in the House · Problem Solvers Caucus member
 
-**Priority tier A** · leverage score 63 (rank 188 of 439 in the House) · supports 5 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 63 (rank 187 of 439 in the House) · supports 5 of 20 caucus bills in their chamber
 
 **Committees:** Appropriations
 
