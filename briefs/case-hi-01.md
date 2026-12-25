@@ -1,6 +1,6 @@
 # Rep. Ed Case (D-HI-01)
 
-Representative for HI-01 · 24 years in the House · Problem Solvers Caucus member
+Representative for HI-01 · 24 years in the House · Problem Solvers Caucus Whip
 
 **Priority tier A** · leverage score 88 (rank 8 of 439 in the House) · supports 10 of 20 caucus bills in their chamber
 

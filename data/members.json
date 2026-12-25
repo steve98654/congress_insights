@@ -20503,7 +20503,7 @@
   "senate_class": null,
   "leadership": [],
   "floor_leader": false,
-  "psc": "Member",
+  "psc": "Whip",
   "election": {
    "status": "up_for_reelection",
    "detail": "",
@@ -23753,7 +23753,7 @@
   "senate_class": null,
   "leadership": [],
   "floor_leader": false,
-  "psc": "Member",
+  "psc": "Vice Chair",
   "election": {
    "status": "up_for_reelection",
    "detail": "",
@@ -25252,7 +25252,7 @@
   "senate_class": null,
   "leadership": [],
   "floor_leader": false,
-  "psc": "Member",
+  "psc": "Whip",
   "election": {
    "status": "up_for_reelection",
    "detail": "",
@@ -36071,7 +36071,7 @@
   "senate_class": null,
   "leadership": [],
   "floor_leader": false,
-  "psc": "Member",
+  "psc": "Co-Chair",
   "election": {
    "status": "up_for_reelection",
    "detail": "",
@@ -37143,7 +37143,7 @@
   "senate_class": null,
   "leadership": [],
   "floor_leader": false,
-  "psc": "Member",
+  "psc": "Vice Chair",
   "election": {
    "status": "up_for_reelection",
    "detail": "",
@@ -37389,7 +37389,7 @@
   "senate_class": null,
   "leadership": [],
   "floor_leader": false,
-  "psc": "Member",
+  "psc": "Vice Chair",
   "election": {
    "status": "up_for_reelection",
    "detail": "",
@@ -37476,7 +37476,7 @@
   "senate_class": null,
   "leadership": [],
   "floor_leader": false,
-  "psc": "Co-Chair",
+  "psc": "Vice Chair",
   "election": {
    "status": "up_for_reelection",
    "detail": "",
@@ -40463,7 +40463,7 @@
   "senate_class": null,
   "leadership": [],
   "floor_leader": false,
-  "psc": "Member",
+  "psc": "Co-Chair",
   "election": {
    "status": "up_for_reelection",
    "detail": "",
@@ -41537,7 +41537,7 @@
   "senate_class": null,
   "leadership": [],
   "floor_leader": false,
-  "psc": "Co-Chair",
+  "psc": "Cochair in the 119th Congress",
   "election": {
    "status": "up_for_reelection",
    "detail": "",

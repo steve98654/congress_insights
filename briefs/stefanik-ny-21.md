@@ -2,7 +2,7 @@
 
 Representative for NY-21 · 12 years in the House · Leaving Congress in January (retiring)
 
-**Priority tier B** · leverage score 63 (rank 182 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 181 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
 **Committees:** Armed Services; Education and Workforce; Intelligence
 

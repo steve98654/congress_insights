@@ -2,7 +2,7 @@
 
 Representative for VA-04 · 3.8 years in the House
 
-**Priority tier B** · leverage score 64 (rank 166 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 64 (rank 165 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
 **Committees:** Energy and Commerce
 

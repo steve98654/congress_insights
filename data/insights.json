@@ -22252,7 +22252,7 @@
     }
    ],
    "outreach": [],
-   "rank": 189,
+   "rank": 188,
    "rank_of": 439
   },
   {
@@ -23538,7 +23538,7 @@
     }
    ],
    "outreach": [],
-   "rank": 190,
+   "rank": 189,
    "rank_of": 439
   },
   {
@@ -25789,7 +25789,7 @@
     }
    ],
    "outreach": [],
-   "rank": 170,
+   "rank": 169,
    "rank_of": 439
   },
   {
@@ -28124,7 +28124,7 @@
     }
    ],
    "outreach": [],
-   "rank": 171,
+   "rank": 170,
    "rank_of": 439
   },
   {
@@ -28319,7 +28319,7 @@
     }
    ],
    "outreach": [],
-   "rank": 191,
+   "rank": 190,
    "rank_of": 439
   },
   {
@@ -31639,7 +31639,7 @@
     }
    ],
    "outreach": [],
-   "rank": 172,
+   "rank": 171,
    "rank_of": 439
   },
   {
@@ -31836,7 +31836,7 @@
     }
    ],
    "outreach": [],
-   "rank": 173,
+   "rank": 172,
    "rank_of": 439
   },
   {
@@ -37849,7 +37849,7 @@
     }
    ],
    "outreach": [],
-   "rank": 174,
+   "rank": 173,
    "rank_of": 439
   },
   {
@@ -38231,7 +38231,7 @@
     }
    ],
    "outreach": [],
-   "rank": 175,
+   "rank": 174,
    "rank_of": 439
   },
   {
@@ -43562,7 +43562,7 @@
     }
    ],
    "outreach": [],
-   "rank": 176,
+   "rank": 175,
    "rank_of": 439
   },
   {
@@ -47943,7 +47943,7 @@
     }
    ],
    "outreach": [],
-   "rank": 177,
+   "rank": 176,
    "rank_of": 439
   },
   {
@@ -48702,7 +48702,7 @@
     }
    ],
    "outreach": [],
-   "rank": 178,
+   "rank": 177,
    "rank_of": 439
   },
   {
@@ -50614,7 +50614,7 @@
     }
    ],
    "outreach": [],
-   "rank": 179,
+   "rank": 178,
    "rank_of": 439
   },
   {
@@ -51599,7 +51599,7 @@
     }
    ],
    "outreach": [],
-   "rank": 192,
+   "rank": 191,
    "rank_of": 439
   },
   {
@@ -51927,7 +51927,7 @@
     }
    ],
    "outreach": [],
-   "rank": 193,
+   "rank": 192,
    "rank_of": 439
   },
   {
@@ -53259,7 +53259,7 @@
     }
    ],
    "outreach": [],
-   "rank": 180,
+   "rank": 179,
    "rank_of": 439
   },
   {
@@ -65659,7 +65659,7 @@
     }
    ],
    "outreach": [],
-   "rank": 181,
+   "rank": 180,
    "rank_of": 439
   },
   {
@@ -67286,61 +67286,72 @@
      "partners": []
     },
     {
-     "goal": "health-access",
-     "bill": "hr3514",
-     "priority": 60,
-     "kind": "floor",
-     "text": "Press leadership to bring H.R. 3514 (Improving Seniors' Timely Access to Care Act) to the floor.",
-     "why": "You cosponsor it and it has cleared committee (committee vote 42-0).",
-     "partners": []
-    },
-    {
-     "goal": "family-costs",
-     "bill": "hr1464",
-     "priority": 57,
-     "kind": "cosponsor",
-     "text": "Cosponsor H.R. 1464 (MODERN WIC Act).",
-     "why": "It is PSC-endorsed and you are a caucus member. 2 of your state colleagues are already cosponsoring: Rep. LaMonica McIver (D-NJ-10), Rep. Nellie Pou (D-NJ-09).",
+     "goal": "energy-housing-costs",
+     "bill": "hr3876",
+     "priority": 65,
+     "kind": "caucus",
+     "text": "Get the 34 PSC members not yet on H.R. 3876 (LIHEAP Staffing Support Act) to sign on, starting with Rep. Don Bacon (R-NE-02), Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), 31 more.",
+     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
      "partners": [
-      "mciver-nj-10",
-      "pou-nj-09"
+      "bacon-ne-02",
+      "bresnahan-pa-08",
+      "ciscomani-az-06"
      ]
     },
     {
      "goal": "fiscal-stability",
-     "bill": "hr3289",
-     "priority": 51,
-     "kind": "cosponsor",
-     "text": "Cosponsor H.R. 3289 (Fiscal Commission Act).",
-     "why": "It is PSC-endorsed and you are a caucus member. 1 of your state colleagues is already cosponsoring: Rep. Herbert C. Conaway, Jr. (D-NJ-03).",
+     "bill": "hr222",
+     "priority": 65,
+     "kind": "caucus",
+     "text": "Get the 37 PSC members not yet on H.R. 222 (Sustainable Budget Act) to sign on, starting with Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), Rep. Gabe Evans (R-CO-08), 34 more.",
+     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
      "partners": [
-      "conaway-nj-03"
+      "bresnahan-pa-08",
+      "ciscomani-az-06",
+      "evans-co-08"
+     ]
+    },
+    {
+     "goal": "fiscal-stability",
+     "bill": "hr4642",
+     "priority": 65,
+     "kind": "caucus",
+     "text": "Get the 32 PSC members not yet on H.R. 4642 (Fiscal Contingency Preparedness Act) to sign on, starting with Rep. Don Bacon (R-NE-02), Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), 29 more.",
+     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
+     "partners": [
+      "bacon-ne-02",
+      "bresnahan-pa-08",
+      "ciscomani-az-06"
+     ]
+    },
+    {
+     "goal": "health-access",
+     "bill": "hr7116",
+     "priority": 65,
+     "kind": "caucus",
+     "text": "Get the 37 PSC members not yet on H.R. 7116 (SEPSIS Act) to sign on, starting with Rep. Don Bacon (R-NE-02), Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), 34 more.",
+     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
+     "partners": [
+      "bacon-ne-02",
+      "bresnahan-pa-08",
+      "ciscomani-az-06"
      ]
     },
     {
      "goal": "infrastructure",
-     "bill": "hr2979",
-     "priority": 51,
-     "kind": "cosponsor",
-     "text": "Cosponsor H.R. 2979 (BUILD Act for police and fire facilities).",
-     "why": "It is PSC-endorsed and you are a caucus member. 1 of your state colleagues is already cosponsoring: Rep. Thomas H. Kean, Jr. (R-NJ-07).",
+     "bill": "hr8870",
+     "priority": 65,
+     "kind": "caucus",
+     "text": "Get the 42 PSC members not yet on H.R. 8870 (BUILD America 250 Act) to sign on, starting with Rep. Don Bacon (R-NE-02), Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), 39 more.",
+     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
      "partners": [
-      "kean-nj-07"
-     ]
-    },
-    {
-     "goal": "redistricting-reform",
-     "bill": "hr10378",
-     "priority": 51,
-     "kind": "cosponsor",
-     "text": "Cosponsor H.R. 10378 (TRUST Act).",
-     "why": "It is PSC-endorsed and you are a caucus member. 1 of your state colleagues is already cosponsoring: Rep. Donald Norcross (D-NJ-01).",
-     "partners": [
-      "norcross-nj-01"
+      "bacon-ne-02",
+      "bresnahan-pa-08",
+      "ciscomani-az-06"
      ]
     }
    ],
-   "action_count": 19,
+   "action_count": 36,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -67356,23 +67367,23 @@
     },
     "family-costs": {
      "position": "cosponsor",
-     "leverage": 57
+     "leverage": 63
     },
     "fiscal-stability": {
      "position": "",
-     "leverage": 51
+     "leverage": 65
     },
     "health-access": {
      "position": "cosponsor",
-     "leverage": 60
+     "leverage": 65
     },
     "infrastructure": {
      "position": "",
-     "leverage": 51
+     "leverage": 65
     },
     "online-safety-ai": {
      "position": "cosponsor",
-     "leverage": 0
+     "leverage": 63
     },
     "permitting-reform": {
      "position": "",
@@ -67380,11 +67391,11 @@
     },
     "protect-filibuster": {
      "position": "",
-     "leverage": 45
+     "leverage": 65
     },
     "redistricting-reform": {
      "position": "",
-     "leverage": 51
+     "leverage": 65
     }
    },
    "partners": [
@@ -67420,16 +67431,14 @@
      "cbo_url": null
     },
     {
-     "goal": "health-access",
-     "bill": "hr3514",
-     "label": "H.R. 3514",
-     "short": "Improving Seniors' Timely Access to Care Act",
-     "headline": "H.R. 3514, Improving Seniors' Timely Access to Care Act: Protect access to care",
+     "goal": "fiscal-stability",
+     "bill": "hr222",
+     "label": "H.R. 222",
+     "short": "Sustainable Budget Act",
+     "headline": "H.R. 222, Sustainable Budget Act: Stabilize the national debt",
      "points": [
-      "Modernizes Medicare Advantage prior authorization so seniors are not delayed.",
-      "309 members back it: 138 Republicans and 168 Democrats, including 39 Problem Solvers.",
-      "8 of your NJ colleagues are on it: Herbert C. Conaway, Jr., Thomas H. Kean, Jr., Robert Menendez and others.",
-      "Your record: cosponsor."
+      "Sets up a bipartisan panel to draft a plan to balance the budget within 10 years.",
+      "8 members back it: 6 Republicans and 2 Democrats, including 5 Problem Solvers."
      ],
      "cbo_url": null
     }
@@ -70153,7 +70162,7 @@
     }
    ],
    "outreach": [],
-   "rank": 194,
+   "rank": 193,
    "rank_of": 439
   },
   {
@@ -70358,7 +70367,7 @@
   {
    "bioguide": "S001201",
    "slug": "suozzi-ny-03",
-   "score": 65,
+   "score": 62,
    "tier": "A",
    "support": {
     "count": 12,
@@ -70366,111 +70375,91 @@
    },
    "actions": [
     {
-     "goal": "energy-housing-costs",
-     "bill": "hr3876",
-     "priority": 65,
-     "kind": "caucus",
-     "text": "Get the 34 PSC members not yet on H.R. 3876 (LIHEAP Staffing Support Act) to sign on, starting with Rep. Don Bacon (R-NE-02), Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), 31 more.",
-     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
+     "goal": "family-costs",
+     "bill": "hr1464",
+     "priority": 63,
+     "kind": "cosponsor",
+     "text": "Cosponsor H.R. 1464 (MODERN WIC Act).",
+     "why": "It is PSC-endorsed and you are a caucus member. 8 of your state colleagues are already cosponsoring: Rep. Andrew R. Garbarino (R-NY-02), Rep. Laura Gillen (D-NY-04), Rep. Nick LaLota (R-NY-01), 5 more.",
      "partners": [
-      "bacon-ne-02",
-      "bresnahan-pa-08",
-      "ciscomani-az-06"
+      "garbarino-ny-02",
+      "gillen-ny-04"
      ]
     },
     {
-     "goal": "fiscal-stability",
-     "bill": "hr3289",
-     "priority": 65,
-     "kind": "caucus",
-     "text": "Get the 30 PSC members not yet on H.R. 3289 (Fiscal Commission Act) to sign on, starting with Rep. Don Bacon (R-NE-02), Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), 27 more.",
-     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
-     "partners": [
-      "bacon-ne-02",
-      "bresnahan-pa-08",
-      "ciscomani-az-06"
-     ]
-    },
-    {
-     "goal": "fiscal-stability",
-     "bill": "hr222",
-     "priority": 65,
-     "kind": "caucus",
-     "text": "Get the 37 PSC members not yet on H.R. 222 (Sustainable Budget Act) to sign on, starting with Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), Rep. Gabe Evans (R-CO-08), 34 more.",
-     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
-     "partners": [
-      "bresnahan-pa-08",
-      "ciscomani-az-06",
-      "evans-co-08"
-     ]
+     "goal": "family-costs",
+     "bill": "hr2036",
+     "priority": 60,
+     "kind": "markup",
+     "text": "Press for a markup of H.R. 2036 (Credit for Caring Act) in Ways and Means, where you sit.",
+     "why": "You already cosponsor it, and your committee is where it is stuck.",
+     "partners": []
     },
     {
      "goal": "fiscal-stability",
      "bill": "hr4642",
-     "priority": 65,
-     "kind": "caucus",
-     "text": "Get the 32 PSC members not yet on H.R. 4642 (Fiscal Contingency Preparedness Act) to sign on, starting with Rep. Don Bacon (R-NE-02), Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), 29 more.",
-     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
+     "priority": 60,
+     "kind": "cosponsor",
+     "text": "Cosponsor H.R. 4642 (Fiscal Contingency Preparedness Act) before it reaches the floor.",
+     "why": "It cleared committee (committee vote 39-1). 2 of your state colleagues are on it: Rep. Nick LaLota (R-NY-01), Rep. Joseph D. Morelle (D-NY-25).",
      "partners": [
-      "bacon-ne-02",
-      "bresnahan-pa-08",
-      "ciscomani-az-06"
+      "lalota-ny-01",
+      "morelle-ny-25"
      ]
     },
     {
      "goal": "health-access",
+     "bill": "hr3514",
+     "priority": 60,
+     "kind": "floor",
+     "text": "Press leadership to bring H.R. 3514 (Improving Seniors' Timely Access to Care Act) to the floor.",
+     "why": "You cosponsor it and it has cleared committee (committee vote 42-0).",
+     "partners": []
+    },
+    {
+     "goal": "health-access",
+     "bill": "hr5269",
+     "priority": 60,
+     "kind": "markup",
+     "text": "Press for a markup of H.R. 5269 (RESULTS Act) in Ways and Means, where you sit.",
+     "why": "You already cosponsor it, and your committee is where it is stuck.",
+     "partners": []
+    },
+    {
+     "goal": "health-access",
+     "bill": "hr2048",
+     "priority": 60,
+     "kind": "markup",
+     "text": "Press for a markup of H.R. 2048 (Metastatic Breast Cancer Access to Care Act) in Ways and Means, where you sit.",
+     "why": "You already cosponsor it, and your committee is where it is stuck.",
+     "partners": []
+    },
+    {
+     "goal": "health-access",
      "bill": "hr7116",
-     "priority": 65,
-     "kind": "caucus",
-     "text": "Get the 36 PSC members not yet on H.R. 7116 (SEPSIS Act) to sign on, starting with Rep. Don Bacon (R-NE-02), Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), 33 more.",
-     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
+     "priority": 57,
+     "kind": "cosponsor",
+     "text": "Cosponsor H.R. 7116 (SEPSIS Act).",
+     "why": "It is PSC-endorsed and you are a caucus member. 2 of your state colleagues are already cosponsoring: Rep. Nick LaLota (R-NY-01), Rep. Michael Lawler (R-NY-17).",
      "partners": [
-      "bacon-ne-02",
-      "bresnahan-pa-08",
-      "ciscomani-az-06"
+      "lalota-ny-01",
+      "lawler-ny-17"
      ]
     },
     {
-     "goal": "infrastructure",
-     "bill": "hr8870",
-     "priority": 65,
-     "kind": "caucus",
-     "text": "Get the 42 PSC members not yet on H.R. 8870 (BUILD America 250 Act) to sign on, starting with Rep. Don Bacon (R-NE-02), Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), 39 more.",
-     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
+     "goal": "redistricting-reform",
+     "bill": "hr10381",
+     "priority": 52,
+     "kind": "cosponsor",
+     "text": "Cosponsor H.R. 10381 (COURTS Act).",
+     "why": "It is PSC-endorsed and you are a caucus member. 2 of your state colleagues are already cosponsoring: Rep. Nick LaLota (R-NY-01), Rep. Michael Lawler (R-NY-17).",
      "partners": [
-      "bacon-ne-02",
-      "bresnahan-pa-08",
-      "ciscomani-az-06"
-     ]
-    },
-    {
-     "goal": "infrastructure",
-     "bill": "hr2979",
-     "priority": 65,
-     "kind": "caucus",
-     "text": "Get the 37 PSC members not yet on H.R. 2979 (BUILD Act for police and fire facilities) to sign on, starting with Rep. Don Bacon (R-NE-02), Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), 34 more.",
-     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
-     "partners": [
-      "bacon-ne-02",
-      "bresnahan-pa-08",
-      "ciscomani-az-06"
-     ]
-    },
-    {
-     "goal": "protect-filibuster",
-     "bill": "hjres4",
-     "priority": 65,
-     "kind": "caucus",
-     "text": "Get the 39 PSC members not yet on H.J.Res. 4 (Filibuster amendment) to sign on, starting with Rep. Don Bacon (R-NE-02), Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), 36 more.",
-     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
-     "partners": [
-      "bacon-ne-02",
-      "bresnahan-pa-08",
-      "ciscomani-az-06"
+      "lalota-ny-01",
+      "lawler-ny-17"
      ]
     }
    ],
-   "action_count": 35,
+   "action_count": 18,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -70482,7 +70471,7 @@
     },
     "energy-housing-costs": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 30
     },
     "family-costs": {
      "position": "cosponsor",
@@ -70490,19 +70479,19 @@
     },
     "fiscal-stability": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 60
     },
     "health-access": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 60
     },
     "infrastructure": {
      "position": "",
-     "leverage": 65
+     "leverage": 50
     },
     "online-safety-ai": {
      "position": "cosponsor",
-     "leverage": 63
+     "leverage": 0
     },
     "permitting-reform": {
      "position": "",
@@ -70510,11 +70499,11 @@
     },
     "protect-filibuster": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 30
     },
     "redistricting-reform": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 52
     }
    },
    "partners": [
@@ -70524,48 +70513,49 @@
    ],
    "talking_points": [
     {
-     "goal": "energy-housing-costs",
-     "bill": "hr3876",
-     "label": "H.R. 3876",
-     "short": "LIHEAP Staffing Support Act",
-     "headline": "H.R. 3876, LIHEAP Staffing Support Act: Lower housing and home energy costs",
+     "goal": "family-costs",
+     "bill": "hr1464",
+     "label": "H.R. 1464",
+     "short": "MODERN WIC Act",
+     "headline": "H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families",
      "points": [
-      "Sets a minimum adequate staffing level for running the Low-Income Home Energy Assistance Program.",
-      "49 members back it: 2 Republicans and 47 Democrats, including 9 Problem Solvers.",
-      "4 of your NY colleagues are on it: Timothy M. Kennedy, Michael Lawler, John W. Mannion and others.",
+      "Lets families complete WIC certification and receive benefits remotely.",
+      "81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.",
+      "8 of your NY colleagues are on it: Andrew R. Garbarino, Laura Gillen, Nick LaLota and others."
+     ],
+     "cbo_url": null
+    },
+    {
+     "goal": "family-costs",
+     "bill": "hr2036",
+     "label": "H.R. 2036",
+     "short": "Credit for Caring Act",
+     "headline": "H.R. 2036, Credit for Caring Act: Cut costs for caregivers and young families",
+     "points": [
+      "A tax credit of up to $5,000 a year for working family caregivers' costs such as home care, adult day care and respite care.",
+      "146 members back it: 46 Republicans and 98 Democrats, including 23 Problem Solvers.",
+      "12 of your NY colleagues are on it: Yvette D. Clarke, Andrew R. Garbarino, Laura Gillen and others.",
       "Your record: cosponsor."
      ],
      "cbo_url": null
     },
     {
      "goal": "fiscal-stability",
-     "bill": "hr3289",
-     "label": "H.R. 3289",
-     "short": "Fiscal Commission Act",
-     "headline": "H.R. 3289, Fiscal Commission Act: Stabilize the national debt",
+     "bill": "hr4642",
+     "label": "H.R. 4642",
+     "short": "Fiscal Contingency Preparedness Act",
+     "headline": "H.R. 4642, Fiscal Contingency Preparedness Act: Stabilize the national debt",
      "points": [
-      "Creates a congressionally led bipartisan commission to propose ways to stabilize the debt.",
-      "43 members back it: 22 Republicans and 21 Democrats, including 13 Problem Solvers.",
-      "Your record: cosponsor."
+      "Requires annual fiscal stress tests of the government's ability to handle downturns, security threats and other emergencies.",
+      "23 members back it: 12 Republicans and 11 Democrats, including 10 Problem Solvers.",
+      "2 of your NY colleagues are on it: Nick LaLota, Joseph D. Morelle.",
+      "CBO published a cost estimate on 2026-04-13 (as ordered reported by the House Committee on Oversight and Government Reform on March 18, 2026)."
      ],
-     "cbo_url": null
-    },
-    {
-     "goal": "fiscal-stability",
-     "bill": "hr222",
-     "label": "H.R. 222",
-     "short": "Sustainable Budget Act",
-     "headline": "H.R. 222, Sustainable Budget Act: Stabilize the national debt",
-     "points": [
-      "Sets up a bipartisan panel to draft a plan to balance the budget within 10 years.",
-      "8 members back it: 6 Republicans and 2 Democrats, including 5 Problem Solvers.",
-      "1 of your NY colleagues is on it: Nick LaLota."
-     ],
-     "cbo_url": null
+     "cbo_url": "https://www.cbo.gov/publication/62331"
     }
    ],
    "outreach": [],
-   "rank": 133,
+   "rank": 194,
    "rank_of": 439
   },
   {
@@ -74117,7 +74107,7 @@
     }
    ],
    "outreach": [],
-   "rank": 182,
+   "rank": 181,
    "rank_of": 439
   },
   {
@@ -74688,7 +74678,7 @@
     }
    ],
    "outreach": [],
-   "rank": 134,
+   "rank": 133,
    "rank_of": 439
   },
   {
@@ -76778,7 +76768,7 @@
     }
    ],
    "outreach": [],
-   "rank": 183,
+   "rank": 182,
    "rank_of": 439
   },
   {
@@ -77536,7 +77526,7 @@
   {
    "bioguide": "J000295",
    "slug": "joyce-oh-14",
-   "score": 64,
+   "score": 65,
    "tier": "A",
    "support": {
     "count": 3,
@@ -77553,86 +77543,98 @@
      "partners": []
     },
     {
-     "goal": "family-costs",
-     "bill": "hr2036",
-     "priority": 63,
-     "kind": "cosponsor",
-     "text": "Cosponsor H.R. 2036 (Credit for Caring Act).",
-     "why": "It is PSC-endorsed and you are a caucus member. 5 of your state colleagues are already cosponsoring: Rep. Joyce Beatty (D-OH-03), Rep. Mike Carey (R-OH-15), Rep. Greg Landsman (D-OH-01), 2 more.",
+     "goal": "energy-housing-costs",
+     "bill": "hr3876",
+     "priority": 65,
+     "kind": "caucus",
+     "text": "Get the 33 PSC members not yet on H.R. 3876 (LIHEAP Staffing Support Act) to sign on, starting with Rep. Salud O. Carbajal (D-CA-24), Rep. Ed Case (D-HI-01), Rep. Henry Cuellar (D-TX-28), 30 more.",
+     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
      "partners": [
-      "beatty-oh-03",
-      "carey-oh-15"
+      "carbajal-ca-24",
+      "case-hi-01",
+      "cuellar-tx-28"
      ]
     },
     {
-     "goal": "health-access",
-     "bill": "hr5269",
-     "priority": 63,
-     "kind": "cosponsor",
-     "text": "Cosponsor H.R. 5269 (RESULTS Act).",
-     "why": "It is PSC-endorsed and you are a caucus member. 5 of your state colleagues are already cosponsoring: Rep. Joyce Beatty (D-OH-03), Rep. Troy Balderson (R-OH-12), Rep. Mike Carey (R-OH-15), 2 more.",
+     "goal": "fiscal-stability",
+     "bill": "hr222",
+     "priority": 65,
+     "kind": "caucus",
+     "text": "Get the 37 PSC members not yet on H.R. 222 (Sustainable Budget Act) to sign on, starting with Rep. Salud O. Carbajal (D-CA-24), Rep. Jim Costa (D-CA-21), Rep. Angie Craig (D-MN-02), 34 more.",
+     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
      "partners": [
-      "beatty-oh-03",
-      "balderson-oh-12"
+      "carbajal-ca-24",
+      "costa-ca-21",
+      "craig-mn-02"
      ]
     },
     {
      "goal": "fiscal-stability",
      "bill": "hr4642",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor H.R. 4642 (Fiscal Contingency Preparedness Act) before it reaches the floor.",
-     "why": "It cleared committee (committee vote 39-1). 2 of your state colleagues are on it: Rep. Warren Davidson (R-OH-08), Rep. Greg Landsman (D-OH-01).",
+     "priority": 65,
+     "kind": "caucus",
+     "text": "Get the 32 PSC members not yet on H.R. 4642 (Fiscal Contingency Preparedness Act) to sign on, starting with Rep. Salud O. Carbajal (D-CA-24), Rep. Jim Costa (D-CA-21), Rep. Angie Craig (D-MN-02), 29 more.",
+     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
      "partners": [
-      "davidson-oh-08",
-      "landsman-oh-01"
+      "carbajal-ca-24",
+      "costa-ca-21",
+      "craig-mn-02"
      ]
     },
     {
      "goal": "health-access",
-     "bill": "hr3514",
-     "priority": 60,
-     "kind": "floor",
-     "text": "Press leadership to bring H.R. 3514 (Improving Seniors' Timely Access to Care Act) to the floor.",
-     "why": "You cosponsor it and it has cleared committee (committee vote 42-0).",
-     "partners": []
-    },
-    {
-     "goal": "family-costs",
-     "bill": "hr1464",
-     "priority": 57,
-     "kind": "cosponsor",
-     "text": "Cosponsor H.R. 1464 (MODERN WIC Act).",
-     "why": "It is PSC-endorsed and you are a caucus member. 2 of your state colleagues are already cosponsoring: Rep. Greg Landsman (D-OH-01), Rep. Emilia Strong Sykes (D-OH-13).",
+     "bill": "hr7116",
+     "priority": 65,
+     "kind": "caucus",
+     "text": "Get the 36 PSC members not yet on H.R. 7116 (SEPSIS Act) to sign on, starting with Rep. Salud O. Carbajal (D-CA-24), Rep. Ed Case (D-HI-01), Rep. Jim Costa (D-CA-21), 33 more.",
+     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
      "partners": [
-      "landsman-oh-01",
-      "sykes-oh-13"
+      "carbajal-ca-24",
+      "case-hi-01",
+      "costa-ca-21"
      ]
     },
     {
      "goal": "infrastructure",
      "bill": "hr8870",
-     "priority": 55,
-     "kind": "cosponsor",
-     "text": "Cosponsor H.R. 8870 (BUILD America 250 Act) before it reaches the floor.",
-     "why": "It cleared committee (committee vote 62-2). 1 of your state colleagues is on it: Rep. Michael A. Rulli (R-OH-06).",
+     "priority": 65,
+     "kind": "caucus",
+     "text": "Get the 42 PSC members not yet on H.R. 8870 (BUILD America 250 Act) to sign on, starting with Rep. Salud O. Carbajal (D-CA-24), Rep. Ed Case (D-HI-01), Rep. Jim Costa (D-CA-21), 39 more.",
+     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
      "partners": [
-      "rulli-oh-06"
+      "carbajal-ca-24",
+      "case-hi-01",
+      "costa-ca-21"
      ]
     },
     {
-     "goal": "energy-housing-costs",
-     "bill": "hr3876",
-     "priority": 51,
-     "kind": "cosponsor",
-     "text": "Cosponsor H.R. 3876 (LIHEAP Staffing Support Act).",
-     "why": "It is PSC-endorsed and you are a caucus member. 1 of your state colleagues is already cosponsoring: Rep. Emilia Strong Sykes (D-OH-13).",
+     "goal": "infrastructure",
+     "bill": "hr2979",
+     "priority": 65,
+     "kind": "caucus",
+     "text": "Get the 37 PSC members not yet on H.R. 2979 (BUILD Act for police and fire facilities) to sign on, starting with Rep. Salud O. Carbajal (D-CA-24), Rep. Ed Case (D-HI-01), Rep. Jim Costa (D-CA-21), 34 more.",
+     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
      "partners": [
-      "sykes-oh-13"
+      "carbajal-ca-24",
+      "case-hi-01",
+      "costa-ca-21"
+     ]
+    },
+    {
+     "goal": "protect-filibuster",
+     "bill": "hjres4",
+     "priority": 65,
+     "kind": "caucus",
+     "text": "Get the 38 PSC members not yet on H.J.Res. 4 (Filibuster amendment) to sign on, starting with Rep. Salud O. Carbajal (D-CA-24), Rep. Ed Case (D-HI-01), Rep. Jim Costa (D-CA-21), 35 more.",
+     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
+     "partners": [
+      "carbajal-ca-24",
+      "case-hi-01",
+      "costa-ca-21"
      ]
     }
    ],
-   "action_count": 19,
+   "action_count": 36,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -77644,7 +77646,7 @@
     },
     "energy-housing-costs": {
      "position": "",
-     "leverage": 51
+     "leverage": 65
     },
     "family-costs": {
      "position": "",
@@ -77652,19 +77654,19 @@
     },
     "fiscal-stability": {
      "position": "",
-     "leverage": 60
+     "leverage": 65
     },
     "health-access": {
      "position": "cosponsor",
-     "leverage": 63
+     "leverage": 65
     },
     "infrastructure": {
      "position": "",
-     "leverage": 55
+     "leverage": 65
     },
     "online-safety-ai": {
      "position": "cosponsor",
-     "leverage": 0
+     "leverage": 63
     },
     "permitting-reform": {
      "position": "",
@@ -77672,11 +77674,11 @@
     },
     "protect-filibuster": {
      "position": "",
-     "leverage": 45
+     "leverage": 65
     },
     "redistricting-reform": {
      "position": "",
-     "leverage": 45
+     "leverage": 65
     }
    },
    "partners": [
@@ -77686,28 +77688,27 @@
    ],
    "talking_points": [
     {
-     "goal": "family-costs",
-     "bill": "hr2036",
-     "label": "H.R. 2036",
-     "short": "Credit for Caring Act",
-     "headline": "H.R. 2036, Credit for Caring Act: Cut costs for caregivers and young families",
+     "goal": "energy-housing-costs",
+     "bill": "hr3876",
+     "label": "H.R. 3876",
+     "short": "LIHEAP Staffing Support Act",
+     "headline": "H.R. 3876, LIHEAP Staffing Support Act: Lower housing and home energy costs",
      "points": [
-      "A tax credit of up to $5,000 a year for working family caregivers' costs such as home care, adult day care and respite care.",
-      "146 members back it: 46 Republicans and 98 Democrats, including 23 Problem Solvers.",
-      "5 of your OH colleagues are on it: Joyce Beatty, Mike Carey, Greg Landsman and others."
+      "Sets a minimum adequate staffing level for running the Low-Income Home Energy Assistance Program.",
+      "49 members back it: 2 Republicans and 47 Democrats, including 9 Problem Solvers.",
+      "1 of your OH colleagues is on it: Emilia Strong Sykes."
      ],
      "cbo_url": null
     },
     {
-     "goal": "health-access",
-     "bill": "hr5269",
-     "label": "H.R. 5269",
-     "short": "RESULTS Act",
-     "headline": "H.R. 5269, RESULTS Act: Protect access to care",
+     "goal": "fiscal-stability",
+     "bill": "hr222",
+     "label": "H.R. 222",
+     "short": "Sustainable Budget Act",
+     "headline": "H.R. 222, Sustainable Budget Act: Stabilize the national debt",
      "points": [
-      "Updates Medicare's clinical lab fee schedule and heads off cuts to hundreds of routine tests starting in 2027.",
-      "130 members back it: 65 Republicans and 65 Democrats, including 29 Problem Solvers.",
-      "5 of your OH colleagues are on it: Joyce Beatty, Troy Balderson, Mike Carey and others."
+      "Sets up a bipartisan panel to draft a plan to balance the budget within 10 years.",
+      "8 members back it: 6 Republicans and 2 Democrats, including 5 Problem Solvers."
      ],
      "cbo_url": null
     },
@@ -77727,7 +77728,7 @@
     }
    ],
    "outreach": [],
-   "rank": 155,
+   "rank": 134,
    "rank_of": 439
   },
   {
@@ -78877,7 +78878,7 @@
     }
    ],
    "outreach": [],
-   "rank": 156,
+   "rank": 155,
    "rank_of": 439
   },
   {
@@ -79063,7 +79064,7 @@
     }
    ],
    "outreach": [],
-   "rank": 157,
+   "rank": 156,
    "rank_of": 439
   },
   {
@@ -79826,33 +79827,25 @@
      ]
     },
     {
-     "goal": "energy-housing-costs",
-     "bill": "hr3876",
-     "priority": 65,
-     "kind": "caucus",
-     "text": "Get the 34 PSC members not yet on H.R. 3876 (LIHEAP Staffing Support Act) to sign on, starting with Rep. Salud O. Carbajal (D-CA-24), Rep. Ed Case (D-HI-01), Rep. Henry Cuellar (D-TX-28), 31 more.",
-     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
-     "partners": [
-      "carbajal-ca-24",
-      "case-hi-01",
-      "cuellar-tx-28"
-     ]
+     "goal": "family-costs",
+     "bill": "hr2036",
+     "priority": 60,
+     "kind": "markup",
+     "text": "Press for a markup of H.R. 2036 (Credit for Caring Act) in Ways and Means, where you sit.",
+     "why": "You already cosponsor it, and your committee is where it is stuck.",
+     "partners": []
     },
     {
      "goal": "fiscal-stability",
-     "bill": "hr3289",
-     "priority": 65,
-     "kind": "caucus",
-     "text": "Get the 30 PSC members not yet on H.R. 3289 (Fiscal Commission Act) to sign on, starting with Rep. Salud O. Carbajal (D-CA-24), Rep. Jim Costa (D-CA-21), Rep. Angie Craig (D-MN-02), 27 more.",
-     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
-     "partners": [
-      "carbajal-ca-24",
-      "costa-ca-21",
-      "craig-mn-02"
-     ]
+     "bill": "hr4642",
+     "priority": 60,
+     "kind": "floor",
+     "text": "Press leadership to bring H.R. 4642 (Fiscal Contingency Preparedness Act) to the floor.",
+     "why": "You cosponsor it and it has cleared committee (committee vote 39-1).",
+     "partners": []
     }
    ],
-   "action_count": 38,
+   "action_count": 21,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -79864,7 +79857,7 @@
     },
     "energy-housing-costs": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 30
     },
     "family-costs": {
      "position": "cosponsor, sponsor",
@@ -79872,19 +79865,19 @@
     },
     "fiscal-stability": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 60
     },
     "health-access": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 60
     },
     "infrastructure": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 50
     },
     "online-safety-ai": {
      "position": "cosponsor",
-     "leverage": 63
+     "leverage": 0
     },
     "permitting-reform": {
      "position": "",
@@ -80335,7 +80328,7 @@
     }
    ],
    "outreach": [],
-   "rank": 158,
+   "rank": 157,
    "rank_of": 439
   },
   {
@@ -82275,7 +82268,7 @@
     }
    ],
    "outreach": [],
-   "rank": 159,
+   "rank": 158,
    "rank_of": 439
   },
   {
@@ -82671,7 +82664,7 @@
     }
    ],
    "outreach": [],
-   "rank": 184,
+   "rank": 183,
    "rank_of": 439
   },
   {
@@ -86155,7 +86148,7 @@
     }
    ],
    "outreach": [],
-   "rank": 160,
+   "rank": 159,
    "rank_of": 439
   },
   {
@@ -86527,7 +86520,7 @@
     }
    ],
    "outreach": [],
-   "rank": 161,
+   "rank": 160,
    "rank_of": 439
   },
   {
@@ -86719,7 +86712,7 @@
     }
    ],
    "outreach": [],
-   "rank": 162,
+   "rank": 161,
    "rank_of": 439
   },
   {
@@ -88498,7 +88491,7 @@
     }
    ],
    "outreach": [],
-   "rank": 163,
+   "rank": 162,
    "rank_of": 439
   },
   {
@@ -88690,7 +88683,7 @@
     }
    ],
    "outreach": [],
-   "rank": 164,
+   "rank": 163,
    "rank_of": 439
   },
   {
@@ -89467,7 +89460,7 @@
     }
    ],
    "outreach": [],
-   "rank": 185,
+   "rank": 184,
    "rank_of": 439
   },
   {
@@ -91578,7 +91571,7 @@
     }
    ],
    "outreach": [],
-   "rank": 186,
+   "rank": 185,
    "rank_of": 439
   },
   {
@@ -92553,7 +92546,7 @@
     }
    ],
    "outreach": [],
-   "rank": 165,
+   "rank": 164,
    "rank_of": 439
   },
   {
@@ -92946,7 +92939,7 @@
     }
    ],
    "outreach": [],
-   "rank": 187,
+   "rank": 186,
    "rank_of": 439
   },
   {
@@ -94906,7 +94899,7 @@
     }
    ],
    "outreach": [],
-   "rank": 166,
+   "rank": 165,
    "rank_of": 439
   },
   {
@@ -95582,7 +95575,7 @@
     }
    ],
    "outreach": [],
-   "rank": 167,
+   "rank": 166,
    "rank_of": 439
   },
   {
@@ -96776,7 +96769,7 @@
     }
    ],
    "outreach": [],
-   "rank": 168,
+   "rank": 167,
    "rank_of": 439
   },
   {
@@ -96970,7 +96963,7 @@
     }
    ],
    "outreach": [],
-   "rank": 188,
+   "rank": 187,
    "rank_of": 439
   },
   {
@@ -98892,7 +98885,7 @@
     }
    ],
    "outreach": [],
-   "rank": 169,
+   "rank": 168,
    "rank_of": 439
   },
   {

@@ -2,7 +2,7 @@
 
 Representative for OR-01 · 14.9 years in the House
 
-**Priority tier B** · leverage score 64 (rank 156 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 64 (rank 155 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
 
 **Committees:** Education and Workforce; Science, Space, and Technology
 

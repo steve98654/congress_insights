@@ -2,7 +2,7 @@
 
 Representative for KY-03 · 4 years in the House
 
-**Priority tier B** · leverage score 62 (rank 193 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 62 (rank 192 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
 
 **Committees:** Small Business; Veterans' Affairs; Budget
 

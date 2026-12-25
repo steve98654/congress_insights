@@ -2,7 +2,7 @@
 
 Representative for PA-03 · 10.1 years in the House · Leaving Congress in January (retiring)
 
-**Priority tier B** · leverage score 64 (rank 158 of 439 in the House) · supports 5 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 64 (rank 157 of 439 in the House) · supports 5 of 20 caucus bills in their chamber
 
 **Committees:** Ways and Means
 

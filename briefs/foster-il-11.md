@@ -2,7 +2,7 @@
 
 Representative for IL-11 · 18.8 years in the House
 
-**Priority tier B** · leverage score 63 (rank 177 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 176 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
 **Committees:** Financial Services; Science, Space, and Technology
 

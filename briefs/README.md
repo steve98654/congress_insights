@@ -244,7 +244,7 @@ One brief per member of Congress (539), with action items toward the Problem Sol
 | [Bonnie Watson Coleman (D-NJ-12)](watson-coleman-nj-12.md) | B | 66 | 3/20 | Cosponsor H.R. 3289 (Fiscal Commission Act). It is waiting in Budget, where you sit. |
 | [Tom Cole (R-OK-04)](cole-ok-04.md) | A | 65 | 3/20 | Move all 12 FY2027 appropriations bills on regular order and on time. |
 | [Russ Fulcher (R-ID-01)](fulcher-id-01.md) | B | 65 | 0/20 | Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Energy and Commerce, where you sit. |
-| [Thomas R. Suozzi (D-NY-03)](suozzi-ny-03.md) | A | 65 | 12/20 | Get the 34 PSC members not yet on H.R. 3876 (LIHEAP Staffing Support Act) to sign on, starting with Rep. Don Bacon (R-NE-02), Rep. Robert P. Bresnahan, Jr. (R-PA-08), Rep. Juan Ciscomani (R-AZ-06), 31 more. |
+| [David P. Joyce (R-OH-14)](joyce-oh-14.md) | A | 65 | 3/20 | Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit). |
 | [Claudia Tenney (R-NY-24)](tenney-ny-24.md) | B | 65 | 4/20 | Cosponsor H.R. 2048 (Metastatic Breast Cancer Access to Care Act). It is waiting in Ways and Means, where you sit. |
 | [Jake Auchincloss (D-MA-04)](auchincloss-ma-04.md) | B | 64 | 5/20 | Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Energy and Commerce, where you sit. |
 | [Troy Balderson (R-OH-12)](balderson-oh-12.md) | B | 64 | 2/20 | Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Energy and Commerce, where you sit. |
@@ -265,7 +265,6 @@ One brief per member of Congress (539), with action items toward the Problem Sol
 | [Randy Feenstra (R-IA-04)](feenstra-ia-04.md) | B | 64 | 2/20 | Cosponsor H.R. 2036 (Credit for Caring Act). It is waiting in Ways and Means, where you sit. |
 | [Craig A. Goldman (R-TX-12)](goldman-tx-12.md) | B | 64 | 2/20 | Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Energy and Commerce, where you sit. |
 | [Jimmy Gomez (D-CA-34)](gomez-ca-34.md) | B | 64 | 2/20 | Cosponsor H.R. 2036 (Credit for Caring Act). It is waiting in Ways and Means, where you sit. |
-| [David P. Joyce (R-OH-14)](joyce-oh-14.md) | A | 64 | 3/20 | Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit). |
 | [John Joyce (R-PA-13)](joyce-pa-13.md) | B | 64 | 3/20 | Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Energy and Commerce, where you sit. |
 | [David Kustoff (R-TN-08)](kustoff-tn-08.md) | B | 64 | 1/20 | Cosponsor H.R. 2036 (Credit for Caring Act). It is waiting in Ways and Means, where you sit. |
 | [Rick Larsen (D-WA-02)](larsen-wa-02.md) | A | 64 | 4/20 | Ask Rep. Sam Graves to schedule a markup of H.R. 2979, and cosponsor it. |
@@ -305,6 +304,7 @@ One brief per member of Congress (539), with action items toward the Problem Sol
 | [James Comer (R-KY-01)](comer-ky-01.md) | A | 62 | 0/20 | Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Education and Workforce, where you sit. |
 | [Nick LaLota (R-NY-01)](lalota-ny-01.md) | A | 62 | 12/20 | Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). |
 | [Morgan McGarvey (D-KY-03)](mcgarvey-ky-03.md) | B | 62 | 3/20 | Cosponsor H.R. 3289 (Fiscal Commission Act). It is waiting in Budget, where you sit. |
+| [Thomas R. Suozzi (D-NY-03)](suozzi-ny-03.md) | A | 62 | 12/20 | Cosponsor H.R. 1464 (MODERN WIC Act). |
 | [David G. Valadao (R-CA-22)](valadao-ca-22.md) | A | 62 | 8/20 | Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). |
 | [Joe Wilson (R-SC-02)](wilson-sc-02.md) | B | 62 | 4/20 | Cosponsor H.R. 3876 (LIHEAP Staffing Support Act). It is waiting in Education and Workforce, where you sit. |
 | [Steve Womack (R-AR-03)](womack-ar-03.md) | B | 62 | 4/20 | Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit). |

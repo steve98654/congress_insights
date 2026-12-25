@@ -2,7 +2,7 @@
 
 Representative for TX-28 · 22 years in the House · Problem Solvers Caucus member
 
-**Priority tier A** · leverage score 63 (rank 186 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 63 (rank 185 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
 
 **Committees:** Appropriations
 

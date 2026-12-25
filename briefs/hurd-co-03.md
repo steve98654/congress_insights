@@ -1,6 +1,6 @@
 # Rep. Jeff Hurd (R-CO-03)
 
-Representative for CO-03 · 2 years in the House · Problem Solvers Caucus member
+Representative for CO-03 · 2 years in the House · Problem Solvers Caucus Whip
 
 **Priority tier A** · leverage score 68 (rank 53 of 439 in the House) · supports 5 of 20 caucus bills in their chamber
 

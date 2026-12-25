@@ -2,7 +2,7 @@
 
 Representative for NY-01 · 4 years in the House · Problem Solvers Caucus member
 
-**Priority tier A** · leverage score 62 (rank 194 of 439 in the House) · supports 12 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 62 (rank 193 of 439 in the House) · supports 12 of 20 caucus bills in their chamber
 
 **Committees:** Appropriations; Homeland Security
 

@@ -2,7 +2,7 @@
 
 Representative for TX-12 · 2 years in the House
 
-**Priority tier B** · leverage score 64 (rank 164 of 439 in the House) · supports 2 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 64 (rank 163 of 439 in the House) · supports 2 of 20 caucus bills in their chamber
 
 **Committees:** Energy and Commerce
 

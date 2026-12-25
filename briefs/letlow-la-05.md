@@ -2,7 +2,7 @@
 
 Representative for LA-05 · 5.7 years in the House · Leaving Congress in January (seeking other office: Running for U.S. Senate)
 
-**Priority tier B** · leverage score 63 (rank 180 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 179 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
 **Committees:** Appropriations; Education and Workforce
 

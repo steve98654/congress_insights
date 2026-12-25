@@ -2,7 +2,7 @@
 
 Representative for TX-02 · 8 years in the House · Leaving Congress in January (lost primary: Lost renomination to Steve Toth)
 
-**Priority tier B** · leverage score 64 (rank 162 of 439 in the House) · supports 2 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 64 (rank 161 of 439 in the House) · supports 2 of 20 caucus bills in their chamber
 
 **Committees:** Energy and Commerce; Intelligence
 

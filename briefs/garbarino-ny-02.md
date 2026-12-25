@@ -1,6 +1,6 @@
 # Rep. Andrew R. Garbarino (R-NY-02)
 
-Representative for NY-02 · 6 years in the House · Problem Solvers Caucus member
+Representative for NY-02 · 6 years in the House · Problem Solvers Caucus Vice Chair
 
 **Priority tier A** · leverage score 84 (rank 11 of 439 in the House) · supports 5 of 20 caucus bills in their chamber
 
