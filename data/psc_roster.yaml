@@ -7,7 +7,7 @@ checked: '2026-10-29'
 # http://problemsolverscaucus.house.gov/news/documentsingle.aspx?DocumentID=944
 roles_source: http://problemsolverscaucus.house.gov/news/documentsingle.aspx?DocumentID=944
 members:
-- {district: PA-01, name: Brian K. Fitzpatrick, role: Co-Chair, 119th Congress}
+- {district: PA-01, name: Brian K. Fitzpatrick, role: 'Cochair in the 119th Congress'}
 - {district: NY-03, name: Tom Suozzi, role: Vice Chair}
 - {district: CA-40, name: Young Kim}
 - {district: NJ-07, name: Thomas H. Kean Jr.}

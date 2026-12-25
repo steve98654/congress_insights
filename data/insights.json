@@ -79827,33 +79827,25 @@
      ]
     },
     {
-     "goal": "energy-housing-costs",
-     "bill": "hr3876",
-     "priority": 65,
-     "kind": "caucus",
-     "text": "Get the 34 PSC members not yet on H.R. 3876 (LIHEAP Staffing Support Act) to sign on, starting with Rep. Salud O. Carbajal (D-CA-24), Rep. Ed Case (D-HI-01), Rep. Henry Cuellar (D-TX-28), 31 more.",
-     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
-     "partners": [
-      "carbajal-ca-24",
-      "case-hi-01",
-      "cuellar-tx-28"
-     ]
+     "goal": "family-costs",
+     "bill": "hr2036",
+     "priority": 60,
+     "kind": "markup",
+     "text": "Press for a markup of H.R. 2036 (Credit for Caring Act) in Ways and Means, where you sit.",
+     "why": "You already cosponsor it, and your committee is where it is stuck.",
+     "partners": []
     },
     {
      "goal": "fiscal-stability",
-     "bill": "hr3289",
-     "priority": 65,
-     "kind": "caucus",
-     "text": "Get the 30 PSC members not yet on H.R. 3289 (Fiscal Commission Act) to sign on, starting with Rep. Salud O. Carbajal (D-CA-24), Rep. Jim Costa (D-CA-21), Rep. Angie Craig (D-MN-02), 27 more.",
-     "why": "The caucus endorsed it, so its own members are the easiest cosponsors to add. Other-party members are listed first.",
-     "partners": [
-      "carbajal-ca-24",
-      "costa-ca-21",
-      "craig-mn-02"
-     ]
+     "bill": "hr4642",
+     "priority": 60,
+     "kind": "floor",
+     "text": "Press leadership to bring H.R. 4642 (Fiscal Contingency Preparedness Act) to the floor.",
+     "why": "You cosponsor it and it has cleared committee (committee vote 39-1).",
+     "partners": []
     }
    ],
-   "action_count": 38,
+   "action_count": 21,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -79865,7 +79857,7 @@
     },
     "energy-housing-costs": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 30
     },
     "family-costs": {
      "position": "cosponsor, sponsor",
@@ -79873,19 +79865,19 @@
     },
     "fiscal-stability": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 60
     },
     "health-access": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 60
     },
     "infrastructure": {
      "position": "cosponsor",
-     "leverage": 65
+     "leverage": 50
     },
     "online-safety-ai": {
      "position": "cosponsor",
-     "leverage": 63
+     "leverage": 0
     },
     "permitting-reform": {
      "position": "",
