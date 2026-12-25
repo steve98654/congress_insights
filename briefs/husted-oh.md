@@ -1,8 +1,8 @@
 # Sen. Jon Husted (R-OH)
 
-Senator for OH · 1.8 years in the Senate
+Senator for OH · 1.9 years in the Senate
 
-**Priority tier B** · leverage score 56 (rank 64 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 56 (rank 58 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Appropriations; Environment and Public Works; Health, Education, Labor, and Pensions; Small Business and Entrepreneurship; Aging
 
@@ -70,4 +70,4 @@ Senator for OH · 1.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

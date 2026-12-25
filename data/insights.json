@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-04",
+ "generated": "2026-12-25",
  "goals": [
   {
    "id": "appropriations-on-time",
@@ -3139,12 +3139,15 @@
    "area": "Energy",
    "group": "No Labels",
    "summary": "Shorten federal permitting for energy and infrastructure projects so new power and transmission reach families and businesses sooner and at lower cost.",
-   "psc_ask": "No Labels lists bipartisan permitting reform among the bills Congress still has to pass in the 2026 lame-duck session. Sens. Capito, Lee, Whitehouse and Heinrich introduced S. 5653 on 2026-09-30.",
+   "psc_ask": "Done. The Bipartisan American Affordability and Jobs Act of 2026 is law. Sens. Capito, Lee, Whitehouse and Heinrich introduced it as S. 5653 on 2026-09-30; the Senate passed it 62-33 on 2026-11-19 using H.R. 2347 as the vehicle, the House passed it 249-176 on 2026-12-01, and the President signed it on 2026-12-03. The Problem Solvers Caucus says 95% of its September 2025 permitting framework is in the law. What is left is making sure agencies carry it out.",
    "endorsed": "2026-10-13",
    "sources": [
     "https://nolabels.org/the-latest/the-2026-lame-duck-session-what-congress-still-has-to-pass-after-the-midterms/",
     "https://www.congress.gov/bill/119th-congress/senate-bill/5653",
-    "https://fastdemocracy.com/bill-search/us/119/bills/USB00108738/"
+    "https://fastdemocracy.com/bill-search/us/119/bills/USB00108738/",
+    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+    "https://www.pbs.org/newshour/politics/house-passes-sweeping-overhaul-of-permitting-for-energy-and-infrastructure-projects",
+    "https://problemsolverscaucus.house.gov/news/documentsingle.aspx?DocumentID=946"
    ],
    "unnumbered": [],
    "committees": [],
@@ -3156,6 +3159,9 @@
       "SSEG"
      ],
      "what": "Speeds up federal permits for energy and infrastructure projects.",
+     "status": "enacted",
+     "status_note": "Enacted as H.R. 2347 (Senate 62-33 on 2026-11-19, House 249-176 on 2026-12-01), signed 2026-12-03.",
+     "law_url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
      "label": "S. 5653",
      "chamber": "senate",
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5653",
@@ -3172,7 +3178,7 @@
       "state": "WV"
      },
      "cosponsors_complete": true,
-     "stage": "in_committee",
+     "stage": "enacted",
      "latest": {
       "date": "2026-09-30",
       "text": "Read twice and referred to the Committee on Energy and Natural Resources."
@@ -3585,7 +3591,7 @@
   {
    "bioguide": "M001153",
    "slug": "murkowski-ak",
-   "score": 60,
+   "score": 56,
    "tier": "B",
    "support": {
     "count": 3,
@@ -3604,15 +3610,6 @@
       "padilla-ca",
       "hickenlooper-co"
      ]
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": []
     },
     {
      "goal": "appropriations-on-time",
@@ -3644,7 +3641,7 @@
      ]
     }
    ],
-   "action_count": 5,
+   "action_count": 4,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -3680,7 +3677,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -3714,18 +3711,6 @@
      "cbo_url": "https://www.cbo.gov/publication/62762"
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
-     ],
-     "cbo_url": null
-    },
-    {
      "goal": "health-access",
      "bill": "s1929",
      "label": "S. 1929",
@@ -3737,10 +3722,22 @@
       "Your record: cosponsor."
      ],
      "cbo_url": null
+    },
+    {
+     "goal": "energy-housing-costs",
+     "bill": "hr3876",
+     "label": "H.R. 3876",
+     "short": "LIHEAP Staffing Support Act",
+     "headline": "H.R. 3876, LIHEAP Staffing Support Act: Lower housing and home energy costs",
+     "points": [
+      "Sets a minimum adequate staffing level for running the Low-Income Home Energy Assistance Program.",
+      "49 members back it: 2 Republicans and 47 Democrats, including 9 Problem Solvers."
+     ],
+     "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 47,
+   "rank": 54,
    "rank_of": 100
   },
   {
@@ -3908,7 +3905,7 @@
     }
    ],
    "outreach": [],
-   "rank": 83,
+   "rank": 81,
    "rank_of": 100
   },
   {
@@ -4107,7 +4104,7 @@
     }
    ],
    "outreach": [],
-   "rank": 54,
+   "rank": 48,
    "rank_of": 100
   },
   {
@@ -4271,7 +4268,7 @@
     }
    ],
    "outreach": [],
-   "rank": 84,
+   "rank": 82,
    "rank_of": 100
   },
   {
@@ -4469,13 +4466,13 @@
     }
    ],
    "outreach": [],
-   "rank": 48,
+   "rank": 44,
    "rank_of": 100
   },
   {
    "bioguide": "C001095",
    "slug": "cotton-ar",
-   "score": 48,
+   "score": 32,
    "tier": "B",
    "support": {
     "count": 1,
@@ -4494,18 +4491,9 @@
       "kelly-az",
       "padilla-ca"
      ]
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": []
     }
    ],
-   "action_count": 2,
+   "action_count": 1,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -4541,7 +4529,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -4573,28 +4561,16 @@
       "Your record: voted yea."
      ],
      "cbo_url": "https://www.cbo.gov/publication/62762"
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
-     ],
-     "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 90,
+   "rank": 98,
    "rank_of": 100
   },
   {
    "bioguide": "G000574",
    "slug": "gallego-az",
-   "score": 70,
+   "score": 66,
    "tier": "B",
    "support": {
     "count": 0,
@@ -4608,15 +4584,6 @@
      "kind": "vote",
      "text": "Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).",
      "why": "You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.",
-     "partners": []
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
      "partners": []
     },
     {
@@ -4675,7 +4642,7 @@
      ]
     }
    ],
-   "action_count": 7,
+   "action_count": 6,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -4711,7 +4678,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -4745,18 +4712,6 @@
      "cbo_url": "https://www.cbo.gov/publication/62762"
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
-     ],
-     "cbo_url": null
-    },
-    {
      "goal": "fiscal-stability",
      "bill": "hr4642",
      "label": "H.R. 4642",
@@ -4768,10 +4723,23 @@
       "CBO published a cost estimate on 2026-04-13 (as ordered reported by the House Committee on Oversight and Government Reform on March 18, 2026)."
      ],
      "cbo_url": "https://www.cbo.gov/publication/62331"
+    },
+    {
+     "goal": "infrastructure",
+     "bill": "hr8870",
+     "label": "H.R. 8870",
+     "short": "BUILD America 250 Act",
+     "headline": "H.R. 8870, BUILD America 250 Act: Rebuild roads, transit and first-responder facilities",
+     "points": [
+      "Multi-year surface transportation reauthorization with faster project approvals and more state flexibility.",
+      "6 members back it: 4 Republicans and 2 Democrats.",
+      "CBO published a cost estimate on 2026-09-30 (as ordered reported by the House Committee on Transportation and Infrastructure on May 22, 2026)."
+     ],
+     "cbo_url": "https://www.cbo.gov/publication/62817"
     }
    ],
    "outreach": [],
-   "rank": 14,
+   "rank": 22,
    "rank_of": 100
   },
   {
@@ -4889,13 +4857,13 @@
     }
    ],
    "outreach": [],
-   "rank": 72,
+   "rank": 69,
    "rank_of": 100
   },
   {
    "bioguide": "P000145",
    "slug": "padilla-ca",
-   "score": 71,
+   "score": 70,
    "tier": "A",
    "support": {
     "count": 0,
@@ -4909,15 +4877,6 @@
      "kind": "vote",
      "text": "Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).",
      "why": "You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.",
-     "partners": []
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
      "partners": []
     },
     {
@@ -4985,9 +4944,20 @@
      "partners": [
       "lee-ut"
      ]
+    },
+    {
+     "goal": "fiscal-stability",
+     "bill": "hr222",
+     "priority": 40,
+     "kind": "companion",
+     "text": "Introduce a Senate companion to H.R. 222 (Sustainable Budget Act) with Sen. Mike Lee (R-UT).",
+     "why": "There is no Senate version yet, and you sit on Budget (likely committee of jurisdiction). The House bill is in committee with 8 sponsors and cosponsors (6 R, 2 D, 5 PSC).",
+     "partners": [
+      "lee-ut"
+     ]
     }
    ],
-   "action_count": 12,
+   "action_count": 11,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -5023,7 +4993,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -5058,18 +5028,6 @@
      "cbo_url": "https://www.cbo.gov/publication/62762"
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
-     ],
-     "cbo_url": null
-    },
-    {
      "goal": "redistricting-reform",
      "bill": "hr10378",
      "label": "H.R. 10378",
@@ -5081,10 +5039,23 @@
       "1 of your CA colleagues is on it: Salud O. Carbajal."
      ],
      "cbo_url": null
+    },
+    {
+     "goal": "redistricting-reform",
+     "bill": "hr10379",
+     "label": "H.R. 10379",
+     "short": "MAPS Act",
+     "headline": "H.R. 10379, MAPS Act: End partisan gerrymandering",
+     "points": [
+      "Sets national map-drawing criteria and bars maps drawn to favor a party, candidate or incumbent.",
+      "11 members back it: 5 Republicans and 6 Democrats, including 11 Problem Solvers.",
+      "1 of your CA colleagues is on it: Salud O. Carbajal."
+     ],
+     "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 11,
+   "rank": 10,
    "rank_of": 100
   },
   {
@@ -5282,7 +5253,7 @@
     }
    ],
    "outreach": [],
-   "rank": 41,
+   "rank": 37,
    "rank_of": 100
   },
   {
@@ -5477,13 +5448,13 @@
     }
    ],
    "outreach": [],
-   "rank": 28,
+   "rank": 23,
    "rank_of": 100
   },
   {
    "bioguide": "H000273",
    "slug": "hickenlooper-co",
-   "score": 72,
+   "score": 69,
    "tier": "B",
    "support": {
     "count": 0,
@@ -5509,15 +5480,6 @@
      "partners": []
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": []
-    },
-    {
      "goal": "infrastructure",
      "bill": "hr8870",
      "priority": 50,
@@ -5540,7 +5502,7 @@
      ]
     }
    ],
-   "action_count": 5,
+   "action_count": 4,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -5576,7 +5538,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -5623,20 +5585,21 @@
      "cbo_url": null
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
+     "goal": "infrastructure",
+     "bill": "hr8870",
+     "label": "H.R. 8870",
+     "short": "BUILD America 250 Act",
+     "headline": "H.R. 8870, BUILD America 250 Act: Rebuild roads, transit and first-responder facilities",
      "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
+      "Multi-year surface transportation reauthorization with faster project approvals and more state flexibility.",
+      "6 members back it: 4 Republicans and 2 Democrats.",
+      "CBO published a cost estimate on 2026-09-30 (as ordered reported by the House Committee on Transportation and Infrastructure on May 22, 2026)."
      ],
-     "cbo_url": null
+     "cbo_url": "https://www.cbo.gov/publication/62817"
     }
    ],
    "outreach": [],
-   "rank": 8,
+   "rank": 15,
    "rank_of": 100
   },
   {
@@ -5833,7 +5796,7 @@
     }
    ],
    "outreach": [],
-   "rank": 35,
+   "rank": 31,
    "rank_of": 100
   },
   {
@@ -5982,7 +5945,7 @@
     }
    ],
    "outreach": [],
-   "rank": 26,
+   "rank": 21,
    "rank_of": 100
   },
   {
@@ -6144,7 +6107,7 @@
     }
    ],
    "outreach": [],
-   "rank": 29,
+   "rank": 24,
    "rank_of": 100
   },
   {
@@ -6337,7 +6300,7 @@
     }
    ],
    "outreach": [],
-   "rank": 30,
+   "rank": 25,
    "rank_of": 100
   },
   {
@@ -6536,7 +6499,7 @@
     }
    ],
    "outreach": [],
-   "rank": 69,
+   "rank": 62,
    "rank_of": 100
   },
   {
@@ -6705,7 +6668,7 @@
     }
    ],
    "outreach": [],
-   "rank": 85,
+   "rank": 83,
    "rank_of": 100
   },
   {
@@ -6870,7 +6833,7 @@
     }
    ],
    "outreach": [],
-   "rank": 86,
+   "rank": 84,
    "rank_of": 100
   },
   {
@@ -7069,13 +7032,13 @@
     }
    ],
    "outreach": [],
-   "rank": 61,
+   "rank": 55,
    "rank_of": 100
   },
   {
    "bioguide": "H001042",
    "slug": "hirono-hi",
-   "score": 68,
+   "score": 62,
    "tier": "B",
    "support": {
     "count": 0,
@@ -7089,15 +7052,6 @@
      "kind": "vote",
      "text": "Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).",
      "why": "You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.",
-     "partners": []
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
      "partners": []
     },
     {
@@ -7165,9 +7119,20 @@
      "partners": [
       "lee-ut"
      ]
+    },
+    {
+     "goal": "redistricting-reform",
+     "bill": "hr10381",
+     "priority": 40,
+     "kind": "companion",
+     "text": "Introduce a Senate companion to H.R. 10381 (COURTS Act) with Sen. Mike Lee (R-UT).",
+     "why": "There is no Senate version yet, and you sit on Judiciary (likely committee of jurisdiction). The House bill is in committee with 6 sponsors and cosponsors (5 R, 1 D, 6 PSC).",
+     "partners": [
+      "lee-ut"
+     ]
     }
    ],
-   "action_count": 9,
+   "action_count": 8,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -7203,7 +7168,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -7237,18 +7202,6 @@
      "cbo_url": "https://www.cbo.gov/publication/62762"
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
-     ],
-     "cbo_url": null
-    },
-    {
      "goal": "energy-housing-costs",
      "bill": "hr3694",
      "label": "H.R. 3694",
@@ -7260,10 +7213,22 @@
       "1 of your HI colleagues is on it: Ed Case."
      ],
      "cbo_url": null
+    },
+    {
+     "goal": "infrastructure",
+     "bill": "hr2979",
+     "label": "H.R. 2979",
+     "short": "BUILD Act for police and fire facilities",
+     "headline": "H.R. 2979, BUILD Act for police and fire facilities: Rebuild roads, transit and first-responder facilities",
+     "points": [
+      "DOJ and FEMA grants of up to $4M for police and fire facilities in communities under 50,000.",
+      "8 members back it: 5 Republicans and 3 Democrats, including 5 Problem Solvers."
+     ],
+     "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 20,
+   "rank": 38,
    "rank_of": 100
   },
   {
@@ -7390,7 +7355,7 @@
     }
    ],
    "outreach": [],
-   "rank": 37,
+   "rank": 33,
    "rank_of": 100
   },
   {
@@ -7557,7 +7522,7 @@
     }
    ],
    "outreach": [],
-   "rank": 97,
+   "rank": 94,
    "rank_of": 100
   },
   {
@@ -7754,7 +7719,7 @@
     }
    ],
    "outreach": [],
-   "rank": 55,
+   "rank": 49,
    "rank_of": 100
   },
   {
@@ -7952,13 +7917,13 @@
     }
    ],
    "outreach": [],
-   "rank": 3,
+   "rank": 2,
    "rank_of": 100
   },
   {
    "bioguide": "R000584",
    "slug": "risch-id",
-   "score": 48,
+   "score": 32,
    "tier": "B",
    "support": {
     "count": 1,
@@ -7977,18 +7942,9 @@
       "kelly-az",
       "padilla-ca"
      ]
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": []
     }
    ],
-   "action_count": 2,
+   "action_count": 1,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -8024,7 +7980,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -8056,22 +8012,10 @@
       "Your record: voted yea."
      ],
      "cbo_url": "https://www.cbo.gov/publication/62762"
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
-     ],
-     "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 91,
+   "rank": 99,
    "rank_of": 100
   },
   {
@@ -8213,7 +8157,7 @@
     }
    ],
    "outreach": [],
-   "rank": 56,
+   "rank": 50,
    "rank_of": 100
   },
   {
@@ -8341,7 +8285,7 @@
     }
    ],
    "outreach": [],
-   "rank": 4,
+   "rank": 3,
    "rank_of": 100
   },
   {
@@ -8507,7 +8451,7 @@
     }
    ],
    "outreach": [],
-   "rank": 80,
+   "rank": 77,
    "rank_of": 100
   },
   {
@@ -8694,7 +8638,7 @@
     }
    ],
    "outreach": [],
-   "rank": 62,
+   "rank": 56,
    "rank_of": 100
   },
   {
@@ -8891,7 +8835,7 @@
     }
    ],
    "outreach": [],
-   "rank": 63,
+   "rank": 57,
    "rank_of": 100
   },
   {
@@ -9068,7 +9012,7 @@
     }
    ],
    "outreach": [],
-   "rank": 49,
+   "rank": 45,
    "rank_of": 100
   },
   {
@@ -9243,7 +9187,7 @@
     }
    ],
    "outreach": [],
-   "rank": 92,
+   "rank": 88,
    "rank_of": 100
   },
   {
@@ -9420,13 +9364,13 @@
     }
    ],
    "outreach": [],
-   "rank": 46,
+   "rank": 42,
    "rank_of": 100
   },
   {
    "bioguide": "C001075",
    "slug": "cassidy-la",
-   "score": 76,
+   "score": 74,
    "tier": "A",
    "support": {
     "count": 1,
@@ -9462,15 +9406,6 @@
      "kind": "cosponsor",
      "text": "Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit.",
      "why": "It has 8 sponsors and cosponsors (4 R, 4 D, 0 PSC).",
-     "partners": []
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
      "partners": []
     },
     {
@@ -9516,9 +9451,20 @@
      "partners": [
       "sanders-vt"
      ]
+    },
+    {
+     "goal": "health-access",
+     "bill": "hr5269",
+     "priority": 24,
+     "kind": "companion",
+     "text": "Introduce a Senate companion to H.R. 5269 (RESULTS Act) with Sen. Bernard Sanders (I-VT).",
+     "why": "There is no Senate version yet, and you sit on Finance (likely committee of jurisdiction). The House bill is in committee with 130 sponsors and cosponsors (65 R, 65 D, 29 PSC). You leave office January 3, 2027, so line up a returning colleague to carry it in 2027.",
+     "partners": [
+      "sanders-vt"
+     ]
     }
    ],
-   "action_count": 9,
+   "action_count": 8,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -9554,7 +9500,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -9613,7 +9559,7 @@
     }
    ],
    "outreach": [],
-   "rank": 1,
+   "rank": 4,
    "rank_of": 100
   },
   {
@@ -9812,7 +9758,7 @@
     }
    ],
    "outreach": [],
-   "rank": 52,
+   "rank": 47,
    "rank_of": 100
   },
   {
@@ -9962,7 +9908,7 @@
     }
    ],
    "outreach": [],
-   "rank": 31,
+   "rank": 26,
    "rank_of": 100
   },
   {
@@ -10145,7 +10091,7 @@
     }
    ],
    "outreach": [],
-   "rank": 12,
+   "rank": 8,
    "rank_of": 100
   },
   {
@@ -10306,7 +10252,7 @@
     }
    ],
    "outreach": [],
-   "rank": 32,
+   "rank": 27,
    "rank_of": 100
   },
   {
@@ -10501,7 +10447,7 @@
     }
    ],
    "outreach": [],
-   "rank": 18,
+   "rank": 16,
    "rank_of": 100
   },
   {
@@ -10651,13 +10597,13 @@
     }
    ],
    "outreach": [],
-   "rank": 15,
+   "rank": 11,
    "rank_of": 100
   },
   {
    "bioguide": "K000383",
    "slug": "king-me",
-   "score": 67,
+   "score": 61,
    "tier": "B",
    "support": {
     "count": 1,
@@ -10671,15 +10617,6 @@
      "kind": "vote",
      "text": "Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).",
      "why": "You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.",
-     "partners": []
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
      "partners": []
     },
     {
@@ -10716,7 +10653,7 @@
      ]
     }
    ],
-   "action_count": 5,
+   "action_count": 4,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -10752,7 +10689,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -10786,18 +10723,6 @@
      "cbo_url": "https://www.cbo.gov/publication/62762"
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
-     ],
-     "cbo_url": null
-    },
-    {
      "goal": "energy-housing-costs",
      "bill": "hr3694",
      "label": "H.R. 3694",
@@ -10808,10 +10733,23 @@
       "95 members back it: 37 Republicans and 58 Democrats, including 20 Problem Solvers."
      ],
      "cbo_url": null
+    },
+    {
+     "goal": "health-access",
+     "bill": "s1929",
+     "label": "S. 1929",
+     "short": "SEPSIS Act",
+     "headline": "S. 1929, SEPSIS Act: Protect access to care",
+     "points": [
+      "Senate companion to H.R. 7116.",
+      "9 members back it: 4 Republicans and 5 Democrats.",
+      "1 of your ME colleagues is on it: Susan M. Collins."
+     ],
+     "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 27,
+   "rank": 43,
    "rank_of": 100
   },
   {
@@ -10986,7 +10924,7 @@
     }
    ],
    "outreach": [],
-   "rank": 42,
+   "rank": 39,
    "rank_of": 100
   },
   {
@@ -11163,7 +11101,7 @@
     }
    ],
    "outreach": [],
-   "rank": 43,
+   "rank": 40,
    "rank_of": 100
   },
   {
@@ -11362,7 +11300,7 @@
     }
    ],
    "outreach": [],
-   "rank": 71,
+   "rank": 68,
    "rank_of": 100
   },
   {
@@ -11557,7 +11495,7 @@
     }
    ],
    "outreach": [],
-   "rank": 40,
+   "rank": 36,
    "rank_of": 100
   },
   {
@@ -11756,7 +11694,7 @@
     }
    ],
    "outreach": [],
-   "rank": 70,
+   "rank": 63,
    "rank_of": 100
   },
   {
@@ -11958,13 +11896,13 @@
     }
    ],
    "outreach": [],
-   "rank": 87,
+   "rank": 85,
    "rank_of": 100
   },
   {
    "bioguide": "H001079",
    "slug": "hyde-smith-ms",
-   "score": 69,
+   "score": 66,
    "tier": "B",
    "support": {
     "count": 1,
@@ -11992,15 +11930,6 @@
       "padilla-ca",
       "schiff-ca"
      ]
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": []
     },
     {
      "goal": "family-costs",
@@ -12047,7 +11976,7 @@
      ]
     }
    ],
-   "action_count": 7,
+   "action_count": 6,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -12083,7 +12012,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -12117,18 +12046,6 @@
      "cbo_url": "https://www.cbo.gov/publication/62762"
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
-     ],
-     "cbo_url": null
-    },
-    {
      "goal": "family-costs",
      "bill": "hr1464",
      "label": "H.R. 1464",
@@ -12139,10 +12056,22 @@
       "81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers."
      ],
      "cbo_url": null
+    },
+    {
+     "goal": "redistricting-reform",
+     "bill": "hr10378",
+     "label": "H.R. 10378",
+     "short": "TRUST Act",
+     "headline": "H.R. 10378, TRUST Act: End partisan gerrymandering",
+     "points": [
+      "Limits states to one congressional redistricting after each census.",
+      "11 members back it: 5 Republicans and 6 Democrats, including 11 Problem Solvers."
+     ],
+     "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 19,
+   "rank": 28,
    "rank_of": 100
   },
   {
@@ -12309,13 +12238,13 @@
     }
    ],
    "outreach": [],
-   "rank": 88,
+   "rank": 86,
    "rank_of": 100
   },
   {
    "bioguide": "D000618",
    "slug": "daines-mt",
-   "score": 60,
+   "score": 54,
    "tier": "B",
    "support": {
     "count": 1,
@@ -12342,15 +12271,6 @@
      "kind": "cosponsor",
      "text": "Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit.",
      "why": "It has 8 sponsors and cosponsors (4 R, 4 D, 0 PSC).",
-     "partners": []
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
      "partners": []
     },
     {
@@ -12387,7 +12307,7 @@
      ]
     }
    ],
-   "action_count": 6,
+   "action_count": 5,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -12423,7 +12343,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -12469,20 +12389,21 @@
      "cbo_url": null
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
+     "goal": "health-access",
+     "bill": "hr3514",
+     "label": "H.R. 3514",
+     "short": "Improving Seniors' Timely Access to Care Act",
+     "headline": "H.R. 3514, Improving Seniors' Timely Access to Care Act: Protect access to care",
      "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
+      "Modernizes Medicare Advantage prior authorization so seniors are not delayed.",
+      "309 members back it: 138 Republicans and 168 Democrats, including 39 Problem Solvers.",
+      "1 of your MT colleagues is on it: Ryan K. Zinke."
      ],
      "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 50,
+   "rank": 67,
    "rank_of": 100
   },
   {
@@ -12627,7 +12548,7 @@
     }
    ],
    "outreach": [],
-   "rank": 94,
+   "rank": 92,
    "rank_of": 100
   },
   {
@@ -12750,7 +12671,7 @@
     }
    ],
    "outreach": [],
-   "rank": 98,
+   "rank": 95,
    "rank_of": 100
   },
   {
@@ -12948,7 +12869,7 @@
     }
    ],
    "outreach": [],
-   "rank": 81,
+   "rank": 78,
    "rank_of": 100
   },
   {
@@ -13093,13 +13014,13 @@
     }
    ],
    "outreach": [],
-   "rank": 95,
+   "rank": 93,
    "rank_of": 100
   },
   {
    "bioguide": "H001061",
    "slug": "hoeven-nd",
-   "score": 62,
+   "score": 55,
    "tier": "B",
    "support": {
     "count": 1,
@@ -13129,15 +13050,6 @@
      ]
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": []
-    },
-    {
      "goal": "family-costs",
      "bill": "hr1464",
      "priority": 40,
@@ -13149,7 +13061,7 @@
      ]
     }
    ],
-   "action_count": 4,
+   "action_count": 3,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -13185,7 +13097,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -13219,18 +13131,6 @@
      "cbo_url": "https://www.cbo.gov/publication/62762"
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
-     ],
-     "cbo_url": null
-    },
-    {
      "goal": "family-costs",
      "bill": "hr1464",
      "label": "H.R. 1464",
@@ -13244,7 +13144,7 @@
     }
    ],
    "outreach": [],
-   "rank": 44,
+   "rank": 64,
    "rank_of": 100
   },
   {
@@ -13433,7 +13333,7 @@
     }
    ],
    "outreach": [],
-   "rank": 73,
+   "rank": 70,
    "rank_of": 100
   },
   {
@@ -13613,7 +13513,7 @@
     }
    ],
    "outreach": [],
-   "rank": 74,
+   "rank": 71,
    "rank_of": 100
   },
   {
@@ -13807,7 +13707,7 @@
     }
    ],
    "outreach": [],
-   "rank": 57,
+   "rank": 51,
    "rank_of": 100
   },
   {
@@ -13911,7 +13811,7 @@
     }
    ],
    "outreach": [],
-   "rank": 75,
+   "rank": 72,
    "rank_of": 100
   },
   {
@@ -14109,7 +14009,7 @@
     }
    ],
    "outreach": [],
-   "rank": 51,
+   "rank": 46,
    "rank_of": 100
   },
   {
@@ -14305,13 +14205,13 @@
     }
    ],
    "outreach": [],
-   "rank": 38,
+   "rank": 34,
    "rank_of": 100
   },
   {
    "bioguide": "H001046",
    "slug": "heinrich-nm",
-   "score": 68,
+   "score": 55,
    "tier": "A",
    "support": {
     "count": 2,
@@ -14328,17 +14228,6 @@
      "partners": []
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 72,
-     "kind": "markup",
-     "text": "Ask Sen. Mike Lee to mark up S. 5653.",
-     "why": "As ranking member you can bring the minority votes. It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": [
-      "lee-ut"
-     ]
-    },
-    {
      "goal": "appropriations-on-time",
      "bill": null,
      "priority": 50,
@@ -14348,7 +14237,7 @@
      "partners": []
     }
    ],
-   "action_count": 3,
+   "action_count": 2,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -14384,7 +14273,7 @@
     },
     "permitting-reform": {
      "position": "cosponsor",
-     "leverage": 72
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -14416,23 +14305,10 @@
       "Your record: voted nay."
      ],
      "cbo_url": "https://www.cbo.gov/publication/62762"
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats.",
-      "Your record: cosponsor."
-     ],
-     "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 21,
+   "rank": 65,
    "rank_of": 100
   },
   {
@@ -14530,7 +14406,7 @@
      ]
     }
    ],
-   "action_count": 11,
+   "action_count": 10,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -14566,7 +14442,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 35
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -14626,13 +14502,13 @@
     }
    ],
    "outreach": [],
-   "rank": 22,
+   "rank": 17,
    "rank_of": 100
   },
   {
    "bioguide": "C001113",
    "slug": "cortez-masto-nv",
-   "score": 72,
+   "score": 70,
    "tier": "B",
    "support": {
     "count": 0,
@@ -14655,15 +14531,6 @@
      "kind": "cosponsor",
      "text": "Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit.",
      "why": "It has 8 sponsors and cosponsors (4 R, 4 D, 0 PSC).",
-     "partners": []
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
      "partners": []
     },
     {
@@ -14722,7 +14589,7 @@
      ]
     }
    ],
-   "action_count": 8,
+   "action_count": 7,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -14758,7 +14625,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -14804,20 +14671,21 @@
      "cbo_url": null
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
+     "goal": "health-access",
+     "bill": "hr3514",
+     "label": "H.R. 3514",
+     "short": "Improving Seniors' Timely Access to Care Act",
+     "headline": "H.R. 3514, Improving Seniors' Timely Access to Care Act: Protect access to care",
      "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
+      "Modernizes Medicare Advantage prior authorization so seniors are not delayed.",
+      "309 members back it: 138 Republicans and 168 Democrats, including 39 Problem Solvers.",
+      "3 of your NV colleagues are on it: Mark E. Amodei, Steven Horsford, Dina Titus."
      ],
      "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 9,
+   "rank": 12,
    "rank_of": 100
   },
   {
@@ -14935,7 +14803,7 @@
     }
    ],
    "outreach": [],
-   "rank": 76,
+   "rank": 73,
    "rank_of": 100
   },
   {
@@ -15063,7 +14931,7 @@
     }
    ],
    "outreach": [],
-   "rank": 36,
+   "rank": 32,
    "rank_of": 100
   },
   {
@@ -15182,7 +15050,7 @@
     }
    ],
    "outreach": [],
-   "rank": 89,
+   "rank": 87,
    "rank_of": 100
   },
   {
@@ -15347,7 +15215,7 @@
     }
    ],
    "outreach": [],
-   "rank": 64,
+   "rank": 58,
    "rank_of": 100
   },
   {
@@ -15540,7 +15408,7 @@
     }
    ],
    "outreach": [],
-   "rank": 77,
+   "rank": 74,
    "rank_of": 100
   },
   {
@@ -15682,7 +15550,7 @@
     }
    ],
    "outreach": [],
-   "rank": 93,
+   "rank": 91,
    "rank_of": 100
   },
   {
@@ -15880,7 +15748,7 @@
     }
    ],
    "outreach": [],
-   "rank": 65,
+   "rank": 59,
    "rank_of": 100
   },
   {
@@ -16074,7 +15942,7 @@
     }
    ],
    "outreach": [],
-   "rank": 16,
+   "rank": 13,
    "rank_of": 100
   },
   {
@@ -16119,15 +15987,6 @@
      ]
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": []
-    },
-    {
      "goal": "family-costs",
      "bill": "hr2036",
      "priority": 55,
@@ -16170,9 +16029,20 @@
      "partners": [
       "cornyn-tx"
      ]
+    },
+    {
+     "goal": "fiscal-stability",
+     "bill": "hr222",
+     "priority": 40,
+     "kind": "companion",
+     "text": "Introduce a Senate companion to H.R. 222 (Sustainable Budget Act) with Sen. John Cornyn (R-TX).",
+     "why": "There is no Senate version yet, and you sit on Budget (likely committee of jurisdiction). The House bill is in committee with 8 sponsors and cosponsors (6 R, 2 D, 5 PSC).",
+     "partners": [
+      "cornyn-tx"
+     ]
     }
    ],
-   "action_count": 9,
+   "action_count": 8,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -16208,7 +16078,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -16269,7 +16139,7 @@
     }
    ],
    "outreach": [],
-   "rank": 2,
+   "rank": 1,
    "rank_of": 100
   },
   {
@@ -16446,13 +16316,13 @@
     }
    ],
    "outreach": [],
-   "rank": 39,
+   "rank": 35,
    "rank_of": 100
   },
   {
    "bioguide": "M001243",
    "slug": "mccormick-pa",
-   "score": 59,
+   "score": 51,
    "tier": "B",
    "support": {
     "count": 1,
@@ -16469,15 +16339,6 @@
      "partners": [
       "fetterman-pa"
      ]
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": []
     },
     {
      "goal": "infrastructure",
@@ -16502,7 +16363,7 @@
      ]
     }
    ],
-   "action_count": 4,
+   "action_count": 3,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -16538,7 +16399,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -16573,18 +16434,6 @@
      "cbo_url": "https://www.cbo.gov/publication/62762"
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
-     ],
-     "cbo_url": null
-    },
-    {
      "goal": "infrastructure",
      "bill": "hr8870",
      "label": "H.R. 8870",
@@ -16596,10 +16445,23 @@
       "CBO published a cost estimate on 2026-09-30 (as ordered reported by the House Committee on Transportation and Infrastructure on May 22, 2026)."
      ],
      "cbo_url": "https://www.cbo.gov/publication/62817"
+    },
+    {
+     "goal": "energy-housing-costs",
+     "bill": "hr3694",
+     "label": "H.R. 3694",
+     "short": "VALID Act",
+     "headline": "H.R. 3694, VALID Act: Lower housing and home energy costs",
+     "points": [
+      "Improves veterans' access to and understanding of VA home loans.",
+      "95 members back it: 37 Republicans and 58 Democrats, including 20 Problem Solvers.",
+      "3 of your PA colleagues are on it: Robert P. Bresnahan, Jr., Christopher R. Deluzio, Brian K. Fitzpatrick."
+     ],
+     "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 53,
+   "rank": 79,
    "rank_of": 100
   },
   {
@@ -16651,20 +16513,9 @@
      "partners": [
       "rounds-sd"
      ]
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 35,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026); your home-state colleague Sen. Sheldon Whitehouse (D-RI) already has.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": [
-      "whitehouse-ri"
-     ]
     }
    ],
-   "action_count": 5,
+   "action_count": 4,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -16700,7 +16551,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 35
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -16760,7 +16611,7 @@
     }
    ],
    "outreach": [],
-   "rank": 23,
+   "rank": 18,
    "rank_of": 100
   },
   {
@@ -16954,7 +16805,7 @@
     }
    ],
    "outreach": [],
-   "rank": 17,
+   "rank": 14,
    "rank_of": 100
   },
   {
@@ -17213,7 +17064,7 @@
     }
    ],
    "outreach": [],
-   "rank": 45,
+   "rank": 41,
    "rank_of": 100
   },
   {
@@ -17367,7 +17218,7 @@
     }
    ],
    "outreach": [],
-   "rank": 78,
+   "rank": 75,
    "rank_of": 100
   },
   {
@@ -17496,7 +17347,7 @@
     }
    ],
    "outreach": [],
-   "rank": 13,
+   "rank": 9,
    "rank_of": 100
   },
   {
@@ -17694,7 +17545,7 @@
     }
    ],
    "outreach": [],
-   "rank": 66,
+   "rank": 60,
    "rank_of": 100
   },
   {
@@ -17882,7 +17733,7 @@
     }
    ],
    "outreach": [],
-   "rank": 79,
+   "rank": 76,
    "rank_of": 100
   },
   {
@@ -18082,7 +17933,7 @@
     }
    ],
    "outreach": [],
-   "rank": 82,
+   "rank": 80,
    "rank_of": 100
   },
   {
@@ -18281,13 +18132,13 @@
     }
    ],
    "outreach": [],
-   "rank": 67,
+   "rank": 61,
    "rank_of": 100
   },
   {
    "bioguide": "C001114",
    "slug": "curtis-ut",
-   "score": 45,
+   "score": 40,
    "tier": "C",
    "support": {
     "count": 1,
@@ -18317,20 +18168,9 @@
      "partners": [
       "markey-ma"
      ]
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 35,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026); your home-state colleague Sen. Mike Lee (R-UT) already has.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": [
-      "lee-ut"
-     ]
     }
    ],
-   "action_count": 3,
+   "action_count": 2,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -18366,7 +18206,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 35
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -18411,19 +18251,6 @@
       "CBO published a cost estimate on 2026-09-30 (as ordered reported by the House Committee on Transportation and Infrastructure on May 22, 2026)."
      ],
      "cbo_url": "https://www.cbo.gov/publication/62817"
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats.",
-      "1 of your UT colleagues is on it: Mike Lee."
-     ],
-     "cbo_url": null
     }
    ],
    "outreach": [],
@@ -18433,22 +18260,13 @@
   {
    "bioguide": "L000577",
    "slug": "lee-ut",
-   "score": 73,
+   "score": 55,
    "tier": "A",
    "support": {
     "count": 3,
     "total": 5
    },
    "actions": [
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 90,
-     "kind": "markup",
-     "text": "Mark up S. 5653 (Bipartisan American Affordability and Jobs Act of 2026) in Energy and Natural Resources.",
-     "why": "You chair the committee holding it. It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": []
-    },
     {
      "goal": "data-center-ratepayers",
      "bill": "hr9340",
@@ -18527,9 +18345,20 @@
      "partners": [
       "padilla-ca"
      ]
+    },
+    {
+     "goal": "redistricting-reform",
+     "bill": "hr10379",
+     "priority": 40,
+     "kind": "companion",
+     "text": "Introduce a Senate companion to H.R. 10379 (MAPS Act) with Sen. Alex Padilla (D-CA).",
+     "why": "There is no Senate version yet, and you sit on Judiciary (likely committee of jurisdiction). The House bill is in committee with 11 sponsors and cosponsors (5 R, 6 D, 11 PSC).",
+     "partners": [
+      "padilla-ca"
+     ]
     }
    ],
-   "action_count": 11,
+   "action_count": 10,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -18565,7 +18394,7 @@
     },
     "permitting-reform": {
      "position": "cosponsor",
-     "leverage": 90
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -18582,19 +18411,6 @@
     "coons-de"
    ],
    "talking_points": [
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats.",
-      "Your record: cosponsor."
-     ],
-     "cbo_url": null
-    },
     {
      "goal": "data-center-ratepayers",
      "bill": "hr9340",
@@ -18624,10 +18440,23 @@
       "CBO published a cost estimate on 2026-04-13 (as ordered reported by the House Committee on Oversight and Government Reform on March 18, 2026)."
      ],
      "cbo_url": "https://www.cbo.gov/publication/62331"
+    },
+    {
+     "goal": "fiscal-stability",
+     "bill": "hr3289",
+     "label": "H.R. 3289",
+     "short": "Fiscal Commission Act",
+     "headline": "H.R. 3289, Fiscal Commission Act: Stabilize the national debt",
+     "points": [
+      "Creates a congressionally led bipartisan commission to propose ways to stabilize the debt.",
+      "43 members back it: 22 Republicans and 21 Democrats, including 13 Problem Solvers.",
+      "1 of your UT colleagues is on it: Blake D. Moore."
+     ],
+     "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 6,
+   "rank": 66,
    "rank_of": 100
   },
   {
@@ -18801,7 +18630,7 @@
     }
    ],
    "outreach": [],
-   "rank": 33,
+   "rank": 29,
    "rank_of": 100
   },
   {
@@ -18997,7 +18826,7 @@
     }
    ],
    "outreach": [],
-   "rank": 24,
+   "rank": 19,
    "rank_of": 100
   },
   {
@@ -19190,7 +19019,7 @@
     }
    ],
    "outreach": [],
-   "rank": 10,
+   "rank": 7,
    "rank_of": 100
   },
   {
@@ -19384,13 +19213,13 @@
     }
    ],
    "outreach": [],
-   "rank": 34,
+   "rank": 30,
    "rank_of": 100
   },
   {
    "bioguide": "C000127",
    "slug": "cantwell-wa",
-   "score": 74,
+   "score": 73,
    "tier": "A",
    "support": {
     "count": 0,
@@ -19424,15 +19253,6 @@
      "kind": "cosponsor",
      "text": "Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit.",
      "why": "It has 8 sponsors and cosponsors (4 R, 4 D, 0 PSC).",
-     "partners": []
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
      "partners": []
     },
     {
@@ -19478,7 +19298,7 @@
      "partners": []
     }
    ],
-   "action_count": 8,
+   "action_count": 7,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -19514,7 +19334,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -19770,7 +19590,7 @@
     }
    ],
    "outreach": [],
-   "rank": 7,
+   "rank": 6,
    "rank_of": 100
   },
   {
@@ -19930,7 +19750,7 @@
     }
    ],
    "outreach": [],
-   "rank": 25,
+   "rank": 20,
    "rank_of": 100
   },
   {
@@ -20126,7 +19946,7 @@
     }
    ],
    "outreach": [],
-   "rank": 59,
+   "rank": 53,
    "rank_of": 100
   },
   {
@@ -20303,13 +20123,13 @@
     }
    ],
    "outreach": [],
-   "rank": 58,
+   "rank": 52,
    "rank_of": 100
   },
   {
    "bioguide": "J000312",
    "slug": "justice-wv",
-   "score": 57,
+   "score": 48,
    "tier": "B",
    "support": {
     "count": 1,
@@ -20328,15 +20148,6 @@
       "kelly-az",
       "padilla-ca"
      ]
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": []
     },
     {
      "goal": "family-costs",
@@ -20361,7 +20172,7 @@
      ]
     }
    ],
-   "action_count": 4,
+   "action_count": 3,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -20397,7 +20208,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -20432,19 +20243,6 @@
      "cbo_url": "https://www.cbo.gov/publication/62762"
     },
     {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats.",
-      "1 of your WV colleagues is on it: Shelley Moore Capito."
-     ],
-     "cbo_url": null
-    },
-    {
      "goal": "family-costs",
      "bill": "hr1464",
      "label": "H.R. 1464",
@@ -20455,16 +20253,29 @@
       "81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers."
      ],
      "cbo_url": null
+    },
+    {
+     "goal": "health-access",
+     "bill": "s3442",
+     "label": "S. 3442",
+     "short": "Metastatic Breast Cancer Access to Care Act",
+     "headline": "S. 3442, Metastatic Breast Cancer Access to Care Act: Protect access to care",
+     "points": [
+      "Senate companion to H.R. 2048.",
+      "8 members back it: 4 Republicans and 4 Democrats.",
+      "1 of your WV colleagues is on it: Shelley Moore Capito."
+     ],
+     "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 60,
+   "rank": 89,
    "rank_of": 100
   },
   {
    "bioguide": "B001261",
    "slug": "barrasso-wy",
-   "score": 56,
+   "score": 48,
    "tier": "A",
    "support": {
     "count": 1,
@@ -20492,18 +20303,9 @@
      "text": "Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit.",
      "why": "It has 8 sponsors and cosponsors (4 R, 4 D, 0 PSC).",
      "partners": []
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "priority": 60,
-     "kind": "cosponsor",
-     "text": "Cosponsor S. 5653 (Bipartisan American Affordability and Jobs Act of 2026). It is waiting in Energy and Natural Resources, where you sit.",
-     "why": "It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).",
-     "partners": []
     }
    ],
-   "action_count": 3,
+   "action_count": 2,
    "goals": {
     "appropriations-on-time": {
      "position": "",
@@ -20539,7 +20341,7 @@
     },
     "permitting-reform": {
      "position": "",
-     "leverage": 60
+     "leverage": 0
     },
     "protect-filibuster": {
      "position": "",
@@ -20584,22 +20386,10 @@
       "8 members back it: 4 Republicans and 4 Democrats."
      ],
      "cbo_url": null
-    },
-    {
-     "goal": "permitting-reform",
-     "bill": "s5653",
-     "label": "S. 5653",
-     "short": "Bipartisan American Affordability and Jobs Act of 2026",
-     "headline": "S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure",
-     "points": [
-      "Speeds up federal permits for energy and infrastructure projects.",
-      "4 members back it: 2 Republicans and 2 Democrats."
-     ],
-     "cbo_url": null
     }
    ],
    "outreach": [],
-   "rank": 68,
+   "rank": 90,
    "rank_of": 100
   },
   {
@@ -20746,7 +20536,7 @@
     }
    ],
    "outreach": [],
-   "rank": 99,
+   "rank": 97,
    "rank_of": 100
   },
   {
@@ -70406,7 +70196,7 @@
      "priority": 78,
      "kind": "discharge",
      "text": "Consider a discharge petition for H.R. 2048: 264 members already back it and 218 signatures force a floor vote.",
-     "why": "It has sat in committee for 603 days without a markup. Its backers alone are enough to reach 218 signatures if the chair will not act.",
+     "why": "It has sat in committee for 654 days without a markup. Its backers alone are enough to reach 218 signatures if the chair will not act.",
      "partners": []
     },
     {

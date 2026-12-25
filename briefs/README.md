@@ -6,37 +6,33 @@ One brief per member of Congress (539), with action items toward the Problem Sol
 
 | Member | Tier | Score | Supports | Top action |
 |---|---|---|---|---|
-| [Bill Cassidy (R-LA)](cassidy-la.md) | A | 76 | 1/5 | Mark up S. 1929 (SEPSIS Act) in Health, Education, Labor, and Pensions. |
 | [Ron Wyden (D-OR)](wyden-or.md) | A | 76 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Mike Crapo (R-ID)](crapo-id.md) | A | 75 | 1/5 | Mark up S. 3442 (Metastatic Breast Cancer Access to Care Act) in Finance. |
-| [Maria Cantwell (D-WA)](cantwell-wa.md) | A | 74 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
+| [Bill Cassidy (R-LA)](cassidy-la.md) | A | 74 | 1/5 | Mark up S. 1929 (SEPSIS Act) in Health, Education, Labor, and Pensions. |
 | [Richard J. Durbin (D-IL)](durbin-il.md) | A | 74 | 1/5 | Ask leadership for a lame-duck vote on S. 1837 (DEFIANCE Act) as a legacy item, and name a returning lead sponsor for 2027: Sen. Martin Heinrich (D-NM), Sen. Angus S. King, Jr. (I-ME), 5 more. |
-| [Mike Lee (R-UT)](lee-ut.md) | A | 73 | 3/5 | Mark up S. 5653 (Bipartisan American Affordability and Jobs Act of 2026) in Energy and Natural Resources. |
+| [Maria Cantwell (D-WA)](cantwell-wa.md) | A | 73 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Patty Murray (D-WA)](murray-wa.md) | A | 73 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
-| [Catherine Cortez Masto (D-NV)](cortez-masto-nv.md) | B | 72 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
-| [John W. Hickenlooper (D-CO)](hickenlooper-co.md) | B | 72 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Bernard Sanders (I-VT)](sanders-vt.md) | A | 72 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
-| [Alex Padilla (D-CA)](padilla-ca.md) | A | 71 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [John Thune (R-SD)](thune-sd.md) | A | 71 | 1/5 | Bring H.R. 9340 (Ratepayer Protection Act) back to the floor. |
 | [Elizabeth Warren (D-MA)](warren-ma.md) | A | 71 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Susan M. Collins (R-ME)](collins-me.md) | A | 70 | 3/5 | Move all 12 FY2027 appropriations bills on regular order and on time. |
-| [Ruben Gallego (D-AZ)](gallego-az.md) | B | 70 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
+| [Catherine Cortez Masto (D-NV)](cortez-masto-nv.md) | B | 70 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Jeff Merkley (D-OR)](merkley-or.md) | A | 70 | 1/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
+| [Alex Padilla (D-CA)](padilla-ca.md) | A | 70 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Sheldon Whitehouse (D-RI)](whitehouse-ri.md) | A | 70 | 1/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
-| [Cindy Hyde-Smith (R-MS)](hyde-smith-ms.md) | B | 69 | 1/5 | Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit). |
+| [John W. Hickenlooper (D-CO)](hickenlooper-co.md) | B | 69 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Chris Van Hollen (D-MD)](van-hollen-md.md) | B | 69 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Tammy Baldwin (D-WI)](baldwin-wi.md) | B | 68 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
-| [Martin Heinrich (D-NM)](heinrich-nm.md) | A | 68 | 2/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
-| [Mazie K. Hirono (D-HI)](hirono-hi.md) | B | 68 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Ben Ray Luján (D-NM)](lujan-nm.md) | B | 68 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Jack Reed (D-RI)](reed-ri.md) | B | 68 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Mark R. Warner (D-VA)](warner-va.md) | B | 68 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
-| [Angus S. King, Jr. (I-ME)](king-me.md) | B | 67 | 1/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Christopher Murphy (D-CT)](murphy-ct.md) | B | 67 | 2/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Angela D. Alsobrooks (D-MD)](alsobrooks-md.md) | B | 66 | 1/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Michael F. Bennet (D-CO)](bennet-co.md) | B | 66 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Lisa Blunt Rochester (D-DE)](blunt-rochester-de.md) | B | 66 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Christopher A. Coons (D-DE)](coons-de.md) | B | 66 | 1/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
+| [Ruben Gallego (D-AZ)](gallego-az.md) | B | 66 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
+| [Cindy Hyde-Smith (R-MS)](hyde-smith-ms.md) | B | 66 | 1/5 | Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit). |
 | [Tim Kaine (D-VA)](kaine-va.md) | B | 66 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Edward J. Markey (D-MA)](markey-ma.md) | B | 66 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Peter Welch (D-VT)](welch-vt.md) | B | 66 | 1/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
@@ -46,36 +42,37 @@ One brief per member of Congress (539), with action items toward the Problem Sol
 | [Andy Kim (D-NJ)](kim-nj.md) | B | 64 | 1/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Brian Schatz (D-HI)](schatz-hi.md) | B | 64 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Tina Smith (D-MN)](smith-mn.md) | B | 63 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
-| [John Hoeven (R-ND)](hoeven-nd.md) | B | 62 | 1/5 | Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit). |
+| [Mazie K. Hirono (D-HI)](hirono-hi.md) | B | 62 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Gary C. Peters (D-MI)](peters-mi.md) | A | 62 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Adam B. Schiff (D-CA)](schiff-ca.md) | B | 62 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Tim Scott (R-SC)](scott-sc.md) | A | 62 | 1/5 | Introduce a Senate companion to H.R. 8870 (BUILD America 250 Act) with Sen. Andy Kim (D-NJ). |
 | [Elissa Slotkin (D-MI)](slotkin-mi.md) | B | 62 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
+| [Angus S. King, Jr. (I-ME)](king-me.md) | B | 61 | 1/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Rand Paul (R-KY)](paul-ky.md) | A | 61 | 1/5 | Introduce a Senate companion to H.R. 4642 (Fiscal Contingency Preparedness Act) with Sen. Andy Kim (D-NJ). |
 | [Cory A. Booker (D-NJ)](booker-nj.md) | B | 60 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [John Boozman (R-AR)](boozman-ar.md) | A | 60 | 1/5 | Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit). |
-| [Steve Daines (R-MT)](daines-mt.md) | B | 60 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. Michael F. Bennet (D-CO). |
 | [Jerry Moran (R-KS)](moran-ks.md) | A | 60 | 1/5 | Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit). |
-| [Lisa Murkowski (R-AK)](murkowski-ak.md) | B | 60 | 3/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. John W. Hickenlooper (D-CO). |
 | [John Kennedy (R-LA)](kennedy-la.md) | B | 59 | 1/5 | Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit). |
-| [David McCormick (R-PA)](mccormick-pa.md) | B | 59 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. John Fetterman (D-PA). |
 | [Katie Boyd Britt (R-AL)](britt-al.md) | B | 58 | 1/5 | Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit). |
 | [Shelley Moore Capito (R-WV)](capito-wv.md) | A | 58 | 3/5 | Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit). |
 | [Tammy Duckworth (D-IL)](duckworth-il.md) | B | 58 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Chuck Grassley (R-IA)](grassley-ia.md) | A | 58 | 1/5 | Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit. |
 | [Margaret Wood Hassan (D-NH)](hassan-nh.md) | B | 58 | 1/5 | Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit. |
 | [Ron Johnson (R-WI)](johnson-wi.md) | A | 57 | 1/5 | Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit. |
-| [James C. Justice (R-WV)](justice-wv.md) | B | 57 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA). |
-| [John Barrasso (R-WY)](barrasso-wy.md) | A | 56 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. Michael F. Bennet (D-CO). |
 | [Marsha Blackburn (R-TN)](blackburn-tn.md) | B | 56 | 1/5 | Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit. |
 | [Ted Cruz (R-TX)](cruz-tx.md) | A | 56 | 1/5 | Introduce a Senate companion to H.R. 8870 (BUILD America 250 Act) with Sen. Amy Klobuchar (D-MN). |
 | [Jon Husted (R-OH)](husted-oh.md) | B | 56 | 1/5 | Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit. |
 | [James Lankford (R-OK)](lankford-ok.md) | B | 56 | 1/5 | Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit. |
 | [Roger Marshall (R-KS)](marshall-ks.md) | B | 56 | 2/5 | Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit. |
+| [Lisa Murkowski (R-AK)](murkowski-ak.md) | B | 56 | 3/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. John W. Hickenlooper (D-CO). |
 | [Raphael G. Warnock (D-GA)](warnock-ga.md) | B | 56 | 1/5 | Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit. |
 | [Todd Young (R-IN)](young-in.md) | B | 56 | 1/5 | Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit. |
 | [Josh Hawley (R-MO)](hawley-mo.md) | B | 55 | 2/5 | Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit. |
+| [Martin Heinrich (D-NM)](heinrich-nm.md) | A | 55 | 2/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
+| [John Hoeven (R-ND)](hoeven-nd.md) | B | 55 | 1/5 | Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit). |
+| [Mike Lee (R-UT)](lee-ut.md) | A | 55 | 3/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA). |
 | [Ashley Moody (R-FL)](moody-fl.md) | B | 55 | 1/5 | Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit. |
+| [Steve Daines (R-MT)](daines-mt.md) | B | 54 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. Michael F. Bennet (D-CO). |
 | [Amy Klobuchar (D-MN)](klobuchar-mn.md) | A | 53 | 3/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Tina Smith (D-MN). |
 | [Deb Fischer (R-NE)](fischer-ne.md) | C | 52 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA). |
 | [Bill Hagerty (R-TN)](hagerty-tn.md) | C | 52 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. Michael F. Bennet (D-CO). |
@@ -87,6 +84,7 @@ One brief per member of Congress (539), with action items toward the Problem Sol
 | [Jeanne Shaheen (D-NH)](shaheen-nh.md) | B | 52 | 0/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
 | [Jim Banks (R-IN)](banks-in.md) | C | 51 | 2/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. John W. Hickenlooper (D-CO). |
 | [John Cornyn (R-TX)](cornyn-tx.md) | B | 51 | 1/5 | Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit. |
+| [David McCormick (R-PA)](mccormick-pa.md) | B | 51 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. John Fetterman (D-PA). |
 | [Thom Tillis (R-NC)](tillis-nc.md) | B | 51 | 1/5 | Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act). It is waiting in Finance, where you sit. |
 | [Jon Ossoff (D-GA)](ossoff-ga.md) | C | 50 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA), Sen. Michael F. Bennet (D-CO). |
 | [Eric Schmitt (R-MO)](schmitt-mo.md) | C | 50 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA). |
@@ -95,16 +93,18 @@ One brief per member of Congress (539), with action items toward the Problem Sol
 | [Tommy Tuberville (R-AL)](tuberville-al.md) | B | 50 | 1/5 | Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit. |
 | [Roger F. Wicker (R-MS)](wicker-ms.md) | C | 50 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA). |
 | [Charles E. Schumer (D-NY)](schumer-ny.md) | A | 49 | 2/5 | Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act). |
-| [Tom Cotton (R-AR)](cotton-ar.md) | B | 48 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA). |
+| [John Barrasso (R-WY)](barrasso-wy.md) | A | 48 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. Michael F. Bennet (D-CO). |
+| [James C. Justice (R-WV)](justice-wv.md) | B | 48 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA). |
 | [Mitch McConnell (R-KY)](mcconnell-ky.md) | A | 48 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA), Sen. Michael F. Bennet (D-CO). |
-| [James E. Risch (R-ID)](risch-id.md) | B | 48 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA). |
 | [Alan Armstrong (R-OK)](armstrong-ok.md) | B | 47 | 1/5 | Cosponsor S. 1929 (SEPSIS Act). It is waiting in Health, Education, Labor, and Pensions, where you sit. |
 | [Kevin Cramer (R-ND)](cramer-nd.md) | C | 46 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA). |
 | [Tim Sheehy (R-MT)](sheehy-mt.md) | C | 46 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. John W. Hickenlooper (D-CO). |
-| [John R. Curtis (R-UT)](curtis-ut.md) | C | 45 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA). |
 | [Joni Ernst (R-IA)](ernst-ia.md) | C | 41 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Adam B. Schiff (D-CA). |
 | [Ted Budd (R-NC)](budd-nc.md) | C | 40 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Mark Kelly (D-AZ), Sen. Adam B. Schiff (D-CA), Sen. Michael F. Bennet (D-CO). |
+| [John R. Curtis (R-UT)](curtis-ut.md) | C | 40 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA). |
 | [Cynthia M. Lummis (R-WY)](lummis-wy.md) | C | 39 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA). |
+| [Tom Cotton (R-AR)](cotton-ar.md) | B | 32 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA). |
+| [James E. Risch (R-ID)](risch-id.md) | B | 32 | 1/5 | Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA). |
 | [Darline Graham (R-SC)](graham-nordone-sc.md) | C | 0 | 1/5 |  |
 
 ## House

@@ -1,6 +1,6 @@
 # Rep. Jodey C. Arrington (R-TX-19)
 
-Representative for TX-19 · 9.8 years in the House · Leaving Congress in January (retiring)
+Representative for TX-19 · 10 years in the House · Leaving Congress in January (retiring)
 
 **Priority tier A** · leverage score 88 (rank 10 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
@@ -69,4 +69,4 @@ Representative for TX-19 · 9.8 years in the House · Leaving Congress in Januar
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
