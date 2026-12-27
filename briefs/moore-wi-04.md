@@ -1,8 +1,8 @@
 # Rep. Gwen Moore (D-WI-04)
 
-Representative for WI-04 · 21.8 years in the House
+Representative for WI-04 · 22 years in the House
 
-**Priority tier B** · leverage score 64 (rank 169 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 64 (rank 168 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
 
 **Committees:** Ways and Means; Joint Economic Committee
 
@@ -67,4 +67,4 @@ Representative for WI-04 · 21.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

@@ -1,8 +1,8 @@
 # Sen. Martin Heinrich (D-NM)
 
-Senator for NM · 13.8 years in the Senate
+Senator for NM · 14 years in the Senate
 
-**Priority tier A** · leverage score 68 (rank 21 of 100 in the Senate) · supports 2 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 55 (rank 65 of 100 in the Senate) · supports 2 of 5 caucus bills in their chamber
 
 **Committees:** Joint Economic Committee; Appropriations; Energy and Natural Resources (Ranking Member); Intelligence
 
@@ -10,9 +10,7 @@ Senator for NM · 13.8 years in the Senate
 
 1. **Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 85_  
    You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.
-2. **Ask Sen. Mike Lee to mark up S. 5653.** _Speed up permits for energy and infrastructure · [S. 5653](https://www.congress.gov/bill/119th-congress/senate-bill/5653) · priority 72_  
-   As ranking member you can bring the minority votes. It has 4 sponsors and cosponsors (2 R, 2 D, 0 PSC).
-3. **Back on-time passage of all 12 appropriations bills in committee.** _Fund the government on time · priority 50_  
+2. **Back on-time passage of all 12 appropriations bills in committee.** _Fund the government on time · priority 50_  
    You sit on Appropriations, where this goal is decided.
 
 ## Talking points
@@ -26,11 +24,6 @@ Senator for NM · 13.8 years in the Senate
 - Your record: voted nay.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
 
-**S. 5653, Bipartisan American Affordability and Jobs Act of 2026: Speed up permits for energy and infrastructure**
-- Speeds up federal permits for energy and infrastructure projects.
-- 4 members back it: 2 Republicans and 2 Democrats.
-- Your record: cosponsor.
-
 ## Position on each goal
 
 | Goal | Bills | Position | Leverage |
@@ -43,7 +36,7 @@ Senator for NM · 13.8 years in the Senate
 | Protect access to care | [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514), [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269), [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116), [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929), [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048), [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) | - | 0 |
 | Rebuild roads, transit and first-responder facilities | [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870), [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) | - | 0 |
 | Make AI safe and protect deepfake victims | [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562), [S. 1837](https://www.congress.gov/bill/119th-congress/senate-bill/1837) | cosponsor | 0 |
-| Speed up permits for energy and infrastructure | [S. 5653](https://www.congress.gov/bill/119th-congress/senate-bill/5653) | cosponsor | 72 |
+| Speed up permits for energy and infrastructure | [S. 5653](https://www.congress.gov/bill/119th-congress/senate-bill/5653) | cosponsor | 0 |
 | Protect the Senate filibuster | [H.J.Res. 4](https://www.congress.gov/bill/119th-congress/house-joint-resolution/4) | - | 0 |
 | End partisan gerrymandering | [H.R. 10378](https://www.congress.gov/bill/119th-congress/house-bill/10378), [H.R. 10379](https://www.congress.gov/bill/119th-congress/house-bill/10379), [H.R. 10380](https://www.congress.gov/bill/119th-congress/house-bill/10380), [H.R. 10381](https://www.congress.gov/bill/119th-congress/house-bill/10381) | - | 0 |
 
@@ -59,4 +52,4 @@ Senator for NM · 13.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

@@ -1,6 +1,6 @@
 # Rep. Mike Collins (R-GA-10)
 
-Representative for GA-10 · 3.8 years in the House · Leaving Congress in January (seeking other office: Running for U.S. Senate)
+Representative for GA-10 · 4 years in the House · Leaving Congress in January (seeking other office: Running for U.S. Senate)
 
 **Priority tier B** · leverage score 58 (rank 238 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
 
@@ -69,4 +69,4 @@ Representative for GA-10 · 3.8 years in the House · Leaving Congress in Januar
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

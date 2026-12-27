@@ -1,6 +1,6 @@
 # Rep. Dan Newhouse (R-WA-04)
 
-Representative for WA-04 · 11.8 years in the House · Leaving Congress in January (retiring)
+Representative for WA-04 · 12 years in the House · Leaving Congress in January (retiring)
 
 **Priority tier C** · leverage score 49 (rank 351 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
 
@@ -70,4 +70,4 @@ Representative for WA-04 · 11.8 years in the House · Leaving Congress in Janua
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

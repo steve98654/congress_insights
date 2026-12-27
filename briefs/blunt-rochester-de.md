@@ -1,8 +1,8 @@
 # Sen. Lisa Blunt Rochester (D-DE)
 
-Senator for DE · 1.8 years in the Senate
+Senator for DE · 2 years in the Senate
 
-**Priority tier B** · leverage score 66 (rank 29 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 66 (rank 24 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
 
 **Committees:** Banking, Housing, and Urban Affairs; Commerce, Science, and Transportation; Environment and Public Works; Health, Education, Labor, and Pensions
 
@@ -69,4 +69,4 @@ Senator for DE · 1.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

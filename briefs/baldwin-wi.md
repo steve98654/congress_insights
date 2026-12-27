@@ -1,8 +1,8 @@
 # Sen. Tammy Baldwin (D-WI)
 
-Senator for WI · 13.8 years in the Senate · Senate Democratic Conference Secretary
+Senator for WI · 14 years in the Senate · Senate Democratic Conference Secretary
 
-**Priority tier B** · leverage score 68 (rank 25 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 68 (rank 20 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
 
 **Committees:** Appropriations; Commerce, Science, and Transportation; Health, Education, Labor, and Pensions
 
@@ -69,4 +69,4 @@ Senator for WI · 13.8 years in the Senate · Senate Democratic Conference Secre
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

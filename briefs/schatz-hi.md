@@ -1,8 +1,8 @@
 # Sen. Brian Schatz (D-HI)
 
-Senator for HI · 13.9 years in the Senate · Senate Democratic Conference Deputy Secretary
+Senator for HI · 14 years in the Senate · Senate Democratic Conference Deputy Secretary
 
-**Priority tier B** · leverage score 64 (rank 37 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 64 (rank 33 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
 
 **Committees:** Appropriations; Commerce, Science, and Transportation; Foreign Relations; Indian Affairs (Vice Chairman); Ethics
 
@@ -60,4 +60,4 @@ Senator for HI · 13.9 years in the Senate · Senate Democratic Conference Deput
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

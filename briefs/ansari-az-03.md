@@ -1,6 +1,6 @@
 # Rep. Yassamin Ansari (D-AZ-03)
 
-Representative for AZ-03 · 1.8 years in the House
+Representative for AZ-03 · 2 years in the House
 
 **Priority tier C** · leverage score 44 (rank 417 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
 
@@ -63,4 +63,4 @@ Representative for AZ-03 · 1.8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

@@ -1,8 +1,8 @@
 # Sen. John Thune (R-SD)
 
-Senator for SD · 21.8 years in the Senate · Senate Majority Leader
+Senator for SD · 22 years in the Senate · Senate Majority Leader
 
-**Priority tier A** · leverage score 71 (rank 13 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 71 (rank 9 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Agriculture, Nutrition, and Forestry; Commerce, Science, and Transportation; Finance; Intelligence (Ex Officio)
 
@@ -59,4 +59,4 @@ Senator for SD · 21.8 years in the Senate · Senate Majority Leader
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

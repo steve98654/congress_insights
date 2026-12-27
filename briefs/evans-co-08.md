@@ -1,6 +1,6 @@
 # Rep. Gabe Evans (R-CO-08)
 
-Representative for CO-08 · 1.8 years in the House · Problem Solvers Caucus member
+Representative for CO-08 · 2 years in the House · Problem Solvers Caucus member
 
 **Priority tier A** · leverage score 72 (rank 30 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
 
@@ -74,4 +74,4 @@ Representative for CO-08 · 1.8 years in the House · Problem Solvers Caucus mem
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

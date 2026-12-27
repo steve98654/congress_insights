@@ -1,8 +1,8 @@
 # Sen. Susan M. Collins (R-ME)
 
-Senator for ME · 29.8 years in the Senate
+Senator for ME · 30 years in the Senate
 
-**Priority tier A** · leverage score 70 (rank 15 of 100 in the Senate) · supports 3 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 70 (rank 11 of 100 in the Senate) · supports 3 of 5 caucus bills in their chamber
 
 **Committees:** Appropriations (Chairman); Health, Education, Labor, and Pensions; Intelligence
 
@@ -65,4 +65,4 @@ Senator for ME · 29.8 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

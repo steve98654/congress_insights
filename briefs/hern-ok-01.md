@@ -1,6 +1,6 @@
 # Rep. Kevin Hern (R-OK-01)
 
-Representative for OK-01 · 8 years in the House · House Republican Policy Committee Chair · Leaving Congress in January (seeking other office: Running for U.S. Senate)
+Representative for OK-01 · 8.1 years in the House · House Republican Policy Committee Chair · Leaving Congress in January (seeking other office: Running for U.S. Senate)
 
 **Priority tier B** · leverage score 66 (rank 126 of 439 in the House) · supports 1 of 20 caucus bills in their chamber
 
@@ -65,4 +65,4 @@ Representative for OK-01 · 8 years in the House · House Republican Policy Comm
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

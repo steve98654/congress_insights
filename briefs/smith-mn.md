@@ -1,8 +1,8 @@
 # Sen. Tina Smith (D-MN)
 
-Senator for MN · 8.8 years in the Senate · Leaving Congress in January (retiring: Announced Feb 13, 2025)
+Senator for MN · 9 years in the Senate · Leaving Congress in January (retiring: Announced Feb 13, 2025)
 
-**Priority tier B** · leverage score 63 (rank 40 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 63 (rank 36 of 100 in the Senate) · supports 0 of 5 caucus bills in their chamber
 
 **Committees:** Agriculture, Nutrition, and Forestry; Banking, Housing, and Urban Affairs; Finance; Indian Affairs
 
@@ -74,4 +74,4 @@ Senator for MN · 8.8 years in the Senate · Leaving Congress in January (retiri
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-11-04 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
