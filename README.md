@@ -19,6 +19,7 @@ state delegation. It writes concrete next steps such as "Schedule a markup of H.
 | `briefs/` | One markdown brief per member ([index](briefs/README.md)) |
 | `data/members.json` | 539 members with committees, leadership and PSC membership |
 | `data/bills/`, `data/votes/` | Sponsor, cosponsors, status, CRS summaries, CBO estimates and House and Senate roll calls for the 24 goal bills |
+| `data/congress_120.json`, `data/congress_120.csv` | Incoming 120th Congress (sworn in Jan 3, 2027): every Senate and House seat with its member, party, new-member flag, prior service, DC office and Senate floor desk ([scripts/build_congress_120.py](scripts/build_congress_120.py)) |
 | `data/sources/elections.yaml` | 2026 cycle: members retiring, running for other office or out after a primary, with sources |
 | `data/outreach.yaml` | Outreach tracker: our asks of each office and their stage |
 | `data/history/`, `data/digest.json` | Weekly snapshots and the digest of what changed ([briefs/DIGEST.md](briefs/DIGEST.md)) |
@@ -69,6 +70,7 @@ python scripts/refresh_data.py all      # needs network access to GitHub, govinf
 python scripts/build_members.py
 python scripts/build_insights.py
 python scripts/digest.py
+python scripts/build_congress_120.py    # incoming 120th Congress roster; --fetch refreshes it from Wikipedia and senate.gov
 cd site && npm ci && npm run build      # or npm run dev
 ```
 
