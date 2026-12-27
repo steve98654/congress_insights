@@ -143,6 +143,7 @@ File:120th United States House of Representatives.svg|Beginning January 3, 2027 
 
 ===Senate Leadership===
 [[File:March 2026 Official Vice Presidential Portrait of JD Vance (cropped).jpg|x175px|thumb|{{center|'''Senate President''' <br/>[[JD Vance]] (R)}}]]
+<!--[[File:|175px|thumb|{{center|'''President pro tempore''' <br/>[[]] (D)}}]]-->
 
 ====Senate Presiding Officers====
 *[[President of the United States Senate|President of the Senate]]: [[JD Vance]] (R)
@@ -176,9 +177,10 @@ File:120th United States House of Representatives.svg|Beginning January 3, 2027 
 *[[National Republican Senatorial Committee#List of chairmen|Chair]] of the [[National Republican Senatorial Committee]]: [[Bernie Moreno]] ([[List of United States senators from Ohio|OH]])
 
 ===House Leadership===
+<!--[[File:|right|thumb|175px|{{center|'''Speaker of the House'''<br/>[[]] (D)}}]]-->
 
 ====House Presiding Officer====
-*[[Speaker of the United States House of Representatives|Speaker]]: [[2027 Speaker of the United States House of Representatives election|TBD]]
+*[[Speaker of the United States House of Representatives|Speaker]]: [[2027 Speaker of the United States House of Representatives election|TBD]]{{efn|[[Hakeem Jeffries]] has been [[2027 Speaker of the United States House of Representatives election#Democratic nomination|nominated]] by Democrats as their candidate for speaker, and is widely expected to win the election.}}
 
 ====House Majority (Democratic) Leadership====
 *[[Party leaders of the United States House of Representatives|Majority Leader]] and Chair of the [[Steering and Policy Committees of the United States House of Representatives#House Democratic Steering and Policy Committee|House Democratic Steering and Policy Committee]]: [[Katherine Clark]] ({{ushr|MA|5|B}})
@@ -298,7 +300,7 @@ The numbers refer to their [[Classes of United States senators|Senate classes]].
 : {{Party stripe|Democratic Party (United States)}}2. [[Abdul El-Sayed]] (D)
 
 ==== [[List of United States senators from Minnesota|Minnesota]] ====
-: {{Party stripe|Minnesota Democratic–Farmer–Labor Party}}1. [[Amy Klobuchar]] (DFL) {{small|(until January 4, 2027)}}{{efn|name=DFL|The [[Minnesota Democratic–Farmer–Labor Party]] (DFL) is the Minnesota affiliate of the [[Democratic Party (United States)|U.S. Democratic Party]] and its members are counted as Democrats.}}{{efn|Amy Klobuchar won the [[2026 Minnesota gubernatorial election|gubernatorial election]] and plans to resign from the Senate. The governor of Minnesota will appoint an interim replacement until a [[2027 United States Senate special election in Minnesota|2027 special election]].}}
+: {{Party stripe|Minnesota Democratic–Farmer–Labor Party}}1. [[Amy Klobuchar]] (DFL) {{small|(until January 4, 2027)}}{{efn|name=DFL|The [[Minnesota Democratic–Farmer–Labor Party]] (DFL) is the Minnesota affiliate of the [[Democratic Party (United States)|U.S. Democratic Party]] and its members are counted as Democrats.}}{{efn|In [[#Minnesota|Minnesota]]: [[Amy Klobuchar]] (DFL) is set to resign on January 3, 2027, in anticipation of becoming [[Governor of Minnesota]]. [[Kelly Morrison]] will be sworn in to fill her seat on January 4, 2027.}}
 :: {{Party stripe|Minnesota Democratic-Farmer-Labor Party}} [[Kelly Morrison]] (DFL) {{small|(from January 4, 2027)}}{{efn|name=DFL}}<ref>{{cite news |last1=Ferguson |first1=Dana |title=Gov.-elect Amy Klobuchar identifies Rep. Kelly Morrison as her U.S. Senate successor |url=https://www.mprnews.org/story/2026/12/17/govelect-amy-klobuchar-identifies-kelly-morrison-as-her-us-senate-successor |access-date=December 21, 2026 |work=[[Minnesota Public Radio]] |date=December 21, 2026 |language=en}}</ref>
 : {{Party stripe|Minnesota Democratic–Farmer–Labor Party}}2. [[Peggy Flanagan]] (DFL){{efn|name=DFL}}<ref>{{Cite web |last1=Cochrane |first1=Emily |last2=Medina |first2=Jennifer |last3=Wagner |first3=Bayliss |last4=Goldberg |first4=Michael |last5=Schleifer |first5=Theodore |last6=Goldmacher |first6=Shane |last7=Robertson |first7=Campbell |last8=Kruse |first8=Michael |last9=Yoon |first9=John |last10=Balk |first10=Tim |last11=Reynolds |first11=Evan |last12=Zhang |first12=Christine |last13=McGaughy |first13=Lauren |last14=Chen |first14=David |url=https://www.nytimes.com/interactive/2026/11/03/us/elections/results-minnesota-us-senate.html |title=Minnesota U.S. Senate Election Results |work=The New York Times |date=3 November 2026 }}</ref>
 
@@ -377,7 +379,7 @@ The numbers refer to their [[Classes of United States senators|Senate classes]].
 : {{Party stripe|Republican Party (United States)}}3. [[John Thune]] (R)
 
 ==== [[List of United States senators from Tennessee|Tennessee]] ====
-: {{Party stripe|Republican Party (US)}}1. [[Marsha Blackburn]] (R) {{small|(outgoing)}}{{efn|Marsha Blackburn won the [[2026 Tennessee gubernatorial election|gubernatorial election]] and plans to resign from the Senate. The governor of Tennessee will appoint an interim replacement until a [[2028 United States Senate special election in Tennessee|2028 special election]].}}
+: {{Party stripe|Republican Party (US)}}1. [[Marsha Blackburn]] (R) {{small|(outgoing)}}{{efn|In [[#Tennessee|Tennessee]]: [[Marsha Blackburn]] (R) is set to resign in January 2027, in anticipation of becoming [[Governor of Tennessee]]. Blackburn as  governor of Tennessee will appoint an interim replacement until a [[2028 United States Senate special election in Tennessee|2028 special election]].}}
 : {{Party stripe|Republican Party (United States)}}2. [[Bill Hagerty]] (R)
 
 ==== [[List of United States senators from Texas|Texas]] ====
@@ -418,6 +420,31 @@ The numbers refer to their [[Classes of United States senators|Senate classes]].
 {{Legend striped|#B0CEFF|#3333FF|1 [[Democratic Party (United States)|Democrat]] and 1 Independent who caucuses with [[Democratic Party (United States)|Democrats]]}}(2 states)
 {{legend|#8E2791|1 [[Democratic Party (United States)|Democrat]] and 1 [[Republican Party (United States)|Republican]]}}(10 states)
 {{legend|#E81B23|2 [[Republican Party (United States)|Republicans]]}}(17 states)]]
+
+{{Multiple image
+| total_width       = 350
+| caption_align     = center
+| header_align      = center
+| header            = Senate majority leadership
+| image1            = Chuck Schumer official photo (cropped).jpg
+| alt1              = Chuck Schumer smiling in an outdoor photo
+| caption1          = '''[[Majority leader of the United States Senate|Democratic leader]]'''<br />[[Chuck Schumer]]
+| image2            = Brian Schatz, official portrait, 113th Congress 2.jpg
+| alt2              = Brian Schatz Official portrait, 2013
+| caption2          = '''[[Majority whip of the United States Senate|Democratic whip]]'''<br />[[Brian Schatz]]
+}}
+{{Multiple image
+| total_width       = 350
+| caption_align     = center
+| header_align      = center
+| header            = Senate minority leadership
+| image1            = John Thune 117th Congress portrait (cropped).jpg
+| alt1              = John Thune smiling in front of a South Dakota flag
+| caption1          = '''[[Minority leader of the United States Senate|Republican leader]]'''<br />[[John Thune]]
+| image2            = John Barrasso official portrait 112th Congress.jpg
+| alt2              = John Barrasso Official portrait, 2010
+| caption2          = '''[[Minority whip of the United States Senate|Republican whip]]'''<br />[[John Barrasso]]
+}}
 {{col-end}}
 
 ===Representatives===
@@ -688,7 +715,7 @@ All seats were filled by [[2026 United States House of Representatives elections
 ====[[List of United States representatives from Minnesota|Minnesota]]====
 : {{Party stripe|Minnesota Democratic–Farmer–Labor Party}}{{ushr|Minnesota|1|E}}. [[Jake Johnson (Minnesota politician)|Jake Johnson]] (DFL){{efn|name=DFL}}
 : {{Party stripe|Minnesota Democratic–Farmer–Labor Party}}{{ushr|Minnesota|2|E}}. [[Matt Little]] (DFL){{efn|name=DFL}}
-: {{Party stripe|Minnesota Democratic–Farmer–Labor Party}}{{ushr|Minnesota|3|E}}. [[Kelly Morrison]] (DFL) {{small|(until January 4, 2027)}}{{efn|name=DFL}}
+: {{Party stripe|Minnesota Democratic–Farmer–Labor Party}}{{ushr|Minnesota|3|E}}. [[Kelly Morrison]] (DFL) {{small|(until January 4, 2027)}}{{efn|name=DFL}}{{efn|In {{ushr|MN|3|A}}: [[Kelly Morrison]] (DFL) is set to resign on January 3, 2027, after being appointed to the [[United States Senate]]. A [[2027 Minnesota's 3rd congressional district special election|special election]] will be held sometime in June 2027.}}
 :: {{Party stripe|Vacant}} ''Vacant'' 
 : {{Party stripe|Minnesota Democratic–Farmer–Labor Party}}{{ushr|Minnesota|4|E}}. [[Betty McCollum]] (DFL){{efn|name=DFL}}
 : {{Party stripe|Minnesota Democratic–Farmer–Labor Party}}{{ushr|Minnesota|5|E}}. [[Ilhan Omar]] (DFL){{efn|name=DFL}}
@@ -978,7 +1005,34 @@ All seats were filled by [[2026 United States House of Representatives elections
 [[File:120th United States Congress Representatives.svg|alt=Map of the House of Representatives composition by state and party, as of November 11, 2026|thumb|upright=1.5|
 <!-- Use #FFB6B6 for Independent who caucuses with the Republicans, #33FF33 for Independent & #888888 for Vacant-->
 {{legend|#3333FF|[[Democratic Party (United States)|Democrats]] (260)}}
-{{legend|#E81B23|[[Republican Party (United States)|Republicans]] (175)}}]]
+{{legend|#E81B23|[[Republican Party (United States)|Republicans]] (175)}}
+<!--{{legend|#888888|Vacant on January 3, 2027 (1)}}-->]]
+
+{{Multiple image
+| total_width       = 350
+| caption_align     = center
+| header_align      = center
+| header            = House majority leadership
+| image1            = Katherine Clark, official portrait, 118th Congress (tight crop).jpg
+| alt1              = Katherine Clark
+| caption1          = '''[[Majority leader of the United States House of Representatives|Democratic leader]]'''<br />[[Katherine Clark]]
+| image2            = Pete Aguilar 117th congress.jpeg
+| alt2              = Official portrait, 2021
+| caption2          = '''[[Majority whip of the United States House of Representatives|Democratic whip]]'''<br />[[Pete Aguilar]]
+}}
+{{Multiple image
+| total_width       = 350
+| caption_align     = center
+| header_align      = center
+| header            = House minority leadership
+| image1            = Jim Jordan.jpg
+| alt1              = Jim Jordan
+| caption1          = '''[[Minority leader of the United States House of Representatives|Republican leader]]'''<br />[[Jim Jordan]]
+| image2            = Tom Emmer Congressional Photo 2 (cropped).jpg
+| alt2              = Tom Emmer
+| caption2          = '''[[Minority whip of the United States House of Representatives|Republican whip]]'''<br />[[Tom Emmer]]
+}}
+
 {{col-end}}
 
 ==Changes in membership==
@@ -988,13 +1042,13 @@ All seats were filled by [[2026 United States House of Representatives elections
 |-
 ![[List of United States senators from Minnesota|Minnesota]]<br>(1)
 |{{Party shading/DFL}} |{{sortname|Amy|Klobuchar}}<br>(DFL)
-|data-sort-value="January 2027" |Incumbent resigning January 4, 2027 after being [[2026 Minnesota gubernatorial election|elected]] [[Governor of Minnesota]].<ref name=KlobucharBlackburn>{{cite news |title=Who will replace Marsha Blackburn and Amy Klobuchar in the Senate? Both seats go to appointees first |website=Nacionale |date=November 4, 2026 |access-date=November 4, 2026 |url=https://www.nacionale.com/en/articles/who-will-replace-marsha-blackburn-amy-klobuchar-senate-seat-appointment}}</ref><br/>Successor will be appointed until a [[2027 United States Senate special election in Minnesota|special election]] in November 2027.
+|data-sort-value="January 2027" |Incumbent resigning January 4, 2027 after being [[2026 Minnesota gubernatorial election|elected]] [[Governor of Minnesota]].<ref name=KlobucharBlackburn>{{cite news |title=Who will replace Marsha Blackburn and Amy Klobuchar in the Senate? Both seats go to appointees first |website=Nacionale |date=November 4, 2026 |access-date=November 4, 2026 |url=https://www.nacionale.com/en/articles/who-will-replace-marsha-blackburn-amy-klobuchar-senate-seat-appointment}}</ref><br/>Successor was named December 21, 2026, until a [[2027 United States Senate special election in Minnesota|special election]] will be held November 2, 2027.<ref>{{Cite web |last=Johnson |first=Allie |date=December 21, 2026 |title=Amy Klobuchar names Rep. Kelly Morrison to Minnesota's US Senate seat |url=https://www.fox9.com/news/amy-klobuchar-names-rep-kelly-morrison-minnesotas-us-senate-seat |access-date=December 21, 2026 |website=[[KMSP-TV|Fox 9]] |language=en-US}}</ref>
 |{{Party shading/DFL}} |{{nowrap|{{sortname|Kelly|Morrison}}}}<br>(DFL)
 |align=center |TBD
 |-
 ![[List of United States senators from Tennessee|Tennessee]]<br>(1)
 |{{Party shading/Republican}} |{{sortname|Marsha|Blackburn}}<br>(R)
-|data-sort-value="January 2027" |Incumbent resigning January 2027 after being [[2026 Tennessee gubernatorial election|elected]] [[Governor of Tennessee]].<ref name=KlobucharBlackburn /><br/>Successor will be appointed until a [[2028 United States Senate special election in Tennessee|special election]] in November 2028.
+|data-sort-value="January 2027" |Incumbent resigning January 2027 after being [[2026 Tennessee gubernatorial election|elected]] [[Governor of Tennessee]].<ref name=KlobucharBlackburn /><br/>Successor will be appointed until a [[2028 United States Senate special election in Tennessee|special election]] will be held November 7, 2028.
 |colspan=2 align=center |TBD
 |}
 

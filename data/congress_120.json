@@ -1,7 +1,7 @@
 {
  "congress": 120,
  "term_starts": "2027-01-03",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-27",
  "sources": [
   "https://en.wikipedia.org/wiki/120th_United_States_Congress",
   "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
@@ -1014,7 +1014,7 @@
    "dc_office": "425 Dirksen Senate Office Building",
    "senate_desk_119": "Desk 11, row 1, Democratic side",
    "next_election": 2030,
-   "notes": "Until January 4, 2027. Amy Klobuchar won the gubernatorial election and plans to resign from the Senate. The governor of Minnesota will appoint an interim replacement until a 2027 special election.",
+   "notes": "Until January 4, 2027. In Minnesota: Amy Klobuchar (DFL) is set to resign on January 3, 2027, in anticipation of becoming Governor of Minnesota. Kelly Morrison will be sworn in to fill her seat on January 4, 2027.",
    "successor": "Kelly Morrison (DFL), from January 4, 2027",
    "wikipedia": "https://en.wikipedia.org/wiki/Amy_Klobuchar",
    "source": "https://en.wikipedia.org/wiki/120th_United_States_Congress",
@@ -1851,7 +1851,7 @@
    "dc_office": "357 Dirksen Senate Office Building",
    "senate_desk_119": "Desk 76, row 4, Republican side",
    "next_election": 2030,
-   "notes": "Outgoing. Marsha Blackburn won the gubernatorial election and plans to resign from the Senate. The governor of Tennessee will appoint an interim replacement until a 2028 special election.",
+   "notes": "Outgoing. In Tennessee: Marsha Blackburn (R) is set to resign in January 2027, in anticipation of becoming Governor of Tennessee. Blackburn as  governor of Tennessee will appoint an interim replacement until a 2028 special election.",
    "successor": null,
    "wikipedia": "https://en.wikipedia.org/wiki/Marsha_Blackburn",
    "source": "https://en.wikipedia.org/wiki/120th_United_States_Congress"
@@ -6933,7 +6933,7 @@
    "dc_office": "1205 Longworth House Office Building",
    "senate_desk_119": null,
    "next_election": 2028,
-   "notes": "Until January 4, 2027.",
+   "notes": "Until January 4, 2027. In MN-03: Kelly Morrison (DFL) is set to resign on January 3, 2027, after being appointed to the United States Senate. A special election will be held sometime in June 2027.",
    "successor": "Vacant",
    "wikipedia": "https://en.wikipedia.org/wiki/Kelly_Morrison",
    "source": "https://en.wikipedia.org/wiki/120th_United_States_Congress"

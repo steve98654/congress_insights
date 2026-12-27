@@ -114,6 +114,9 @@ def strip_notes(text):
         if body.startswith("name="):
             body = body.split("|", 1)[1] if "|" in body else ""
         body = LINK.sub(lambda l: l.group(2) or l.group(1), body)
+        body = re.sub(r"\{\{ushr\|([^|}]+)\|([^|}]+)[^}]*\}\}",
+                      lambda u: f"{STATES.get(u.group(1), u.group(1))}-{u.group(2).zfill(2) if u.group(2).isdigit() else u.group(2)}",
+                      body)
         body = re.sub(r"\{\{[^{}]*\}\}", "", body).strip()
         if body and "affiliate of the" not in body:  # skip the generic DFL footnote
             notes.append(body)
