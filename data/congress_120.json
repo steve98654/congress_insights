@@ -1,7 +1,7 @@
 {
  "congress": 120,
  "term_starts": "2027-01-03",
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "sources": [
   "https://en.wikipedia.org/wiki/120th_United_States_Congress",
   "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",

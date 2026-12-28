@@ -2,7 +2,7 @@
 
 Representative for OH-14 · 14 years in the House · Problem Solvers Caucus Co-Chair
 
-**Priority tier A** · leverage score 65 (rank 134 of 439 in the House) · supports 3 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 65 (rank 131 of 437 in the House) · supports 3 of 20 caucus bills in their chamber
 
 **Committees:** Appropriations; Homeland Security
 
@@ -54,7 +54,7 @@ Representative for OH-14 · 14 years in the House · Problem Solvers Caucus Co-C
 | Stabilize the national debt | [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289), [H.R. 222](https://www.congress.gov/bill/119th-congress/house-bill/222), [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) | - | 65 |
 | Protect access to care | [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514), [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269), [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116), [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929), [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048), [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) | cosponsor | 65 |
 | Rebuild roads, transit and first-responder facilities | [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870), [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) | - | 65 |
-| Make AI safe and protect deepfake victims | [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562), [S. 1837](https://www.congress.gov/bill/119th-congress/senate-bill/1837) | cosponsor | 63 |
+| Make AI safe and protect deepfake victims | [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562), [S. 1837](https://www.congress.gov/bill/119th-congress/senate-bill/1837) | cosponsor | 62 |
 | Speed up permits for energy and infrastructure | [S. 5653](https://www.congress.gov/bill/119th-congress/senate-bill/5653) | - | 0 |
 | Protect the Senate filibuster | [H.J.Res. 4](https://www.congress.gov/bill/119th-congress/house-joint-resolution/4) | - | 65 |
 | End partisan gerrymandering | [H.R. 10378](https://www.congress.gov/bill/119th-congress/house-bill/10378), [H.R. 10379](https://www.congress.gov/bill/119th-congress/house-bill/10379), [H.R. 10380](https://www.congress.gov/bill/119th-congress/house-bill/10380), [H.R. 10381](https://www.congress.gov/bill/119th-congress/house-bill/10381) | - | 65 |
@@ -63,7 +63,7 @@ Representative for OH-14 · 14 years in the House · Problem Solvers Caucus Co-C
 
 - [Rep. Greg Landsman (D-OH-01)](landsman-oh-01.md): same state; PSC member
 - [Rep. Emilia Strong Sykes (D-OH-13)](sykes-oh-13.md): same state; PSC member
-- [Rep. Josh Harder (D-CA-09)](harder-ca-09.md): shared committees: Appropriations; PSC member
+- [Rep. Marcy Kaptur (D-OH-09)](kaptur-oh-09.md): same state; shared committees: Appropriations
 
 ## Sources
 
@@ -71,4 +71,4 @@ Representative for OH-14 · 14 years in the House · Problem Solvers Caucus Co-C
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-28 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

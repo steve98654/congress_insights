@@ -1,39 +1,39 @@
 # Sen. James C. Justice (R-WV)
 
-Senator for WV · 1.9 years in the Senate
+Senator for WV · 2 years in the Senate
 
-**Priority tier B** · leverage score 48 (rank 89 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 48 (rank 90 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Agriculture, Nutrition, and Forestry; Energy and Natural Resources; Small Business and Entrepreneurship; Aging
 
 ## Top actions
 
-1. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 65_  
+1. **Help find the 5 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 65_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 2. **Introduce a Senate companion to H.R. 1464 (MODERN WIC Act) with Sen. Adam B. Schiff (D-CA).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 40_  
-   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 81 sponsors and cosponsors (10 R, 71 D, 16 PSC).
+   There is no Senate version yet, and you sit on Agriculture, Nutrition, and Forestry (likely committee of jurisdiction). The House bill is in committee with 82 sponsors and cosponsors (10 R, 72 D, 16 PSC).
 3. **Cosponsor S. 3442 (Metastatic Breast Cancer Access to Care Act); your home-state colleague Sen. Shelley Moore Capito (R-WV) already has.** _Protect access to care · [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) · priority 35_  
-   It has 8 sponsors and cosponsors (4 R, 4 D, 0 PSC).
+   It has 22 sponsors and cosponsors (4 R, 18 D, 0 PSC).
 
 ## Talking points
 
 **H.R. 9340, Ratepayer Protection Act: Keep data center power costs off household bills**
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
-- 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
+- 43 members back it: 35 Republicans and 7 Democrats, including 10 Problem Solvers.
 - 1 of your WV colleagues is on it: Riley M. Moore.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 5 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 
 **S. 3442, Metastatic Breast Cancer Access to Care Act: Protect access to care**
 - Senate companion to H.R. 2048.
-- 8 members back it: 4 Republicans and 4 Democrats.
+- 22 members back it: 4 Republicans and 18 Democrats.
 - 1 of your WV colleagues is on it: Shelley Moore Capito.
 
 ## Position on each goal
@@ -64,4 +64,4 @@ Senator for WV · 1.9 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-28 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

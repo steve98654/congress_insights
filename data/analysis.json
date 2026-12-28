@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-28",
  "whip": [
   {
    "goal": "data-center-ratepayers",
    "bill": "hr9340",
    "label": "H.R. 9340",
    "short": "Ratepayer Protection Act",
-   "yeas": 57,
+   "yeas": 55,
    "needed": 60,
-   "short_by": 3,
-   "result": "Cloture on the Motion to Proceed Rejected 57-43 (3/5 required) (Cloture on the motion to proceed to H.R. 9340, 2026-09-30).",
+   "short_by": 5,
+   "result": "Cloture on the Motion to Proceed Rejected (57-43, 3/5 majority required) (On Cloture on the Motion to Proceed H.R. 9340, September ).",
    "nays": [
     {
      "slug": "king-me",
@@ -17,11 +17,11 @@
      "label": "I-ME",
      "party": "I",
      "psc": false,
-     "score": 6,
+     "score": 7,
      "reasons": [
       "home-state colleague Susan M. Collins voted yes",
       "sits on the committee of jurisdiction",
-      "backs 1 other caucus bill"
+      "backs 2 other caucus bills"
      ]
     },
     {
@@ -30,9 +30,10 @@
      "label": "D-NH",
      "party": "D",
      "psc": false,
-     "score": 5,
+     "score": 6,
      "reasons": [
       "home-state colleague Margaret Wood Hassan voted yes",
+      "backs 1 other caucus bill",
       "leaving office in January, so free of reelection pressure"
      ]
     },
@@ -49,6 +50,18 @@
      ]
     },
     {
+     "slug": "fetterman-pa",
+     "name": "John Fetterman",
+     "label": "D-PA",
+     "party": "D",
+     "psc": false,
+     "score": 4,
+     "reasons": [
+      "home-state colleague David McCormick voted yes",
+      "backs 1 other caucus bill"
+     ]
+    },
+    {
      "slug": "heinrich-nm",
      "name": "Martin Heinrich",
      "label": "D-NM",
@@ -61,25 +74,14 @@
      ]
     },
     {
-     "slug": "fetterman-pa",
-     "name": "John Fetterman",
-     "label": "D-PA",
-     "party": "D",
-     "psc": false,
-     "score": 3,
-     "reasons": [
-      "home-state colleague David McCormick voted yes"
-     ]
-    },
-    {
      "slug": "durbin-il",
      "name": "Richard J. Durbin",
      "label": "D-IL",
      "party": "D",
      "psc": false,
-     "score": 3,
+     "score": 4,
      "reasons": [
-      "backs 1 other caucus bill",
+      "backs 2 other caucus bills",
       "leaving office in January, so free of reelection pressure"
      ]
     },
@@ -89,9 +91,10 @@
      "label": "D-WI",
      "party": "D",
      "psc": false,
-     "score": 3,
+     "score": 4,
      "reasons": [
-      "home-state colleague Ron Johnson voted yes"
+      "home-state colleague Ron Johnson voted yes",
+      "backs 1 other caucus bill"
      ]
     },
     {
@@ -100,9 +103,10 @@
      "label": "D-CA",
      "party": "D",
      "psc": false,
-     "score": 2,
+     "score": 3,
      "reasons": [
-      "sits on the committee of jurisdiction"
+      "sits on the committee of jurisdiction",
+      "backs 1 other caucus bill"
      ]
     },
     {
@@ -120,6 +124,17 @@
      "slug": "schumer-ny",
      "name": "Charles E. Schumer",
      "label": "D-NY",
+     "party": "D",
+     "psc": false,
+     "score": 2,
+     "reasons": [
+      "backs 2 other caucus bills"
+     ]
+    },
+    {
+     "slug": "coons-de",
+     "name": "Christopher A. Coons",
+     "label": "D-DE",
      "party": "D",
      "psc": false,
      "score": 2,
@@ -205,6 +220,28 @@
      ]
     },
     {
+     "slug": "whitehouse-ri",
+     "name": "Sheldon Whitehouse",
+     "label": "D-RI",
+     "party": "D",
+     "psc": false,
+     "score": 2,
+     "reasons": [
+      "backs 2 other caucus bills"
+     ]
+    },
+    {
+     "slug": "schiff-ca",
+     "name": "Adam B. Schiff",
+     "label": "D-CA",
+     "party": "D",
+     "psc": false,
+     "score": 1,
+     "reasons": [
+      "backs 1 other caucus bill"
+     ]
+    },
+    {
      "slug": "kim-nj",
      "name": "Andy Kim",
      "label": "D-NJ",
@@ -227,9 +264,31 @@
      ]
     },
     {
-     "slug": "coons-de",
-     "name": "Christopher A. Coons",
-     "label": "D-DE",
+     "slug": "booker-nj",
+     "name": "Cory A. Booker",
+     "label": "D-NJ",
+     "party": "D",
+     "psc": false,
+     "score": 1,
+     "reasons": [
+      "backs 1 other caucus bill"
+     ]
+    },
+    {
+     "slug": "markey-ma",
+     "name": "Edward J. Markey",
+     "label": "D-MA",
+     "party": "D",
+     "psc": false,
+     "score": 1,
+     "reasons": [
+      "backs 1 other caucus bill"
+     ]
+    },
+    {
+     "slug": "reed-ri",
+     "name": "Jack Reed",
+     "label": "D-RI",
      "party": "D",
      "psc": false,
      "score": 1,
@@ -271,24 +330,15 @@
      ]
     },
     {
-     "slug": "whitehouse-ri",
-     "name": "Sheldon Whitehouse",
-     "label": "D-RI",
+     "slug": "blumenthal-ct",
+     "name": "Richard Blumenthal",
+     "label": "D-CT",
      "party": "D",
      "psc": false,
      "score": 1,
      "reasons": [
       "backs 1 other caucus bill"
      ]
-    },
-    {
-     "slug": "schiff-ca",
-     "name": "Adam B. Schiff",
-     "label": "D-CA",
-     "party": "D",
-     "psc": false,
-     "score": 0,
-     "reasons": []
     },
     {
      "slug": "lujan-nm",
@@ -327,24 +377,6 @@
      "reasons": []
     },
     {
-     "slug": "booker-nj",
-     "name": "Cory A. Booker",
-     "label": "D-NJ",
-     "party": "D",
-     "psc": false,
-     "score": 0,
-     "reasons": []
-    },
-    {
-     "slug": "markey-ma",
-     "name": "Edward J. Markey",
-     "label": "D-MA",
-     "party": "D",
-     "psc": false,
-     "score": 0,
-     "reasons": []
-    },
-    {
      "slug": "slotkin-mi",
      "name": "Elissa Slotkin",
      "label": "D-MI",
@@ -357,15 +389,6 @@
      "slug": "warren-ma",
      "name": "Elizabeth Warren",
      "label": "D-MA",
-     "party": "D",
-     "psc": false,
-     "score": 0,
-     "reasons": []
-    },
-    {
-     "slug": "reed-ri",
-     "name": "Jack Reed",
-     "label": "D-RI",
      "party": "D",
      "psc": false,
      "score": 0,
@@ -426,15 +449,6 @@
      "reasons": []
     },
     {
-     "slug": "blumenthal-ct",
-     "name": "Richard Blumenthal",
-     "label": "D-CT",
-     "party": "D",
-     "psc": false,
-     "score": 0,
-     "reasons": []
-    },
-    {
      "slug": "duckworth-il",
      "name": "Tammy Duckworth",
      "label": "D-IL",
@@ -461,12 +475,12 @@
    "bill": "hr3514",
    "label": "H.R. 3514",
    "short": "Improving Seniors' Timely Access to Care Act",
-   "stage": "reported",
-   "supporters": 303,
+   "stage": "passed_house",
+   "supporters": 308,
    "to_majority": 0,
    "to_suspension": 0,
    "bipartisan": true,
-   "days_since_intro": 584,
+   "days_since_intro": 587,
    "discharge_ready": false,
    "complete": true
   },
@@ -476,11 +490,11 @@
    "label": "H.R. 2048",
    "short": "Metastatic Breast Cancer Access to Care Act",
    "stage": "in_committee",
-   "supporters": 264,
+   "supporters": 265,
    "to_majority": 0,
-   "to_suspension": 26,
+   "to_suspension": 25,
    "bipartisan": true,
-   "days_since_intro": 654,
+   "days_since_intro": 657,
    "discharge_ready": true,
    "complete": true
   },
@@ -494,7 +508,7 @@
    "to_majority": 75,
    "to_suspension": 147,
    "bipartisan": true,
-   "days_since_intro": 654,
+   "days_since_intro": 657,
    "discharge_ready": true,
    "complete": true
   },
@@ -504,11 +518,25 @@
    "label": "H.R. 5269",
    "short": "RESULTS Act",
    "stage": "in_committee",
-   "supporters": 128,
-   "to_majority": 90,
-   "to_suspension": 162,
+   "supporters": 132,
+   "to_majority": 86,
+   "to_suspension": 158,
    "bipartisan": true,
-   "days_since_intro": 471,
+   "days_since_intro": 474,
+   "discharge_ready": true,
+   "complete": true
+  },
+  {
+   "goal": "online-safety-ai",
+   "bill": "hr3562",
+   "label": "H.R. 3562",
+   "short": "DEFIANCE Act",
+   "stage": "in_committee",
+   "supporters": 95,
+   "to_majority": 123,
+   "to_suspension": 195,
+   "bipartisan": true,
+   "days_since_intro": 586,
    "discharge_ready": true,
    "complete": true
   },
@@ -522,7 +550,7 @@
    "to_majority": 125,
    "to_suspension": 197,
    "bipartisan": true,
-   "days_since_intro": 570,
+   "days_since_intro": 573,
    "discharge_ready": true,
    "complete": true
   },
@@ -532,25 +560,11 @@
    "label": "H.R. 1464",
    "short": "MODERN WIC Act",
    "stage": "in_committee",
-   "supporters": 80,
-   "to_majority": 138,
-   "to_suspension": 210,
+   "supporters": 81,
+   "to_majority": 137,
+   "to_suspension": 209,
    "bipartisan": true,
-   "days_since_intro": 672,
-   "discharge_ready": true,
-   "complete": true
-  },
-  {
-   "goal": "online-safety-ai",
-   "bill": "hr3562",
-   "label": "H.R. 3562",
-   "short": "DEFIANCE Act",
-   "stage": "in_committee",
-   "supporters": 69,
-   "to_majority": 149,
-   "to_suspension": 221,
-   "bipartisan": true,
-   "days_since_intro": 583,
+   "days_since_intro": 675,
    "discharge_ready": true,
    "complete": true
   },
@@ -564,7 +578,21 @@
    "to_majority": 170,
    "to_suspension": 242,
    "bipartisan": true,
-   "days_since_intro": 563,
+   "days_since_intro": 566,
+   "discharge_ready": true,
+   "complete": true
+  },
+  {
+   "goal": "fiscal-stability",
+   "bill": "hr3289",
+   "label": "H.R. 3289",
+   "short": "Fiscal Commission Act",
+   "stage": "in_committee",
+   "supporters": 45,
+   "to_majority": 173,
+   "to_suspension": 245,
+   "bipartisan": true,
+   "days_since_intro": 599,
    "discharge_ready": true,
    "complete": true
   },
@@ -574,26 +602,12 @@
    "label": "H.R. 9340",
    "short": "Ratepayer Protection Act",
    "stage": "passed_house",
-   "supporters": 43,
-   "to_majority": 175,
-   "to_suspension": 247,
+   "supporters": 42,
+   "to_majority": 176,
+   "to_suspension": 248,
    "bipartisan": true,
-   "days_since_intro": 190,
+   "days_since_intro": 193,
    "discharge_ready": false,
-   "complete": true
-  },
-  {
-   "goal": "fiscal-stability",
-   "bill": "hr3289",
-   "label": "H.R. 3289",
-   "short": "Fiscal Commission Act",
-   "stage": "in_committee",
-   "supporters": 43,
-   "to_majority": 175,
-   "to_suspension": 247,
-   "bipartisan": true,
-   "days_since_intro": 596,
-   "discharge_ready": true,
    "complete": true
   },
   {
@@ -606,7 +620,7 @@
    "to_majority": 195,
    "to_suspension": 267,
    "bipartisan": true,
-   "days_since_intro": 520,
+   "days_since_intro": 523,
    "discharge_ready": false,
    "complete": true
   },
@@ -620,7 +634,7 @@
    "to_majority": 207,
    "to_suspension": 279,
    "bipartisan": true,
-   "days_since_intro": 101,
+   "days_since_intro": 104,
    "discharge_ready": true,
    "complete": true
   },
@@ -634,7 +648,7 @@
    "to_majority": 207,
    "to_suspension": 279,
    "bipartisan": true,
-   "days_since_intro": 101,
+   "days_since_intro": 104,
    "discharge_ready": true,
    "complete": true
   },
@@ -648,7 +662,21 @@
    "to_majority": 210,
    "to_suspension": 282,
    "bipartisan": true,
-   "days_since_intro": 717,
+   "days_since_intro": 720,
+   "discharge_ready": true,
+   "complete": true
+  },
+  {
+   "goal": "health-access",
+   "bill": "hr7116",
+   "label": "H.R. 7116",
+   "short": "SEPSIS Act",
+   "stage": "in_committee",
+   "supporters": 8,
+   "to_majority": 210,
+   "to_suspension": 282,
+   "bipartisan": true,
+   "days_since_intro": 347,
    "discharge_ready": true,
    "complete": true
   },
@@ -662,7 +690,7 @@
    "to_majority": 210,
    "to_suspension": 282,
    "bipartisan": true,
-   "days_since_intro": 613,
+   "days_since_intro": 616,
    "discharge_ready": true,
    "complete": true
   },
@@ -676,21 +704,7 @@
    "to_majority": 210,
    "to_suspension": 282,
    "bipartisan": true,
-   "days_since_intro": 101,
-   "discharge_ready": true,
-   "complete": true
-  },
-  {
-   "goal": "health-access",
-   "bill": "hr7116",
-   "label": "H.R. 7116",
-   "short": "SEPSIS Act",
-   "stage": "in_committee",
-   "supporters": 7,
-   "to_majority": 211,
-   "to_suspension": 283,
-   "bipartisan": true,
-   "days_since_intro": 344,
+   "days_since_intro": 104,
    "discharge_ready": true,
    "complete": true
   },
@@ -704,7 +718,7 @@
    "to_majority": 212,
    "to_suspension": 284,
    "bipartisan": false,
-   "days_since_intro": 101,
+   "days_since_intro": 104,
    "discharge_ready": true,
    "complete": true
   },
@@ -718,7 +732,7 @@
    "to_majority": 213,
    "to_suspension": 285,
    "bipartisan": true,
-   "days_since_intro": 220,
+   "days_since_intro": 223,
    "discharge_ready": false,
    "complete": true
   },
@@ -732,7 +746,7 @@
    "to_majority": 213,
    "to_suspension": 285,
    "bipartisan": true,
-   "days_since_intro": 721,
+   "days_since_intro": 724,
    "discharge_ready": true,
    "complete": true
   }
@@ -962,8 +976,8 @@
   },
   {
    "state": "CA",
-   "members": 54,
-   "house": 52,
+   "members": 53,
+   "house": 51,
    "senate": 2,
    "psc": [
     {
@@ -1023,9 +1037,9 @@
     "energy-housing-costs": 17,
     "family-costs": 30,
     "fiscal-stability": 6,
-    "health-access": 46,
+    "health-access": 49,
     "infrastructure": 1,
-    "online-safety-ai": 6,
+    "online-safety-ai": 8,
     "permitting-reform": 0,
     "protect-filibuster": 1,
     "redistricting-reform": 1
@@ -1034,9 +1048,9 @@
     "bill": "hr2048",
     "label": "H.R. 2048",
     "short": "Metastatic Breast Cancer Access to Care Act",
-    "share": 0.87,
+    "share": 0.88,
     "on": 45,
-    "of": 52,
+    "of": 51,
     "missing": [
      {
       "slug": "gallagher-ca-01",
@@ -1067,16 +1081,16 @@
       "psc": false
      },
      {
-      "slug": "liccardo-ca-16",
-      "name": "Sam T. Liccardo",
-      "label": "D-CA-16",
-      "party": "D",
-      "psc": false
-     },
-     {
       "slug": "fong-ca-20",
       "name": "Vince Fong",
       "label": "R-CA-20",
+      "party": "R",
+      "psc": false
+     },
+     {
+      "slug": "issa-ca-48",
+      "name": "Darrell Issa",
+      "label": "R-CA-48",
       "party": "R",
       "psc": false
      }
@@ -1085,8 +1099,8 @@
   },
   {
    "state": "CO",
-   "members": 10,
-   "house": 8,
+   "members": 9,
+   "house": 7,
    "senate": 2,
    "psc": [
     {
@@ -1107,52 +1121,45 @@
    "tier_a": 2,
    "goal_support": {
     "appropriations-on-time": 0,
-    "data-center-ratepayers": 4,
+    "data-center-ratepayers": 3,
     "energy-housing-costs": 3,
     "family-costs": 3,
     "fiscal-stability": 0,
     "health-access": 6,
     "infrastructure": 0,
-    "online-safety-ai": 1,
+    "online-safety-ai": 2,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 1
    },
    "closest_bill": {
-    "bill": "hr9340",
-    "label": "H.R. 9340",
-    "short": "Ratepayer Protection Act",
-    "share": 0.5,
+    "bill": "hr2048",
+    "label": "H.R. 2048",
+    "short": "Metastatic Breast Cancer Access to Care Act",
+    "share": 0.57,
     "on": 4,
-    "of": 8,
+    "of": 7,
     "missing": [
      {
-      "slug": "degette-co-01",
-      "name": "Diana DeGette",
-      "label": "D-CO-01",
-      "party": "D",
+      "slug": "hurd-co-03",
+      "name": "Jeff Hurd",
+      "label": "R-CO-03",
+      "party": "R",
+      "psc": true
+     },
+     {
+      "slug": "crank-co-05",
+      "name": "Jeff Crank",
+      "label": "R-CO-05",
+      "party": "R",
       "psc": false
      },
      {
-      "slug": "neguse-co-02",
-      "name": "Joe Neguse",
-      "label": "D-CO-02",
-      "party": "D",
-      "psc": false
-     },
-     {
-      "slug": "crow-co-06",
-      "name": "Jason Crow",
-      "label": "D-CO-06",
-      "party": "D",
-      "psc": false
-     },
-     {
-      "slug": "pettersen-co-07",
-      "name": "Brittany Pettersen",
-      "label": "D-CO-07",
-      "party": "D",
-      "psc": false
+      "slug": "evans-co-08",
+      "name": "Gabe Evans",
+      "label": "R-CO-08",
+      "party": "R",
+      "psc": true
      }
     ]
    }
@@ -1170,9 +1177,9 @@
     "energy-housing-costs": 2,
     "family-costs": 2,
     "fiscal-stability": 0,
-    "health-access": 6,
+    "health-access": 7,
     "infrastructure": 0,
-    "online-safety-ai": 0,
+    "online-safety-ai": 1,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 0
@@ -1269,7 +1276,7 @@
     "fiscal-stability": 2,
     "health-access": 23,
     "infrastructure": 1,
-    "online-safety-ai": 7,
+    "online-safety-ai": 9,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 1
@@ -1340,40 +1347,33 @@
     "energy-housing-costs": 2,
     "family-costs": 6,
     "fiscal-stability": 2,
-    "health-access": 8,
+    "health-access": 9,
     "infrastructure": 0,
-    "online-safety-ai": 1,
+    "online-safety-ai": 3,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 0
    },
    "closest_bill": {
-    "bill": "hr2036",
-    "label": "H.R. 2036",
-    "short": "Credit for Caring Act",
-    "share": 0.43,
-    "on": 6,
+    "bill": "hr3514",
+    "label": "H.R. 3514",
+    "short": "Improving Seniors' Timely Access to Care Act",
+    "share": 0.57,
+    "on": 8,
     "of": 14,
     "missing": [
      {
-      "slug": "carter-ga-01",
-      "name": "Earl L. \"Buddy\" Carter",
-      "label": "R-GA-01",
+      "slug": "jack-ga-03",
+      "name": "Brian Jack",
+      "label": "R-GA-03",
       "party": "R",
       "psc": false
      },
      {
-      "slug": "williams-ga-05",
-      "name": "Nikema Williams",
-      "label": "D-GA-05",
+      "slug": "johnson-ga-04",
+      "name": "Henry C. \"Hank\" Johnson, Jr.",
+      "label": "D-GA-04",
       "party": "D",
-      "psc": false
-     },
-     {
-      "slug": "mccormick-ga-07",
-      "name": "Richard McCormick",
-      "label": "R-GA-07",
-      "party": "R",
       "psc": false
      },
      {
@@ -1391,9 +1391,16 @@
       "psc": false
      },
      {
-      "slug": "loudermilk-ga-11",
-      "name": "Barry Loudermilk",
-      "label": "R-GA-11",
+      "slug": "blair-ga-13",
+      "name": "Everton Blair Jr.",
+      "label": "D-GA-13",
+      "party": "D",
+      "psc": false
+     },
+     {
+      "slug": "fuller-ga-14",
+      "name": "Clay Fuller",
+      "label": "R-GA-14",
       "party": "R",
       "psc": false
      }
@@ -1453,7 +1460,7 @@
     "fiscal-stability": 1,
     "health-access": 2,
     "infrastructure": 0,
-    "online-safety-ai": 0,
+    "online-safety-ai": 1,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 1
@@ -1570,9 +1577,9 @@
     "appropriations-on-time": 0,
     "data-center-ratepayers": 0,
     "energy-housing-costs": 10,
-    "family-costs": 6,
+    "family-costs": 7,
     "fiscal-stability": 2,
-    "health-access": 14,
+    "health-access": 15,
     "infrastructure": 0,
     "online-safety-ai": 2,
     "permitting-reform": 0,
@@ -1832,9 +1839,9 @@
     "energy-housing-costs": 5,
     "family-costs": 5,
     "fiscal-stability": 0,
-    "health-access": 7,
+    "health-access": 8,
     "infrastructure": 0,
-    "online-safety-ai": 1,
+    "online-safety-ai": 3,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 0
@@ -1879,7 +1886,7 @@
     "fiscal-stability": 0,
     "health-access": 8,
     "infrastructure": 0,
-    "online-safety-ai": 1,
+    "online-safety-ai": 2,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 0
@@ -1930,7 +1937,7 @@
     "energy-housing-costs": 0,
     "family-costs": 1,
     "fiscal-stability": 1,
-    "health-access": 3,
+    "health-access": 4,
     "infrastructure": 0,
     "online-safety-ai": 1,
     "permitting-reform": 0,
@@ -1992,7 +1999,7 @@
     "fiscal-stability": 5,
     "health-access": 12,
     "infrastructure": 0,
-    "online-safety-ai": 2,
+    "online-safety-ai": 3,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 1
@@ -2353,7 +2360,7 @@
     "energy-housing-costs": 2,
     "family-costs": 2,
     "fiscal-stability": 0,
-    "health-access": 2,
+    "health-access": 3,
     "infrastructure": 2,
     "online-safety-ai": 0,
     "permitting-reform": 0,
@@ -2413,7 +2420,7 @@
     "energy-housing-costs": 3,
     "family-costs": 8,
     "fiscal-stability": 1,
-    "health-access": 12,
+    "health-access": 13,
     "infrastructure": 1,
     "online-safety-ai": 4,
     "permitting-reform": 0,
@@ -2424,21 +2431,14 @@
     "bill": "hr3514",
     "label": "H.R. 3514",
     "short": "Improving Seniors' Timely Access to Care Act",
-    "share": 0.75,
-    "on": 9,
+    "share": 0.83,
+    "on": 10,
     "of": 12,
     "missing": [
      {
       "slug": "pallone-nj-06",
       "name": "Frank Pallone, Jr.",
       "label": "D-NJ-06",
-      "party": "D",
-      "psc": false
-     },
-     {
-      "slug": "mejia-nj-11",
-      "name": "Analilia Mejia",
-      "label": "D-NJ-11",
       "party": "D",
       "psc": false
      },
@@ -2587,7 +2587,7 @@
     "fiscal-stability": 3,
     "health-access": 27,
     "infrastructure": 0,
-    "online-safety-ai": 10,
+    "online-safety-ai": 13,
     "permitting-reform": 0,
     "protect-filibuster": 2,
     "redistricting-reform": 3
@@ -2654,7 +2654,7 @@
     "fiscal-stability": 2,
     "health-access": 13,
     "infrastructure": 1,
-    "online-safety-ai": 5,
+    "online-safety-ai": 6,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 0
@@ -2663,8 +2663,8 @@
     "bill": "hr3514",
     "label": "H.R. 3514",
     "short": "Improving Seniors' Timely Access to Care Act",
-    "share": 0.8,
-    "on": 12,
+    "share": 0.87,
+    "on": 13,
     "of": 15,
     "missing": [
      {
@@ -2679,13 +2679,6 @@
       "name": "Warren Davidson",
       "label": "R-OH-08",
       "party": "R",
-      "psc": false
-     },
-     {
-      "slug": "kaptur-oh-09",
-      "name": "Marcy Kaptur",
-      "label": "D-OH-09",
-      "party": "D",
       "psc": false
      }
     ]
@@ -2715,10 +2708,17 @@
     "bill": "hr3514",
     "label": "H.R. 3514",
     "short": "Improving Seniors' Timely Access to Care Act",
-    "share": 0.6,
-    "on": 3,
+    "share": 0.4,
+    "on": 2,
     "of": 5,
     "missing": [
+     {
+      "slug": "tedford-ok-01",
+      "name": "Mark Tedford",
+      "label": "R-OK-01",
+      "party": "R",
+      "psc": false
+     },
      {
       "slug": "brecheen-ok-02",
       "name": "Josh Brecheen",
@@ -2751,7 +2751,7 @@
     "fiscal-stability": 0,
     "health-access": 7,
     "infrastructure": 0,
-    "online-safety-ai": 0,
+    "online-safety-ai": 2,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 0
@@ -2816,7 +2816,7 @@
     "energy-housing-costs": 4,
     "family-costs": 10,
     "fiscal-stability": 3,
-    "health-access": 15,
+    "health-access": 16,
     "infrastructure": 1,
     "online-safety-ai": 5,
     "permitting-reform": 0,
@@ -2890,7 +2890,7 @@
     "energy-housing-costs": 1,
     "family-costs": 2,
     "fiscal-stability": 0,
-    "health-access": 2,
+    "health-access": 4,
     "infrastructure": 0,
     "online-safety-ai": 0,
     "permitting-reform": 1,
@@ -2930,7 +2930,7 @@
     "fiscal-stability": 1,
     "health-access": 6,
     "infrastructure": 0,
-    "online-safety-ai": 2,
+    "online-safety-ai": 4,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 0
@@ -2997,7 +2997,7 @@
     "fiscal-stability": 1,
     "health-access": 6,
     "infrastructure": 0,
-    "online-safety-ai": 0,
+    "online-safety-ai": 2,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 0
@@ -3064,7 +3064,7 @@
     "fiscal-stability": 2,
     "health-access": 26,
     "infrastructure": 0,
-    "online-safety-ai": 4,
+    "online-safety-ai": 5,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 0
@@ -3191,7 +3191,7 @@
     "fiscal-stability": 3,
     "health-access": 11,
     "infrastructure": 1,
-    "online-safety-ai": 1,
+    "online-safety-ai": 2,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 0
@@ -3288,7 +3288,7 @@
     "fiscal-stability": 1,
     "health-access": 10,
     "infrastructure": 1,
-    "online-safety-ai": 1,
+    "online-safety-ai": 2,
     "permitting-reform": 0,
     "protect-filibuster": 0,
     "redistricting-reform": 0
@@ -3332,7 +3332,7 @@
     "energy-housing-costs": 0,
     "family-costs": 2,
     "fiscal-stability": 1,
-    "health-access": 6,
+    "health-access": 7,
     "infrastructure": 1,
     "online-safety-ai": 0,
     "permitting-reform": 0,
@@ -3430,7 +3430,7 @@
    "code": "HSWM",
    "name": "Ways and Means",
    "chamber": "house",
-   "size": 45,
+   "size": 44,
    "chair": {
     "slug": "smith-mo-08",
     "name": "Jason Smith",
@@ -3448,23 +3448,13 @@
    "bills": [
     {
      "goal": "health-access",
-     "bill": "hr3514",
-     "label": "H.R. 3514",
-     "short": "Improving Seniors' Timely Access to Care Act",
-     "stage": "reported",
-     "supporters": 309,
-     "committee_supporters": 39,
-     "committee_share": 0.87
-    },
-    {
-     "goal": "health-access",
      "bill": "hr2048",
      "label": "H.R. 2048",
      "short": "Metastatic Breast Cancer Access to Care Act",
      "stage": "in_committee",
-     "supporters": 272,
-     "committee_supporters": 32,
-     "committee_share": 0.71
+     "supporters": 274,
+     "committee_supporters": 31,
+     "committee_share": 0.7
     },
     {
      "goal": "family-costs",
@@ -3474,7 +3464,7 @@
      "stage": "in_committee",
      "supporters": 146,
      "committee_supporters": 14,
-     "committee_share": 0.31
+     "committee_share": 0.32
     },
     {
      "goal": "health-access",
@@ -3482,13 +3472,13 @@
      "label": "H.R. 5269",
      "short": "RESULTS Act",
      "stage": "in_committee",
-     "supporters": 130,
+     "supporters": 134,
      "committee_supporters": 24,
-     "committee_share": 0.53
+     "committee_share": 0.55
     }
    ],
    "waiting": 3,
-   "bottleneck": 8.48
+   "bottleneck": 8.54
   },
   {
    "code": "HSJU",
@@ -3516,9 +3506,9 @@
      "label": "H.R. 3562",
      "short": "DEFIANCE Act",
      "stage": "in_committee",
-     "supporters": 70,
-     "committee_supporters": 10,
-     "committee_share": 0.23
+     "supporters": 96,
+     "committee_supporters": 12,
+     "committee_share": 0.27
     },
     {
      "goal": "redistricting-reform",
@@ -3582,7 +3572,7 @@
     }
    ],
    "waiting": 7,
-   "bottleneck": 8.19
+   "bottleneck": 8.45
   },
   {
    "code": "HSIF",
@@ -3606,21 +3596,11 @@
    "bills": [
     {
      "goal": "health-access",
-     "bill": "hr3514",
-     "label": "H.R. 3514",
-     "short": "Improving Seniors' Timely Access to Care Act",
-     "stage": "reported",
-     "supporters": 309,
-     "committee_supporters": 45,
-     "committee_share": 0.83
-    },
-    {
-     "goal": "health-access",
      "bill": "hr5269",
      "label": "H.R. 5269",
      "short": "RESULTS Act",
      "stage": "in_committee",
-     "supporters": 130,
+     "supporters": 134,
      "committee_supporters": 36,
      "committee_share": 0.67
     },
@@ -3640,13 +3620,13 @@
      "label": "H.R. 7116",
      "short": "SEPSIS Act",
      "stage": "in_committee",
-     "supporters": 8,
-     "committee_supporters": 1,
-     "committee_share": 0.02
+     "supporters": 9,
+     "committee_supporters": 2,
+     "committee_share": 0.04
     }
    ],
    "waiting": 3,
-   "bottleneck": 4.87
+   "bottleneck": 4.92
   },
   {
    "code": "HSED",
@@ -3674,7 +3654,7 @@
      "label": "H.R. 1464",
      "short": "MODERN WIC Act",
      "stage": "in_committee",
-     "supporters": 81,
+     "supporters": 82,
      "committee_supporters": 10,
      "committee_share": 0.27
     },
@@ -3690,7 +3670,7 @@
     }
    ],
    "waiting": 2,
-   "bottleneck": 3.3
+   "bottleneck": 3.31
   },
   {
    "code": "HSBU",
@@ -3718,7 +3698,7 @@
      "label": "H.R. 3289",
      "short": "Fiscal Commission Act",
      "stage": "in_committee",
-     "supporters": 43,
+     "supporters": 45,
      "committee_supporters": 9,
      "committee_share": 0.24
     },
@@ -3734,7 +3714,7 @@
     }
    ],
    "waiting": 2,
-   "bottleneck": 2.51
+   "bottleneck": 2.53
   },
   {
    "code": "HSRU",
@@ -3762,7 +3742,7 @@
      "label": "H.R. 3289",
      "short": "Fiscal Commission Act",
      "stage": "in_committee",
-     "supporters": 43,
+     "supporters": 45,
      "committee_supporters": 1,
      "committee_share": 0.08
     },
@@ -3778,13 +3758,13 @@
     }
    ],
    "waiting": 2,
-   "bottleneck": 2.51
+   "bottleneck": 2.53
   },
   {
    "code": "HSBA",
    "name": "Financial Services",
    "chamber": "house",
-   "size": 53,
+   "size": 54,
    "chair": {
     "slug": "hill-ar-02",
     "name": "J. French Hill",
@@ -3808,45 +3788,11 @@
      "stage": "in_committee",
      "supporters": 95,
      "committee_supporters": 13,
-     "committee_share": 0.25
+     "committee_share": 0.24
     }
    ],
    "waiting": 1,
    "bottleneck": 1.95
-  },
-  {
-   "code": "SSHR",
-   "name": "Health, Education, Labor, and Pensions",
-   "chamber": "senate",
-   "size": 23,
-   "chair": {
-    "slug": "cassidy-la",
-    "name": "Bill Cassidy",
-    "label": "R-LA",
-    "party": "R",
-    "psc": false
-   },
-   "ranking": {
-    "slug": "sanders-vt",
-    "name": "Bernard Sanders",
-    "label": "I-VT",
-    "party": "I",
-    "psc": false
-   },
-   "bills": [
-    {
-     "goal": "health-access",
-     "bill": "s1929",
-     "label": "S. 1929",
-     "short": "SEPSIS Act",
-     "stage": "in_committee",
-     "supporters": 9,
-     "committee_supporters": 6,
-     "committee_share": 0.26
-    }
-   ],
-   "waiting": 1,
-   "bottleneck": 1.09
   },
   {
    "code": "SSFI",
@@ -3874,13 +3820,47 @@
      "label": "S. 3442",
      "short": "Metastatic Breast Cancer Access to Care Act",
      "stage": "in_committee",
-     "supporters": 8,
-     "committee_supporters": 0,
-     "committee_share": 0.0
+     "supporters": 22,
+     "committee_supporters": 1,
+     "committee_share": 0.04
     }
    ],
    "waiting": 1,
-   "bottleneck": 1.08
+   "bottleneck": 1.22
+  },
+  {
+   "code": "SSHR",
+   "name": "Health, Education, Labor, and Pensions",
+   "chamber": "senate",
+   "size": 21,
+   "chair": {
+    "slug": "cassidy-la",
+    "name": "Bill Cassidy",
+    "label": "R-LA",
+    "party": "R",
+    "psc": false
+   },
+   "ranking": {
+    "slug": "sanders-vt",
+    "name": "Bernard Sanders",
+    "label": "I-VT",
+    "party": "I",
+    "psc": false
+   },
+   "bills": [
+    {
+     "goal": "health-access",
+     "bill": "s1929",
+     "label": "S. 1929",
+     "short": "SEPSIS Act",
+     "stage": "in_committee",
+     "supporters": 9,
+     "committee_supporters": 6,
+     "committee_share": 0.29
+    }
+   ],
+   "waiting": 1,
+   "bottleneck": 1.09
   },
   {
    "code": "HSPW",
@@ -3964,7 +3944,7 @@
    "code": "HSGO",
    "name": "Oversight and Government Reform",
    "chamber": "house",
-   "size": 47,
+   "size": 46,
    "chair": {
     "slug": "comer-ky-01",
     "name": "James Comer",
@@ -4043,6 +4023,15 @@
     "total": 8
    },
    {
+    "slug": "davids-ks-03",
+    "name": "Sharice Davids",
+    "label": "D-KS-03",
+    "party": "D",
+    "psc": false,
+    "cross_party": 7,
+    "total": 7
+   },
+   {
     "slug": "norton-dc-00",
     "name": "Eleanor Holmes Norton",
     "label": "D-DC-00",
@@ -4106,15 +4095,6 @@
     "total": 6
    },
    {
-    "slug": "davids-ks-03",
-    "name": "Sharice Davids",
-    "label": "D-KS-03",
-    "party": "D",
-    "psc": false,
-    "cross_party": 6,
-    "total": 6
-   },
-   {
     "slug": "lawler-ny-17",
     "name": "Michael Lawler",
     "label": "R-NY-17",
@@ -4130,7 +4110,7 @@
     "party": "R",
     "psc": true,
     "cross_party": 5,
-    "total": 12
+    "total": 13
    },
    {
     "slug": "panetta-ca-19",
@@ -4151,9 +4131,27 @@
     "total": 8
    },
    {
+    "slug": "soto-fl-09",
+    "name": "Darren Soto",
+    "label": "D-FL-09",
+    "party": "D",
+    "psc": true,
+    "cross_party": 5,
+    "total": 7
+   },
+   {
     "slug": "ross-nc-02",
     "name": "Deborah K. Ross",
     "label": "D-NC-02",
+    "party": "D",
+    "psc": false,
+    "cross_party": 5,
+    "total": 7
+   },
+   {
+    "slug": "bynum-or-05",
+    "name": "Janelle S. Bynum",
+    "label": "D-OR-05",
     "party": "D",
     "psc": false,
     "cross_party": 5,
@@ -4176,24 +4174,6 @@
     "psc": false,
     "cross_party": 5,
     "total": 7
-   },
-   {
-    "slug": "soto-fl-09",
-    "name": "Darren Soto",
-    "label": "D-FL-09",
-    "party": "D",
-    "psc": true,
-    "cross_party": 5,
-    "total": 6
-   },
-   {
-    "slug": "bynum-or-05",
-    "name": "Janelle S. Bynum",
-    "label": "D-OR-05",
-    "party": "D",
-    "psc": false,
-    "cross_party": 5,
-    "total": 6
    },
    {
     "slug": "dean-pa-04",
@@ -4396,6 +4376,15 @@
     "total": 2
    },
    {
+    "slug": "whitehouse-ri",
+    "name": "Sheldon Whitehouse",
+    "label": "D-RI",
+    "party": "D",
+    "psc": false,
+    "cross_party": 1,
+    "total": 2
+   },
+   {
     "slug": "capito-wv",
     "name": "Shelley Moore Capito",
     "label": "R-WV",
@@ -4439,15 +4428,6 @@
     "psc": false,
     "cross_party": 1,
     "total": 1
-   },
-   {
-    "slug": "whitehouse-ri",
-    "name": "Sheldon Whitehouse",
-    "label": "D-RI",
-    "party": "D",
-    "psc": false,
-    "cross_party": 1,
-    "total": 1
    }
   ]
  },
@@ -4457,8 +4437,8 @@
    "bill": "hr3514",
    "label": "H.R. 3514",
    "short": "Improving Seniors' Timely Access to Care Act",
-   "stage": "reported",
-   "supporters": 309,
+   "stage": "passed_house",
+   "supporters": 315,
    "committees": [
     "Finance"
    ],
@@ -4528,7 +4508,7 @@
    "label": "H.R. 5269",
    "short": "RESULTS Act",
    "stage": "in_committee",
-   "supporters": 130,
+   "supporters": 134,
    "committees": [
     "Finance"
    ],
@@ -4541,7 +4521,7 @@
      "party": "R",
      "psc": false,
      "reasons": [
-      "11 House members from TX back it"
+      "12 House members from TX back it"
      ]
     },
     {
@@ -4600,7 +4580,7 @@
    "label": "H.R. 1464",
    "short": "MODERN WIC Act",
    "stage": "in_committee",
-   "supporters": 81,
+   "supporters": 82,
    "committees": [
     "Agriculture, Nutrition, and Forestry"
    ],
@@ -4664,6 +4644,43 @@
    ]
   },
   {
+   "goal": "fiscal-stability",
+   "bill": "hr3289",
+   "label": "H.R. 3289",
+   "short": "Fiscal Commission Act",
+   "stage": "in_committee",
+   "supporters": 45,
+   "committees": [
+    "Budget",
+    "Homeland Security and Governmental Affairs"
+   ],
+   "inferred": true,
+   "pair": [
+    {
+     "slug": "paul-ky",
+     "name": "Rand Paul",
+     "label": "R-KY",
+     "party": "R",
+     "psc": false,
+     "reasons": [
+      "chair or ranking member of the committee",
+      "1 House members from KY back it"
+     ]
+    },
+    {
+     "slug": "peters-mi",
+     "name": "Gary C. Peters",
+     "label": "D-MI",
+     "party": "D",
+     "psc": false,
+     "reasons": [
+      "chair or ranking member of the committee",
+      "5 House members from MI back it"
+     ]
+    }
+   ]
+  },
+  {
    "goal": "data-center-ratepayers",
    "bill": "hr9340",
    "label": "H.R. 9340",
@@ -4693,43 +4710,6 @@
      "psc": false,
      "reasons": [
       "chair or ranking member of the committee"
-     ]
-    }
-   ]
-  },
-  {
-   "goal": "fiscal-stability",
-   "bill": "hr3289",
-   "label": "H.R. 3289",
-   "short": "Fiscal Commission Act",
-   "stage": "in_committee",
-   "supporters": 43,
-   "committees": [
-    "Budget",
-    "Homeland Security and Governmental Affairs"
-   ],
-   "inferred": true,
-   "pair": [
-    {
-     "slug": "paul-ky",
-     "name": "Rand Paul",
-     "label": "R-KY",
-     "party": "R",
-     "psc": false,
-     "reasons": [
-      "chair or ranking member of the committee",
-      "1 House members from KY back it"
-     ]
-    },
-    {
-     "slug": "peters-mi",
-     "name": "Gary C. Peters",
-     "label": "D-MI",
-     "party": "D",
-     "psc": false,
-     "reasons": [
-      "chair or ranking member of the committee",
-      "5 House members from MI back it"
      ]
     }
    ]
@@ -8204,7 +8184,7 @@
    "bill": "hr3289",
    "label": "H.R. 3289",
    "short": "Fiscal Commission Act",
-   "psc_on": 13,
+   "psc_on": 14,
    "psc_total": 43,
    "missing": [
     {
@@ -8345,13 +8325,6 @@
      "name": "Steven Horsford",
      "label": "D-NV-04",
      "party": "D",
-     "psc": true
-    },
-    {
-     "slug": "lalota-ny-01",
-     "name": "Nick LaLota",
-     "label": "R-NY-01",
-     "party": "R",
      "psc": true
     },
     {
@@ -8625,7 +8598,7 @@
    "bill": "hr3562",
    "label": "H.R. 3562",
    "short": "DEFIANCE Act",
-   "psc_on": 17,
+   "psc_on": 19,
    "psc_total": 43,
    "missing": [
     {
@@ -8675,13 +8648,6 @@
      "name": "Gabe Evans",
      "label": "R-CO-08",
      "party": "R",
-     "psc": true
-    },
-    {
-     "slug": "soto-fl-09",
-     "name": "Darren Soto",
-     "label": "D-FL-09",
-     "party": "D",
      "psc": true
     },
     {
@@ -8758,13 +8724,6 @@
      "slug": "horsford-nv-04",
      "name": "Steven Horsford",
      "label": "D-NV-04",
-     "party": "D",
-     "psc": true
-    },
-    {
-     "slug": "sykes-oh-13",
-     "name": "Emilia Strong Sykes",
-     "label": "D-OH-13",
      "party": "D",
      "psc": true
     },
@@ -9141,7 +9100,7 @@
    "bill": "hr5269",
    "label": "H.R. 5269",
    "short": "RESULTS Act",
-   "psc_on": 29,
+   "psc_on": 30,
    "psc_total": 43,
    "missing": [
     {
@@ -9197,13 +9156,6 @@
      "slug": "lee-nv-03",
      "name": "Susie Lee",
      "label": "D-NV-03",
-     "party": "D",
-     "psc": true
-    },
-    {
-     "slug": "sykes-oh-13",
-     "name": "Emilia Strong Sykes",
-     "label": "D-OH-13",
      "party": "D",
      "psc": true
     },
@@ -9595,6 +9547,20 @@
      ]
     },
     {
+     "slug": "sykes-oh-13",
+     "name": "Emilia Strong Sykes",
+     "label": "D-OH-13",
+     "party": "D",
+     "psc": true,
+     "score": 6.6,
+     "reasons": [
+      "PSC member",
+      "1 state colleagues on it",
+      "backs a related caucus bill",
+      "backs 4 other-party caucus bills"
+     ]
+    },
+    {
      "slug": "scholten-mi-03",
      "name": "Hillary J. Scholten",
      "label": "D-MI-03",
@@ -9605,19 +9571,6 @@
       "PSC member",
       "4 state colleagues on it",
       "backs 4 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "meuser-pa-09",
-     "name": "Daniel Meuser",
-     "label": "R-PA-09",
-     "party": "R",
-     "psc": true,
-     "score": 6.5,
-     "reasons": [
-      "PSC member",
-      "on the committee",
-      "3 state colleagues on it"
      ]
     }
    ]
@@ -9678,6 +9631,20 @@
      ]
     },
     {
+     "slug": "sykes-oh-13",
+     "name": "Emilia Strong Sykes",
+     "label": "D-OH-13",
+     "party": "D",
+     "psc": true,
+     "score": 8.6,
+     "reasons": [
+      "PSC member",
+      "5 state colleagues on it",
+      "backs a related caucus bill",
+      "backs 4 other-party caucus bills"
+     ]
+    },
+    {
      "slug": "thompson-ca-04",
      "name": "Mike Thompson",
      "label": "D-CA-04",
@@ -9703,20 +9670,6 @@
       "6 state colleagues on it",
       "backs a related caucus bill",
       "backs 2 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "sykes-oh-13",
-     "name": "Emilia Strong Sykes",
-     "label": "D-OH-13",
-     "party": "D",
-     "psc": true,
-     "score": 8.2,
-     "reasons": [
-      "PSC member",
-      "5 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 3 other-party caucus bills"
      ]
     },
     {
@@ -9957,20 +9910,6 @@
      ]
     },
     {
-     "slug": "lalota-ny-01",
-     "name": "Nick LaLota",
-     "label": "R-NY-01",
-     "party": "R",
-     "psc": true,
-     "score": 8.5,
-     "reasons": [
-      "PSC member",
-      "1 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 5 other-party caucus bills"
-     ]
-    },
-    {
      "slug": "dingell-mi-06",
      "name": "Debbie Dingell",
      "label": "D-MI-06",
@@ -10053,6 +9992,19 @@
      "name": "Darren Soto",
      "label": "D-FL-09",
      "party": "D",
+     "psc": true,
+     "score": 6.0,
+     "reasons": [
+      "PSC member",
+      "2 state colleagues on it",
+      "backs 5 other-party caucus bills"
+     ]
+    },
+    {
+     "slug": "lawler-ny-17",
+     "name": "Michael Lawler",
+     "label": "R-NY-17",
+     "party": "R",
      "psc": true,
      "score": 6.0,
      "reasons": [
@@ -10320,6 +10272,19 @@
      ]
     },
     {
+     "slug": "sykes-oh-13",
+     "name": "Emilia Strong Sykes",
+     "label": "D-OH-13",
+     "party": "D",
+     "psc": true,
+     "score": 5.6,
+     "reasons": [
+      "PSC member",
+      "2 state colleagues on it",
+      "backs 4 other-party caucus bills"
+     ]
+    },
+    {
      "slug": "valadao-ca-22",
      "name": "David G. Valadao",
      "label": "R-CA-22",
@@ -10331,19 +10296,6 @@
       "1 state colleagues on it",
       "backs a related caucus bill",
       "backs 1 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "sykes-oh-13",
-     "name": "Emilia Strong Sykes",
-     "label": "D-OH-13",
-     "party": "D",
-     "psc": true,
-     "score": 5.2,
-     "reasons": [
-      "PSC member",
-      "2 state colleagues on it",
-      "backs 3 other-party caucus bills"
      ]
     },
     {
@@ -10376,157 +10328,6 @@
   },
   {
    "goal": "health-access",
-   "bill": "hr3514",
-   "label": "H.R. 3514",
-   "short": "Improving Seniors' Timely Access to Care Act",
-   "sponsor": {
-    "slug": "kelly-pa-16",
-    "name": "Mike Kelly",
-    "label": "R-PA-16",
-    "party": "R",
-    "psc": false
-   },
-   "targets": [
-    {
-     "slug": "garbarino-ny-02",
-     "name": "Andrew R. Garbarino",
-     "label": "R-NY-02",
-     "party": "R",
-     "psc": true,
-     "score": 9.4,
-     "reasons": [
-      "PSC member",
-      "20 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 1 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "carson-in-07",
-     "name": "André Carson",
-     "label": "D-IN-07",
-     "party": "D",
-     "psc": false,
-     "score": 7.6,
-     "reasons": [
-      "6 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 4 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "ocasio-cortez-ny-14",
-     "name": "Alexandria Ocasio-Cortez",
-     "label": "D-NY-14",
-     "party": "D",
-     "psc": false,
-     "score": 6.9,
-     "reasons": [
-      "on the committee",
-      "20 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 1 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "doggett-tx-37",
-     "name": "Lloyd Doggett",
-     "label": "D-TX-37",
-     "party": "D",
-     "psc": false,
-     "score": 6.9,
-     "reasons": [
-      "on the committee",
-      "22 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 1 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "buchanan-fl-16",
-     "name": "Vern Buchanan",
-     "label": "R-FL-16",
-     "party": "R",
-     "psc": false,
-     "score": 6.9,
-     "reasons": [
-      "on the committee",
-      "20 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 1 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "lee-nv-03",
-     "name": "Susie Lee",
-     "label": "D-NV-03",
-     "party": "D",
-     "psc": true,
-     "score": 6.8,
-     "reasons": [
-      "PSC member",
-      "3 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 2 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "pettersen-co-07",
-     "name": "Brittany Pettersen",
-     "label": "D-CO-07",
-     "party": "D",
-     "psc": false,
-     "score": 6.6,
-     "reasons": [
-      "4 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 4 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "golden-me-02",
-     "name": "Jared F. Golden",
-     "label": "D-ME-02",
-     "party": "D",
-     "psc": true,
-     "score": 6.6,
-     "reasons": [
-      "PSC member",
-      "1 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 4 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "griffith-va-09",
-     "name": "H. Morgan Griffith",
-     "label": "R-VA-09",
-     "party": "R",
-     "psc": false,
-     "score": 6.5,
-     "reasons": [
-      "on the committee",
-      "9 state colleagues on it",
-      "backs a related caucus bill"
-     ]
-    },
-    {
-     "slug": "james-mi-10",
-     "name": "John James",
-     "label": "R-MI-10",
-     "party": "R",
-     "psc": false,
-     "score": 6.5,
-     "reasons": [
-      "on the committee",
-      "11 state colleagues on it",
-      "backs a related caucus bill"
-     ]
-    }
-   ]
-  },
-  {
-   "goal": "health-access",
    "bill": "hr5269",
    "label": "H.R. 5269",
    "short": "RESULTS Act",
@@ -10547,7 +10348,7 @@
      "score": 11.4,
      "reasons": [
       "PSC member",
-      "11 state colleagues on it",
+      "12 state colleagues on it",
       "backs a related caucus bill",
       "backs 6 other-party caucus bills"
      ]
@@ -10561,23 +10362,9 @@
      "score": 10.6,
      "reasons": [
       "PSC member",
-      "15 state colleagues on it",
+      "16 state colleagues on it",
       "backs a related caucus bill",
       "backs 4 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "sykes-oh-13",
-     "name": "Emilia Strong Sykes",
-     "label": "D-OH-13",
-     "party": "D",
-     "psc": true,
-     "score": 9.7,
-     "reasons": [
-      "PSC member",
-      "5 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 3 other-party caucus bills"
      ]
     },
     {
@@ -10609,6 +10396,20 @@
      ]
     },
     {
+     "slug": "joyce-oh-14",
+     "name": "David P. Joyce",
+     "label": "R-OH-14",
+     "party": "R",
+     "psc": true,
+     "score": 9.4,
+     "reasons": [
+      "PSC member",
+      "6 state colleagues on it",
+      "backs a related caucus bill",
+      "backs 1 other-party caucus bills"
+     ]
+    },
+    {
      "slug": "matsui-ca-07",
      "name": "Doris O. Matsui",
      "label": "D-CA-07",
@@ -10617,7 +10418,7 @@
      "score": 9.2,
      "reasons": [
       "on the committee",
-      "15 state colleagues on it",
+      "16 state colleagues on it",
       "backs a related caucus bill",
       "backs 3 other-party caucus bills"
      ]
@@ -10645,7 +10446,7 @@
      "score": 9.2,
      "reasons": [
       "on the committee",
-      "15 state colleagues on it",
+      "16 state colleagues on it",
       "backs a related caucus bill",
       "backs 3 other-party caucus bills"
      ]
@@ -10707,6 +10508,20 @@
      ]
     },
     {
+     "slug": "suozzi-ny-03",
+     "name": "Thomas R. Suozzi",
+     "label": "D-NY-03",
+     "party": "D",
+     "psc": true,
+     "score": 12.2,
+     "reasons": [
+      "PSC member",
+      "3 state colleagues on it",
+      "backs a related caucus bill",
+      "backs 8 other-party caucus bills"
+     ]
+    },
+    {
      "slug": "dingell-mi-06",
      "name": "Debbie Dingell",
      "label": "D-MI-06",
@@ -10732,20 +10547,6 @@
       "on the committee",
       "backs a related caucus bill",
       "backs 6 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "suozzi-ny-03",
-     "name": "Thomas R. Suozzi",
-     "label": "D-NY-03",
-     "party": "D",
-     "psc": true,
-     "score": 11.7,
-     "reasons": [
-      "PSC member",
-      "2 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 8 other-party caucus bills"
      ]
     },
     {
@@ -10790,6 +10591,34 @@
      ]
     },
     {
+     "slug": "tonko-ny-20",
+     "name": "Paul Tonko",
+     "label": "D-NY-20",
+     "party": "D",
+     "psc": false,
+     "score": 10.0,
+     "reasons": [
+      "on the committee",
+      "3 state colleagues on it",
+      "backs a related caucus bill",
+      "backs 5 other-party caucus bills"
+     ]
+    },
+    {
+     "slug": "clarke-ny-09",
+     "name": "Yvette D. Clarke",
+     "label": "D-NY-09",
+     "party": "D",
+     "psc": false,
+     "score": 9.6,
+     "reasons": [
+      "on the committee",
+      "3 state colleagues on it",
+      "backs a related caucus bill",
+      "backs 4 other-party caucus bills"
+     ]
+    },
+    {
      "slug": "panetta-ca-19",
      "name": "Jimmy Panetta",
      "label": "D-CA-19",
@@ -10800,33 +10629,6 @@
       "PSC member",
       "backs a related caucus bill",
       "backs 5 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "tonko-ny-20",
-     "name": "Paul Tonko",
-     "label": "D-NY-20",
-     "party": "D",
-     "psc": false,
-     "score": 9.5,
-     "reasons": [
-      "on the committee",
-      "2 state colleagues on it",
-      "backs a related caucus bill",
-      "backs 5 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "craig-mn-02",
-     "name": "Angie Craig",
-     "label": "D-MN-02",
-     "party": "D",
-     "psc": true,
-     "score": 9.1,
-     "reasons": [
-      "PSC member",
-      "backs a related caucus bill",
-      "backs 4 other-party caucus bills"
      ]
     }
    ]
@@ -10914,6 +10716,19 @@
      ]
     },
     {
+     "slug": "steil-wi-01",
+     "name": "Bryan Steil",
+     "label": "R-WI-01",
+     "party": "R",
+     "psc": true,
+     "score": 8.0,
+     "reasons": [
+      "PSC member",
+      "4 state colleagues on it",
+      "backs a related caucus bill"
+     ]
+    },
+    {
      "slug": "rouzer-nc-07",
      "name": "David Rouzer",
      "label": "R-NC-07",
@@ -10924,19 +10739,6 @@
       "7 state colleagues on it",
       "backs a related caucus bill",
       "backs 1 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "steil-wi-01",
-     "name": "Bryan Steil",
-     "label": "R-WI-01",
-     "party": "R",
-     "psc": true,
-     "score": 7.5,
-     "reasons": [
-      "PSC member",
-      "3 state colleagues on it",
-      "backs a related caucus bill"
      ]
     },
     {
@@ -10953,29 +10755,29 @@
      ]
     },
     {
-     "slug": "arrington-tx-19",
-     "name": "Jodey C. Arrington",
-     "label": "R-TX-19",
-     "party": "R",
+     "slug": "foushee-nc-04",
+     "name": "Valerie P. Foushee",
+     "label": "D-NC-04",
+     "party": "D",
      "psc": false,
-     "score": 6.5,
+     "score": 7.2,
      "reasons": [
-      "on the committee",
-      "15 state colleagues on it",
-      "backs a related caucus bill"
+      "7 state colleagues on it",
+      "backs a related caucus bill",
+      "backs 3 other-party caucus bills"
      ]
     },
     {
-     "slug": "smucker-pa-11",
-     "name": "Lloyd Smucker",
-     "label": "R-PA-11",
-     "party": "R",
+     "slug": "mejia-nj-11",
+     "name": "Analilia Mejia",
+     "label": "D-NJ-11",
+     "party": "D",
      "psc": false,
-     "score": 6.5,
+     "score": 6.8,
      "reasons": [
-      "on the committee",
-      "13 state colleagues on it",
-      "backs a related caucus bill"
+      "8 state colleagues on it",
+      "backs a related caucus bill",
+      "backs 2 other-party caucus bills"
      ]
     }
    ]
@@ -11039,12 +10841,12 @@
      "label": "D-OH-13",
      "party": "D",
      "psc": true,
-     "score": 6.7,
+     "score": 7.1,
      "reasons": [
       "PSC member",
       "on the committee",
       "1 state colleagues on it",
-      "backs 3 other-party caucus bills"
+      "backs 4 other-party caucus bills"
      ]
     },
     {
@@ -11154,6 +10956,19 @@
      ]
     },
     {
+     "slug": "sykes-oh-13",
+     "name": "Emilia Strong Sykes",
+     "label": "D-OH-13",
+     "party": "D",
+     "psc": true,
+     "score": 6.6,
+     "reasons": [
+      "PSC member",
+      "on the committee",
+      "backs 4 other-party caucus bills"
+     ]
+    },
+    {
      "slug": "scholten-mi-03",
      "name": "Hillary J. Scholten",
      "label": "D-MI-03",
@@ -11178,19 +10993,6 @@
       "on the committee",
       "1 state colleagues on it",
       "backs 2 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "sykes-oh-13",
-     "name": "Emilia Strong Sykes",
-     "label": "D-OH-13",
-     "party": "D",
-     "psc": true,
-     "score": 6.2,
-     "reasons": [
-      "PSC member",
-      "on the committee",
-      "backs 3 other-party caucus bills"
      ]
     },
     {
@@ -11292,7 +11094,7 @@
      "score": 8.8,
      "reasons": [
       "PSC member",
-      "6 state colleagues on it",
+      "8 state colleagues on it",
       "backs 7 other-party caucus bills"
      ]
     },
@@ -11305,21 +11107,8 @@
      "score": 8.4,
      "reasons": [
       "PSC member",
-      "6 state colleagues on it",
+      "8 state colleagues on it",
       "backs 6 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "soto-fl-09",
-     "name": "Darren Soto",
-     "label": "D-FL-09",
-     "party": "D",
-     "psc": true,
-     "score": 8.0,
-     "reasons": [
-      "PSC member",
-      "7 state colleagues on it",
-      "backs 5 other-party caucus bills"
      ]
     },
     {
@@ -11328,24 +11117,11 @@
      "label": "D-TX-28",
      "party": "D",
      "psc": true,
-     "score": 7.4,
-     "reasons": [
-      "PSC member",
-      "4 state colleagues on it",
-      "backs 6 other-party caucus bills"
-     ]
-    },
-    {
-     "slug": "sykes-oh-13",
-     "name": "Emilia Strong Sykes",
-     "label": "D-OH-13",
-     "party": "D",
-     "psc": true,
-     "score": 6.7,
+     "score": 7.9,
      "reasons": [
       "PSC member",
       "5 state colleagues on it",
-      "backs 3 other-party caucus bills"
+      "backs 6 other-party caucus bills"
      ]
     },
     {
@@ -11370,7 +11146,7 @@
      "score": 6.6,
      "reasons": [
       "on the committee",
-      "6 state colleagues on it",
+      "8 state colleagues on it",
       "backs 4 other-party caucus bills"
      ]
     },
@@ -11383,7 +11159,7 @@
      "score": 6.4,
      "reasons": [
       "PSC member",
-      "6 state colleagues on it",
+      "8 state colleagues on it",
       "backs 1 other-party caucus bills"
      ]
     },
@@ -11396,21 +11172,47 @@
      "score": 6.4,
      "reasons": [
       "PSC member",
-      "6 state colleagues on it",
+      "8 state colleagues on it",
       "backs 1 other-party caucus bills"
      ]
     },
     {
-     "slug": "mackenzie-pa-07",
-     "name": "Ryan Mackenzie",
-     "label": "R-PA-07",
-     "party": "R",
+     "slug": "case-hi-01",
+     "name": "Ed Case",
+     "label": "D-HI-01",
+     "party": "D",
      "psc": true,
-     "score": 5.9,
+     "score": 6.3,
      "reasons": [
       "PSC member",
-      "5 state colleagues on it",
-      "backs 1 other-party caucus bills"
+      "1 state colleagues on it",
+      "backs 7 other-party caucus bills"
+     ]
+    },
+    {
+     "slug": "scholten-mi-03",
+     "name": "Hillary J. Scholten",
+     "label": "D-MI-03",
+     "party": "D",
+     "psc": true,
+     "score": 6.1,
+     "reasons": [
+      "PSC member",
+      "3 state colleagues on it",
+      "backs 4 other-party caucus bills"
+     ]
+    },
+    {
+     "slug": "gluesenkamp-perez-wa-03",
+     "name": "Marie Gluesenkamp Perez",
+     "label": "D-WA-03",
+     "party": "D",
+     "psc": true,
+     "score": 6.0,
+     "reasons": [
+      "PSC member",
+      "2 state colleagues on it",
+      "backs 5 other-party caucus bills"
      ]
     }
    ]
@@ -12129,7 +11931,7 @@
    "label": "H.R. 2036",
    "short": "Credit for Caring Act",
    "dated": true,
-   "recent": 58,
+   "recent": 54,
    "recent_members": [
     {
      "slug": "mcclain-delaney-md-06",
@@ -12199,13 +12001,195 @@
    "last_added": "2026-10-29"
   },
   {
+   "goal": "online-safety-ai",
+   "bill": "hr3562",
+   "label": "H.R. 3562",
+   "short": "DEFIANCE Act",
+   "dated": true,
+   "recent": 30,
+   "recent_members": [
+    {
+     "slug": "walkinshaw-va-11",
+     "name": "James R. Walkinshaw",
+     "label": "D-VA-11",
+     "party": "D",
+     "psc": false,
+     "date": "2026-12-21"
+    },
+    {
+     "slug": "mannion-ny-22",
+     "name": "John W. Mannion",
+     "label": "D-NY-22",
+     "party": "D",
+     "psc": false,
+     "date": "2026-12-21"
+    },
+    {
+     "slug": "larson-ct-01",
+     "name": "John B. Larson",
+     "label": "D-CT-01",
+     "party": "D",
+     "psc": false,
+     "date": "2026-12-21"
+    },
+    {
+     "slug": "williams-ga-05",
+     "name": "Nikema Williams",
+     "label": "D-GA-05",
+     "party": "D",
+     "psc": false,
+     "date": "2026-12-21"
+    },
+    {
+     "slug": "moulton-ma-06",
+     "name": "Seth Moulton",
+     "label": "D-MA-06",
+     "party": "D",
+     "psc": false,
+     "date": "2026-12-21"
+    },
+    {
+     "slug": "pressley-ma-07",
+     "name": "Ayanna Pressley",
+     "label": "D-MA-07",
+     "party": "D",
+     "psc": false,
+     "date": "2026-12-21"
+    },
+    {
+     "slug": "brownley-ca-26",
+     "name": "Julia Brownley",
+     "label": "D-CA-26",
+     "party": "D",
+     "psc": false,
+     "date": "2026-12-21"
+    },
+    {
+     "slug": "randall-wa-06",
+     "name": "Emily Randall",
+     "label": "D-WA-06",
+     "party": "D",
+     "psc": false,
+     "date": "2026-12-21"
+    }
+   ],
+   "last_added": "2026-12-21"
+  },
+  {
+   "goal": "health-access",
+   "bill": "s3442",
+   "label": "S. 3442",
+   "short": "Metastatic Breast Cancer Access to Care Act",
+   "dated": true,
+   "recent": 14,
+   "recent_members": [
+    {
+     "slug": "reed-ri",
+     "name": "Jack Reed",
+     "label": "D-RI",
+     "party": "D",
+     "psc": false,
+     "date": "2026-12-17"
+    },
+    {
+     "slug": "coons-de",
+     "name": "Christopher A. Coons",
+     "label": "D-DE",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-19"
+    },
+    {
+     "slug": "blumenthal-ct",
+     "name": "Richard Blumenthal",
+     "label": "D-CT",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-19"
+    },
+    {
+     "slug": "shaheen-nh",
+     "name": "Jeanne Shaheen",
+     "label": "D-NH",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-19"
+    },
+    {
+     "slug": "markey-ma",
+     "name": "Edward J. Markey",
+     "label": "D-MA",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-19"
+    },
+    {
+     "slug": "klobuchar-mn",
+     "name": "Amy Klobuchar",
+     "label": "D-MN",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-19"
+    },
+    {
+     "slug": "padilla-ca",
+     "name": "Alex Padilla",
+     "label": "D-CA",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-19"
+    },
+    {
+     "slug": "durbin-il",
+     "name": "Richard J. Durbin",
+     "label": "D-IL",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-19"
+    }
+   ],
+   "last_added": "2026-12-17"
+  },
+  {
    "goal": "health-access",
    "bill": "hr5269",
    "label": "H.R. 5269",
    "short": "RESULTS Act",
    "dated": true,
-   "recent": 8,
+   "recent": 12,
    "recent_members": [
+    {
+     "slug": "sykes-oh-13",
+     "name": "Emilia Strong Sykes",
+     "label": "D-OH-13",
+     "party": "D",
+     "psc": true,
+     "date": "2026-12-21"
+    },
+    {
+     "slug": "gallagher-ca-01",
+     "name": "James Gallagher",
+     "label": "R-CA-01",
+     "party": "R",
+     "psc": false,
+     "date": "2026-12-08"
+    },
+    {
+     "slug": "gooden-tx-05",
+     "name": "Lance Gooden",
+     "label": "R-TX-05",
+     "party": "R",
+     "psc": false,
+     "date": "2026-11-12"
+    },
+    {
+     "slug": "foushee-nc-04",
+     "name": "Valerie P. Foushee",
+     "label": "D-NC-04",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-12"
+    },
     {
      "slug": "ruiz-ca-25",
      "name": "Raul Ruiz",
@@ -12237,84 +12221,9 @@
      "party": "D",
      "psc": false,
      "date": "2026-11-02"
-    },
-    {
-     "slug": "tonko-ny-20",
-     "name": "Paul Tonko",
-     "label": "D-NY-20",
-     "party": "D",
-     "psc": false,
-     "date": "2026-10-22"
-    },
-    {
-     "slug": "carson-in-07",
-     "name": "André Carson",
-     "label": "D-IN-07",
-     "party": "D",
-     "psc": false,
-     "date": "2026-10-22"
-    },
-    {
-     "slug": "stevens-mi-11",
-     "name": "Haley M. Stevens",
-     "label": "D-MI-11",
-     "party": "D",
-     "psc": true,
-     "date": "2026-10-15"
-    },
-    {
-     "slug": "wilson-sc-02",
-     "name": "Joe Wilson",
-     "label": "R-SC-02",
-     "party": "R",
-     "psc": false,
-     "date": "2026-10-15"
     }
    ],
-   "last_added": "2026-11-02"
-  },
-  {
-   "goal": "online-safety-ai",
-   "bill": "hr3562",
-   "label": "H.R. 3562",
-   "short": "DEFIANCE Act",
-   "dated": true,
-   "recent": 4,
-   "recent_members": [
-    {
-     "slug": "miller-wv-01",
-     "name": "Carol D. Miller",
-     "label": "R-WV-01",
-     "party": "R",
-     "psc": false,
-     "date": "2026-10-26"
-    },
-    {
-     "slug": "subramanyam-va-10",
-     "name": "Suhas Subramanyam",
-     "label": "D-VA-10",
-     "party": "D",
-     "psc": false,
-     "date": "2026-10-26"
-    },
-    {
-     "slug": "balint-vt-00",
-     "name": "Becca Balint",
-     "label": "D-VT-00",
-     "party": "D",
-     "psc": false,
-     "date": "2026-10-22"
-    },
-    {
-     "slug": "turner-oh-10",
-     "name": "Michael R. Turner",
-     "label": "R-OH-10",
-     "party": "R",
-     "psc": false,
-     "date": "2026-10-22"
-    }
-   ],
-   "last_added": "2026-10-26"
+   "last_added": "2026-12-21"
   },
   {
    "goal": "health-access",
@@ -12322,8 +12231,56 @@
    "label": "H.R. 3514",
    "short": "Improving Seniors' Timely Access to Care Act",
    "dated": true,
-   "recent": 3,
+   "recent": 9,
    "recent_members": [
+    {
+     "slug": "kaptur-oh-09",
+     "name": "Marcy Kaptur",
+     "label": "D-OH-09",
+     "party": "D",
+     "psc": false,
+     "date": "2026-12-02"
+    },
+    {
+     "slug": "min-ca-47",
+     "name": "Dave Min",
+     "label": "D-CA-47",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-30"
+    },
+    {
+     "slug": "scott-ga-08",
+     "name": "Austin Scott",
+     "label": "R-GA-08",
+     "party": "R",
+     "psc": false,
+     "date": "2026-11-17"
+    },
+    {
+     "slug": "williams-ga-05",
+     "name": "Nikema Williams",
+     "label": "D-GA-05",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-09"
+    },
+    {
+     "slug": "torres-ca-35",
+     "name": "Norma J. Torres",
+     "label": "D-CA-35",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-09"
+    },
+    {
+     "slug": "mejia-nj-11",
+     "name": "Analilia Mejia",
+     "label": "D-NJ-11",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-09"
+    },
     {
      "slug": "moylan-gu-00",
      "name": "James C. Moylan",
@@ -12339,17 +12296,9 @@
      "party": "R",
      "psc": false,
      "date": "2026-10-19"
-    },
-    {
-     "slug": "bell-mo-01",
-     "name": "Wesley Bell",
-     "label": "D-MO-01",
-     "party": "D",
-     "psc": false,
-     "date": "2026-10-01"
     }
    ],
-   "last_added": "2026-10-19"
+   "last_added": "2026-12-02"
   },
   {
    "goal": "permitting-reform",
@@ -12387,40 +12336,21 @@
    "last_added": "2026-09-30"
   },
   {
-   "goal": "health-access",
-   "bill": "hr2048",
-   "label": "H.R. 2048",
-   "short": "Metastatic Breast Cancer Access to Care Act",
-   "dated": true,
-   "recent": 2,
-   "recent_members": [
-    {
-     "slug": "davis-il-07",
-     "name": "Danny K. Davis",
-     "label": "D-IL-07",
-     "party": "D",
-     "psc": false,
-     "date": "2026-09-28"
-    },
-    {
-     "slug": "crockett-tx-30",
-     "name": "Jasmine Crockett",
-     "label": "D-TX-30",
-     "party": "D",
-     "psc": false,
-     "date": "2026-09-28"
-    }
-   ],
-   "last_added": "2026-09-28"
-  },
-  {
    "goal": "family-costs",
    "bill": "hr1464",
    "label": "H.R. 1464",
    "short": "MODERN WIC Act",
    "dated": true,
-   "recent": 1,
+   "recent": 2,
    "recent_members": [
+    {
+     "slug": "sorensen-il-17",
+     "name": "Eric Sorensen",
+     "label": "D-IL-17",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-24"
+    },
     {
      "slug": "wilson-fl-24",
      "name": "Frederica S. Wilson",
@@ -12430,7 +12360,80 @@
      "date": "2026-10-15"
     }
    ],
-   "last_added": "2026-10-15"
+   "last_added": "2026-11-24"
+  },
+  {
+   "goal": "fiscal-stability",
+   "bill": "hr3289",
+   "label": "H.R. 3289",
+   "short": "Fiscal Commission Act",
+   "dated": true,
+   "recent": 2,
+   "recent_members": [
+    {
+     "slug": "davids-ks-03",
+     "name": "Sharice Davids",
+     "label": "D-KS-03",
+     "party": "D",
+     "psc": false,
+     "date": "2026-12-17"
+    },
+    {
+     "slug": "lalota-ny-01",
+     "name": "Nick LaLota",
+     "label": "R-NY-01",
+     "party": "R",
+     "psc": true,
+     "date": "2026-12-17"
+    }
+   ],
+   "last_added": "2026-12-17"
+  },
+  {
+   "goal": "health-access",
+   "bill": "hr2048",
+   "label": "H.R. 2048",
+   "short": "Metastatic Breast Cancer Access to Care Act",
+   "dated": true,
+   "recent": 2,
+   "recent_members": [
+    {
+     "slug": "liccardo-ca-16",
+     "name": "Sam T. Liccardo",
+     "label": "D-CA-16",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-24"
+    },
+    {
+     "slug": "grothman-wi-06",
+     "name": "Glenn Grothman",
+     "label": "R-WI-06",
+     "party": "R",
+     "psc": false,
+     "date": "2026-11-09"
+    }
+   ],
+   "last_added": "2026-11-24"
+  },
+  {
+   "goal": "health-access",
+   "bill": "hr7116",
+   "label": "H.R. 7116",
+   "short": "SEPSIS Act",
+   "dated": true,
+   "recent": 1,
+   "recent_members": [
+    {
+     "slug": "ocasio-cortez-ny-14",
+     "name": "Alexandria Ocasio-Cortez",
+     "label": "D-NY-14",
+     "party": "D",
+     "psc": false,
+     "date": "2026-11-30"
+    }
+   ],
+   "last_added": "2026-11-30"
   },
   {
    "goal": "data-center-ratepayers",
@@ -12464,16 +12467,6 @@
   },
   {
    "goal": "fiscal-stability",
-   "bill": "hr3289",
-   "label": "H.R. 3289",
-   "short": "Fiscal Commission Act",
-   "dated": true,
-   "recent": 0,
-   "recent_members": [],
-   "last_added": "2026-03-03"
-  },
-  {
-   "goal": "fiscal-stability",
    "bill": "hr222",
    "label": "H.R. 222",
    "short": "Sustainable Budget Act",
@@ -12494,16 +12487,6 @@
   },
   {
    "goal": "health-access",
-   "bill": "hr7116",
-   "label": "H.R. 7116",
-   "short": "SEPSIS Act",
-   "dated": true,
-   "recent": 0,
-   "recent_members": [],
-   "last_added": "2026-07-13"
-  },
-  {
-   "goal": "health-access",
    "bill": "s1929",
    "label": "S. 1929",
    "short": "SEPSIS Act",
@@ -12511,16 +12494,6 @@
    "recent": 0,
    "recent_members": [],
    "last_added": "2026-09-15"
-  },
-  {
-   "goal": "health-access",
-   "bill": "s3442",
-   "label": "S. 3442",
-   "short": "Metastatic Breast Cancer Access to Care Act",
-   "dated": true,
-   "recent": 0,
-   "recent_members": [],
-   "last_added": "2026-05-12"
   },
   {
    "goal": "infrastructure",
@@ -12694,8 +12667,8 @@
     "bill": "hr3514",
     "label": "H.R. 3514",
     "short": "Improving Seniors' Timely Access to Care Act",
-    "stage": "reported",
-    "supporters": 309,
+    "stage": "passed_house",
+    "supporters": 315,
     "departing": 45,
     "sponsor_departing": false,
     "departing_members": [
@@ -12860,9 +12833,9 @@
       "status": "lost_primary"
      },
      {
-      "slug": "hern-ok-01",
+      "slug": "hern-ok",
       "name": "Kevin Hern",
-      "label": "R-OK-01",
+      "label": "R-OK",
       "party": "R",
       "psc": false,
       "status": "seeking_other_office"
@@ -13067,7 +13040,7 @@
     "label": "H.R. 2048",
     "short": "Metastatic Breast Cancer Access to Care Act",
     "stage": "in_committee",
-    "supporters": 272,
+    "supporters": 274,
     "departing": 42,
     "sponsor_departing": false,
     "departing_members": [
@@ -13719,7 +13692,7 @@
     "label": "H.R. 5269",
     "short": "RESULTS Act",
     "stage": "in_committee",
-    "supporters": 130,
+    "supporters": 134,
     "departing": 16,
     "sponsor_departing": false,
     "departing_members": [
@@ -13859,10 +13832,18 @@
     "label": "H.R. 3562",
     "short": "DEFIANCE Act",
     "stage": "in_committee",
-    "supporters": 70,
-    "departing": 9,
+    "supporters": 96,
+    "departing": 14,
     "sponsor_departing": false,
     "departing_members": [
+     {
+      "slug": "brownley-ca-26",
+      "name": "Julia Brownley",
+      "label": "D-CA-26",
+      "party": "D",
+      "psc": false,
+      "status": "retiring"
+     },
      {
       "slug": "buchanan-fl-16",
       "name": "Vern Buchanan",
@@ -13870,6 +13851,14 @@
       "party": "R",
       "psc": false,
       "status": "retiring"
+     },
+     {
+      "slug": "carter-ga-01",
+      "name": "Earl L. \"Buddy\" Carter",
+      "label": "R-GA-01",
+      "party": "R",
+      "psc": false,
+      "status": "seeking_other_office"
      },
      {
       "slug": "crockett-tx-30",
@@ -13896,6 +13885,14 @@
       "status": "retiring"
      },
      {
+      "slug": "larson-ct-01",
+      "name": "John B. Larson",
+      "label": "D-CT-01",
+      "party": "D",
+      "psc": false,
+      "status": "lost_primary"
+     },
+     {
       "slug": "letlow-la-05",
       "name": "Julia Letlow",
       "label": "R-LA-05",
@@ -13908,6 +13905,14 @@
       "name": "Nancy Mace",
       "label": "R-SC-01",
       "party": "R",
+      "psc": false,
+      "status": "seeking_other_office"
+     },
+     {
+      "slug": "moulton-ma-06",
+      "name": "Seth Moulton",
+      "label": "D-MA-06",
+      "party": "D",
       "psc": false,
       "status": "seeking_other_office"
      },
@@ -13931,6 +13936,14 @@
       "slug": "watson-coleman-nj-12",
       "name": "Bonnie Watson Coleman",
       "label": "D-NJ-12",
+      "party": "D",
+      "psc": false,
+      "status": "retiring"
+     },
+     {
+      "slug": "wilson-fl-24",
+      "name": "Frederica S. Wilson",
+      "label": "D-FL-24",
       "party": "D",
       "psc": false,
       "status": "retiring"
@@ -14019,7 +14032,7 @@
     "label": "H.R. 1464",
     "short": "MODERN WIC Act",
     "stage": "in_committee",
-    "supporters": 81,
+    "supporters": 82,
     "departing": 7,
     "sponsor_departing": false,
     "departing_members": [
@@ -14087,7 +14100,7 @@
     "label": "H.R. 3289",
     "short": "Fiscal Commission Act",
     "stage": "in_committee",
-    "supporters": 43,
+    "supporters": 45,
     "departing": 7,
     "sponsor_departing": false,
     "departing_members": [
@@ -14251,11 +14264,39 @@
    },
    {
     "goal": "health-access",
+    "bill": "s3442",
+    "label": "S. 3442",
+    "short": "Metastatic Breast Cancer Access to Care Act",
+    "stage": "in_committee",
+    "supporters": 22,
+    "departing": 2,
+    "sponsor_departing": false,
+    "departing_members": [
+     {
+      "slug": "durbin-il",
+      "name": "Richard J. Durbin",
+      "label": "D-IL",
+      "party": "D",
+      "psc": false,
+      "status": "retiring"
+     },
+     {
+      "slug": "shaheen-nh",
+      "name": "Jeanne Shaheen",
+      "label": "D-NH",
+      "party": "D",
+      "psc": false,
+      "status": "retiring"
+     }
+    ]
+   },
+   {
+    "goal": "health-access",
     "bill": "hr7116",
     "label": "H.R. 7116",
     "short": "SEPSIS Act",
     "stage": "in_committee",
-    "supporters": 8,
+    "supporters": 9,
     "departing": 1,
     "sponsor_departing": false,
     "departing_members": [
@@ -14296,17 +14337,6 @@
     "short": "SEPSIS Act",
     "stage": "in_committee",
     "supporters": 9,
-    "departing": 0,
-    "sponsor_departing": false,
-    "departing_members": []
-   },
-   {
-    "goal": "health-access",
-    "bill": "s3442",
-    "label": "S. 3442",
-    "short": "Metastatic Breast Cancer Access to Care Act",
-    "stage": "in_committee",
-    "supporters": 8,
     "departing": 0,
     "sponsor_departing": false,
     "departing_members": []
@@ -14475,7 +14505,7 @@
     "tier": "A",
     "status": "retiring",
     "detail": "Announced Apr 23, 2025",
-    "caucus_bills": 1
+    "caucus_bills": 2
    },
    {
     "slug": "mcconnell-ky",
@@ -14535,7 +14565,7 @@
     "tier": "B",
     "status": "retiring",
     "detail": "",
-    "caucus_bills": 3
+    "caucus_bills": 4
    },
    {
     "slug": "buchanan-fl-16",
@@ -14559,7 +14589,7 @@
     "tier": "B",
     "status": "seeking_other_office",
     "detail": "Ran for U.S. Senate",
-    "caucus_bills": 5
+    "caucus_bills": 6
    },
    {
     "slug": "cohen-tn-09",
@@ -14766,18 +14796,6 @@
     "caucus_bills": 2
    },
    {
-    "slug": "hern-ok-01",
-    "name": "Kevin Hern",
-    "label": "R-OK-01",
-    "party": "R",
-    "psc": false,
-    "chamber": "house",
-    "tier": "B",
-    "status": "seeking_other_office",
-    "detail": "Running for U.S. Senate",
-    "caucus_bills": 1
-   },
-   {
     "slug": "hunt-tx-38",
     "name": "Wesley Hunt",
     "label": "R-TX-38",
@@ -14847,7 +14865,7 @@
     "tier": "B",
     "status": "lost_primary",
     "detail": "Lost renomination to Luke Bronin",
-    "caucus_bills": 2
+    "caucus_bills": 3
    },
    {
     "slug": "letlow-la-05",
@@ -14895,7 +14913,7 @@
     "tier": "B",
     "status": "seeking_other_office",
     "detail": "Ran for U.S. Senate",
-    "caucus_bills": 4
+    "caucus_bills": 5
    },
    {
     "slug": "nadler-ny-12",
@@ -15111,7 +15129,7 @@
     "tier": "B",
     "status": "retiring",
     "detail": "",
-    "caucus_bills": 4
+    "caucus_bills": 5
    },
    {
     "slug": "zinke-mt-01",
@@ -15124,18 +15142,6 @@
     "status": "retiring",
     "detail": "",
     "caucus_bills": 1
-   },
-   {
-    "slug": "armstrong-ok",
-    "name": "Alan Armstrong",
-    "label": "R-OK",
-    "party": "R",
-    "psc": false,
-    "chamber": "senate",
-    "tier": "B",
-    "status": "retiring",
-    "detail": "Appointed interim senator; not running for the seat",
-    "caucus_bills": 0
    },
    {
     "slug": "cornyn-tx",
@@ -15171,7 +15177,7 @@
     "tier": "B",
     "status": "retiring",
     "detail": "Announced Mar 12, 2025",
-    "caucus_bills": 0
+    "caucus_bills": 1
    },
    {
     "slug": "smith-mn",
@@ -15376,6 +15382,18 @@
     "status": "retiring",
     "detail": "Announced Sep 2, 2025",
     "caucus_bills": 0
+   },
+   {
+    "slug": "hern-ok",
+    "name": "Kevin Hern",
+    "label": "R-OK",
+    "party": "R",
+    "psc": false,
+    "chamber": "senate",
+    "tier": "C",
+    "status": "seeking_other_office",
+    "detail": "Running for U.S. Senate",
+    "caucus_bills": 1
    },
    {
     "slug": "lummis-wy",

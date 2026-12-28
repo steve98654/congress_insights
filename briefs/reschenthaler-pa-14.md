@@ -2,7 +2,7 @@
 
 Representative for PA-14 · 8 years in the House
 
-**Priority tier C** · leverage score 49 (rank 345 of 439 in the House) · supports 0 of 20 caucus bills in their chamber
+**Priority tier C** · leverage score 49 (rank 339 of 437 in the House) · supports 0 of 20 caucus bills in their chamber
 
 **Committees:** Appropriations
 
@@ -70,4 +70,4 @@ Representative for PA-14 · 8 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-28 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

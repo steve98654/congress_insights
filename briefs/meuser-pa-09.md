@@ -2,7 +2,7 @@
 
 Representative for PA-09 · 8 years in the House · Problem Solvers Caucus member
 
-**Priority tier A** · leverage score 68 (rank 77 of 439 in the House) · supports 2 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 68 (rank 74 of 437 in the House) · supports 2 of 20 caucus bills in their chamber
 
 **Committees:** Financial Services; Small Business
 
@@ -70,4 +70,4 @@ Representative for PA-09 · 8 years in the House · Problem Solvers Caucus membe
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-28 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

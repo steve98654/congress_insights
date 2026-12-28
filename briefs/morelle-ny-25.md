@@ -2,7 +2,7 @@
 
 Representative for NY-25 · 8.1 years in the House
 
-**Priority tier C** · leverage score 49 (rank 343 of 439 in the House) · supports 4 of 20 caucus bills in their chamber
+**Priority tier C** · leverage score 49 (rank 337 of 437 in the House) · supports 5 of 20 caucus bills in their chamber
 
 **Committees:** Appropriations; House Administration (Ranking Member); Joint Committee of Congress on the Library; Joint Committee on Printing
 
@@ -18,8 +18,8 @@ Representative for NY-25 · 8.1 years in the House
    13 of your state colleagues are already cosponsoring: Rep. Yvette D. Clarke (D-NY-09), Rep. Andrew R. Garbarino (R-NY-02), Rep. Laura Gillen (D-NY-04), 10 more.
 5. **Cosponsor H.R. 5269 (RESULTS Act).** _Protect access to care · [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269) · priority 48_  
    10 of your state colleagues are already cosponsoring: Rep. Yvette D. Clarke (D-NY-09), Rep. Andrew R. Garbarino (R-NY-02), Rep. Timothy M. Kennedy (D-NY-26), 7 more.
-6. **Cosponsor H.R. 3562 (DEFIANCE Act).** _Make AI safe and protect deepfake victims · [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562) · priority 48_  
-   9 of your state colleagues are already cosponsoring: Rep. Andrew R. Garbarino (R-NY-02), Rep. Nick LaLota (R-NY-01), Rep. Michael Lawler (R-NY-17), 6 more.
+6. **Cosponsor H.R. 7116 (SEPSIS Act).** _Protect access to care · [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116) · priority 48_  
+   3 of your state colleagues are already cosponsoring: Rep. Nick LaLota (R-NY-01), Rep. Michael Lawler (R-NY-17), Rep. Alexandria Ocasio-Cortez (D-NY-14).
 7. **Cosponsor H.R. 10378 (TRUST Act).** _End partisan gerrymandering · [H.R. 10378](https://www.congress.gov/bill/119th-congress/house-bill/10378) · priority 48_  
    3 of your state colleagues are already cosponsoring: Rep. Nick LaLota (R-NY-01), Rep. Michael Lawler (R-NY-17), Rep. Thomas R. Suozzi (D-NY-03).
 8. **Cosponsor H.R. 10379 (MAPS Act).** _End partisan gerrymandering · [H.R. 10379](https://www.congress.gov/bill/119th-congress/house-bill/10379) · priority 48_  
@@ -53,7 +53,7 @@ Representative for NY-25 · 8.1 years in the House
 | Stabilize the national debt | [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289), [H.R. 222](https://www.congress.gov/bill/119th-congress/house-bill/222), [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) | cosponsor | 45 |
 | Protect access to care | [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514), [H.R. 5269](https://www.congress.gov/bill/119th-congress/house-bill/5269), [H.R. 7116](https://www.congress.gov/bill/119th-congress/house-bill/7116), [S. 1929](https://www.congress.gov/bill/119th-congress/senate-bill/1929), [H.R. 2048](https://www.congress.gov/bill/119th-congress/house-bill/2048), [S. 3442](https://www.congress.gov/bill/119th-congress/senate-bill/3442) | cosponsor | 48 |
 | Rebuild roads, transit and first-responder facilities | [H.R. 8870](https://www.congress.gov/bill/119th-congress/house-bill/8870), [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) | - | 35 |
-| Make AI safe and protect deepfake victims | [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562), [S. 1837](https://www.congress.gov/bill/119th-congress/senate-bill/1837) | - | 48 |
+| Make AI safe and protect deepfake victims | [H.R. 3562](https://www.congress.gov/bill/119th-congress/house-bill/3562), [S. 1837](https://www.congress.gov/bill/119th-congress/senate-bill/1837) | cosponsor | 0 |
 | Speed up permits for energy and infrastructure | [S. 5653](https://www.congress.gov/bill/119th-congress/senate-bill/5653) | - | 0 |
 | Protect the Senate filibuster | [H.J.Res. 4](https://www.congress.gov/bill/119th-congress/house-joint-resolution/4) | - | 42 |
 | End partisan gerrymandering | [H.R. 10378](https://www.congress.gov/bill/119th-congress/house-bill/10378), [H.R. 10379](https://www.congress.gov/bill/119th-congress/house-bill/10379), [H.R. 10380](https://www.congress.gov/bill/119th-congress/house-bill/10380), [H.R. 10381](https://www.congress.gov/bill/119th-congress/house-bill/10381) | - | 48 |
@@ -62,7 +62,7 @@ Representative for NY-25 · 8.1 years in the House
 
 - [Rep. Nick LaLota (R-NY-01)](lalota-ny-01.md): same state; shared committees: Appropriations; PSC member
 - [Rep. Bryan Steil (R-WI-01)](steil-wi-01.md): shared committees: House Administration, Joint Committee of Congress on the Library, Joint Committee on Printing; PSC member
-- [Rep. David G. Valadao (R-CA-22)](valadao-ca-22.md): shared committees: Appropriations, Joint Committee of Congress on the Library; PSC member
+- [Rep. Michael Lawler (R-NY-17)](lawler-ny-17.md): same state; PSC member
 
 ## Sources
 
@@ -70,4 +70,4 @@ Representative for NY-25 · 8.1 years in the House
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-28 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

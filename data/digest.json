@@ -1,29 +1,589 @@
 {
- "since": "2026-11-04",
- "generated": "2026-12-25",
+ "since": "2026-12-25",
+ "generated": "2026-12-28",
  "bills": [
   {
-   "bill": "s5653",
-   "label": "S. 5653",
-   "short": "Bipartisan American Affordability and Jobs Act of 2026",
-   "goal": "permitting-reform",
+   "bill": "hr3562",
+   "label": "H.R. 3562",
+   "short": "DEFIANCE Act",
+   "goal": "online-safety-ai",
+   "added": [
+    {
+     "slug": "pressley-ma-07",
+     "name": "Ayanna Pressley",
+     "label": "D-MA-07",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "fleischmann-tn-03",
+     "name": "Charles J. \"Chuck\" Fleischmann",
+     "label": "R-TN-03",
+     "party": "R",
+     "psc": false
+    },
+    {
+     "slug": "soto-fl-09",
+     "name": "Darren Soto",
+     "label": "D-FL-09",
+     "party": "D",
+     "psc": true
+    },
+    {
+     "slug": "harshbarger-tn-01",
+     "name": "Diana Harshbarger",
+     "label": "R-TN-01",
+     "party": "R",
+     "psc": false
+    },
+    {
+     "slug": "carter-ga-01",
+     "name": "Earl L. \"Buddy\" Carter",
+     "label": "R-GA-01",
+     "party": "R",
+     "psc": false
+    },
+    {
+     "slug": "sykes-oh-13",
+     "name": "Emilia Strong Sykes",
+     "label": "D-OH-13",
+     "party": "D",
+     "psc": true
+    },
+    {
+     "slug": "randall-wa-06",
+     "name": "Emily Randall",
+     "label": "D-WA-06",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "wilson-fl-24",
+     "name": "Frederica S. Wilson",
+     "label": "D-FL-24",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "walkinshaw-va-11",
+     "name": "James R. Walkinshaw",
+     "label": "D-VA-11",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "bynum-or-05",
+     "name": "Janelle S. Bynum",
+     "label": "D-OR-05",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "tokuda-hi-02",
+     "name": "Jill N. Tokuda",
+     "label": "D-HI-02",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "neguse-co-02",
+     "name": "Joe Neguse",
+     "label": "D-CO-02",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "wilson-sc-02",
+     "name": "Joe Wilson",
+     "label": "R-SC-02",
+     "party": "R",
+     "psc": false
+    },
+    {
+     "slug": "larson-ct-01",
+     "name": "John B. Larson",
+     "label": "D-CT-01",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "moolenaar-mi-02",
+     "name": "John R. Moolenaar",
+     "label": "R-MI-02",
+     "party": "R",
+     "psc": false
+    },
+    {
+     "slug": "mannion-ny-22",
+     "name": "John W. Mannion",
+     "label": "D-NY-22",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "morelle-ny-25",
+     "name": "Joseph D. Morelle",
+     "label": "D-NY-25",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "brownley-ca-26",
+     "name": "Julia Brownley",
+     "label": "D-CA-26",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "fletcher-tx-07",
+     "name": "Lizzie Fletcher",
+     "label": "D-TX-07",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "dexter-or-03",
+     "name": "Maxine Dexter",
+     "label": "D-OR-03",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "langworthy-ny-23",
+     "name": "Nicholas A. Langworthy",
+     "label": "R-NY-23",
+     "party": "R",
+     "psc": false
+    },
+    {
+     "slug": "williams-ga-05",
+     "name": "Nikema Williams",
+     "label": "D-GA-05",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "fry-sc-07",
+     "name": "Russell Fry",
+     "label": "R-SC-07",
+     "party": "R",
+     "psc": false
+    },
+    {
+     "slug": "liccardo-ca-16",
+     "name": "Sam T. Liccardo",
+     "label": "D-CA-16",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "elfreth-md-03",
+     "name": "Sarah Elfreth",
+     "label": "D-MD-03",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "moulton-ma-06",
+     "name": "Seth Moulton",
+     "label": "D-MA-06",
+     "party": "D",
+     "psc": false
+    }
+   ],
+   "dropped": [],
+   "notes": [],
+   "supporters": 96,
+   "was": 70
+  },
+  {
+   "bill": "hr3514",
+   "label": "H.R. 3514",
+   "short": "Improving Seniors' Timely Access to Care Act",
+   "goal": "health-access",
+   "added": [
+    {
+     "slug": "mejia-nj-11",
+     "name": "Analilia Mejia",
+     "label": "D-NJ-11",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "scott-ga-08",
+     "name": "Austin Scott",
+     "label": "R-GA-08",
+     "party": "R",
+     "psc": false
+    },
+    {
+     "slug": "min-ca-47",
+     "name": "Dave Min",
+     "label": "D-CA-47",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "kaptur-oh-09",
+     "name": "Marcy Kaptur",
+     "label": "D-OH-09",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "williams-ga-05",
+     "name": "Nikema Williams",
+     "label": "D-GA-05",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "torres-ca-35",
+     "name": "Norma J. Torres",
+     "label": "D-CA-35",
+     "party": "D",
+     "psc": false
+    }
+   ],
+   "dropped": [],
+   "notes": [
+    "Moved from reported to passed house.",
+    "2026-12-03: Received in the Senate and Read twice and referred to the Committee on Finance."
+   ],
+   "supporters": 315,
+   "was": 309
+  },
+  {
+   "bill": "s3442",
+   "label": "S. 3442",
+   "short": "Metastatic Breast Cancer Access to Care Act",
+   "goal": "health-access",
+   "added": [
+    {
+     "slug": "schiff-ca",
+     "name": "Adam B. Schiff",
+     "label": "D-CA",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "padilla-ca",
+     "name": "Alex Padilla",
+     "label": "D-CA",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "klobuchar-mn",
+     "name": "Amy Klobuchar",
+     "label": "D-MN",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "king-me",
+     "name": "Angus S. King, Jr.",
+     "label": "I-ME",
+     "party": "I",
+     "psc": false
+    },
+    {
+     "slug": "coons-de",
+     "name": "Christopher A. Coons",
+     "label": "D-DE",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "booker-nj",
+     "name": "Cory A. Booker",
+     "label": "D-NJ",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "markey-ma",
+     "name": "Edward J. Markey",
+     "label": "D-MA",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "reed-ri",
+     "name": "Jack Reed",
+     "label": "D-RI",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "shaheen-nh",
+     "name": "Jeanne Shaheen",
+     "label": "D-NH",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "fetterman-pa",
+     "name": "John Fetterman",
+     "label": "D-PA",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "blumenthal-ct",
+     "name": "Richard Blumenthal",
+     "label": "D-CT",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "durbin-il",
+     "name": "Richard J. Durbin",
+     "label": "D-IL",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "whitehouse-ri",
+     "name": "Sheldon Whitehouse",
+     "label": "D-RI",
+     "party": "D",
+     "psc": false
+    },
+    {
+     "slug": "baldwin-wi",
+     "name": "Tammy Baldwin",
+     "label": "D-WI",
+     "party": "D",
+     "psc": false
+    }
+   ],
+   "dropped": [],
+   "notes": [],
+   "supporters": 22,
+   "was": 8
+  },
+  {
+   "bill": "hr9340",
+   "label": "H.R. 9340",
+   "short": "Ratepayer Protection Act",
+   "goal": "data-center-ratepayers",
    "added": [],
    "dropped": [],
    "notes": [
-    "Moved from in committee to enacted."
+    "Senate: Cloture on the Motion to Proceed Rejected (57-43, 3/5 majority required) (On Cloture on the Motion to Proceed H.R. 9340, September )."
    ],
-   "supporters": 4,
-   "was": 4
+   "supporters": 43,
+   "was": 43
+  },
+  {
+   "bill": "hr5269",
+   "label": "H.R. 5269",
+   "short": "RESULTS Act",
+   "goal": "health-access",
+   "added": [
+    {
+     "slug": "sykes-oh-13",
+     "name": "Emilia Strong Sykes",
+     "label": "D-OH-13",
+     "party": "D",
+     "psc": true
+    },
+    {
+     "slug": "gallagher-ca-01",
+     "name": "James Gallagher",
+     "label": "R-CA-01",
+     "party": "R",
+     "psc": false
+    },
+    {
+     "slug": "gooden-tx-05",
+     "name": "Lance Gooden",
+     "label": "R-TX-05",
+     "party": "R",
+     "psc": false
+    },
+    {
+     "slug": "foushee-nc-04",
+     "name": "Valerie P. Foushee",
+     "label": "D-NC-04",
+     "party": "D",
+     "psc": false
+    }
+   ],
+   "dropped": [],
+   "notes": [],
+   "supporters": 134,
+   "was": 130
+  },
+  {
+   "bill": "hr3289",
+   "label": "H.R. 3289",
+   "short": "Fiscal Commission Act",
+   "goal": "fiscal-stability",
+   "added": [
+    {
+     "slug": "lalota-ny-01",
+     "name": "Nick LaLota",
+     "label": "R-NY-01",
+     "party": "R",
+     "psc": true
+    },
+    {
+     "slug": "davids-ks-03",
+     "name": "Sharice Davids",
+     "label": "D-KS-03",
+     "party": "D",
+     "psc": false
+    }
+   ],
+   "dropped": [],
+   "notes": [],
+   "supporters": 45,
+   "was": 43
+  },
+  {
+   "bill": "hr2048",
+   "label": "H.R. 2048",
+   "short": "Metastatic Breast Cancer Access to Care Act",
+   "goal": "health-access",
+   "added": [
+    {
+     "slug": "grothman-wi-06",
+     "name": "Glenn Grothman",
+     "label": "R-WI-06",
+     "party": "R",
+     "psc": false
+    },
+    {
+     "slug": "liccardo-ca-16",
+     "name": "Sam T. Liccardo",
+     "label": "D-CA-16",
+     "party": "D",
+     "psc": false
+    }
+   ],
+   "dropped": [],
+   "notes": [],
+   "supporters": 274,
+   "was": 272
+  },
+  {
+   "bill": "hr1464",
+   "label": "H.R. 1464",
+   "short": "MODERN WIC Act",
+   "goal": "family-costs",
+   "added": [
+    {
+     "slug": "sorensen-il-17",
+     "name": "Eric Sorensen",
+     "label": "D-IL-17",
+     "party": "D",
+     "psc": false
+    }
+   ],
+   "dropped": [],
+   "notes": [],
+   "supporters": 82,
+   "was": 81
+  },
+  {
+   "bill": "hr7116",
+   "label": "H.R. 7116",
+   "short": "SEPSIS Act",
+   "goal": "health-access",
+   "added": [
+    {
+     "slug": "ocasio-cortez-ny-14",
+     "name": "Alexandria Ocasio-Cortez",
+     "label": "D-NY-14",
+     "party": "D",
+     "psc": false
+    }
+   ],
+   "dropped": [],
+   "notes": [],
+   "supporters": 9,
+   "was": 8
   }
  ],
- "tiers": [],
+ "tiers": [
+  {
+   "slug": "graham-nordone-sc",
+   "name": "Darline Graham",
+   "label": "R-SC",
+   "party": "R",
+   "psc": false,
+   "was": "C",
+   "now": "B",
+   "top": "Restore surface transportation funding to FY2026 levels in the FY2027 THUD bill (highways, airports, transit)."
+  },
+  {
+   "slug": "blair-ga-13",
+   "name": "Everton Blair Jr.",
+   "label": "D-GA-13",
+   "party": "D",
+   "psc": false,
+   "was": "C",
+   "now": "B",
+   "top": "Cosponsor H.R. 3694 (VALID Act). It is waiting in Financial Services, where you sit."
+  },
+  {
+   "slug": "hern-ok",
+   "name": "Kevin Hern",
+   "label": "R-OK",
+   "party": "R",
+   "psc": false,
+   "was": "B",
+   "now": "C",
+   "top": "Use your remaining weeks to press for a vote on H.R. 3514 (Improving Seniors' Timely Access to Care Act) before January 3, 2027."
+  },
+  {
+   "slug": "kelly-pa-16",
+   "name": "Mike Kelly",
+   "label": "R-PA-16",
+   "party": "R",
+   "psc": false,
+   "was": "B",
+   "now": "C",
+   "top": "Press for a markup of H.R. 2036 (Credit for Caring Act) in Ways and Means, where you sit."
+  }
+ ],
  "elections": [],
- "joined": [],
- "left": [],
+ "joined": [
+  {
+   "slug": "tedford-ok-01",
+   "name": "Mark Tedford",
+   "label": "R-OK-01",
+   "party": "R",
+   "psc": false
+  },
+  {
+   "slug": "brown-oh",
+   "name": "Sherrod Brown",
+   "label": "D-OH",
+   "party": "D",
+   "psc": false
+  }
+ ],
+ "left": [
+  {
+   "name": "H001104"
+  },
+  {
+   "name": "A000383"
+  },
+  {
+   "name": "G000585"
+  },
+  {
+   "name": "B000825"
+  }
+ ],
  "totals": {
-  "cosponsors_added": 0,
+  "cosponsors_added": 56,
   "cosponsors_dropped": 0,
-  "bills_changed": 1,
-  "tier_changes": 0
+  "bills_changed": 9,
+  "tier_changes": 4
  }
 }

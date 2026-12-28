@@ -2,18 +2,18 @@
 
 Senator for UT · 16 years in the Senate
 
-**Priority tier A** · leverage score 55 (rank 66 of 100 in the Senate) · supports 3 of 5 caucus bills in their chamber
+**Priority tier A** · leverage score 55 (rank 70 of 100 in the Senate) · supports 3 of 5 caucus bills in their chamber
 
 **Committees:** Energy and Natural Resources (Chairman); Foreign Relations; Budget; Judiciary
 
 ## Top actions
 
-1. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 65_  
+1. **Help find the 5 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Alex Padilla (D-CA), Sen. Adam B. Schiff (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 65_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 2. **Introduce a Senate companion to H.R. 4642 (Fiscal Contingency Preparedness Act) with Sen. Alex Padilla (D-CA).** _Stabilize the national debt · [H.R. 4642](https://www.congress.gov/bill/119th-congress/house-bill/4642) · priority 50_  
    There is no Senate version yet, and you sit on Budget (likely committee of jurisdiction). The House bill is reported by committee, waiting for a floor vote with 23 sponsors and cosponsors (12 R, 11 D, 10 PSC).
 3. **Introduce a Senate companion to H.R. 3289 (Fiscal Commission Act) with Sen. Alex Padilla (D-CA).** _Stabilize the national debt · [H.R. 3289](https://www.congress.gov/bill/119th-congress/house-bill/3289) · priority 40_  
-   There is no Senate version yet, and you sit on Budget (likely committee of jurisdiction). The House bill is in committee with 43 sponsors and cosponsors (22 R, 21 D, 13 PSC).
+   There is no Senate version yet, and you sit on Budget (likely committee of jurisdiction). The House bill is in committee with 45 sponsors and cosponsors (23 R, 22 D, 14 PSC).
 4. **Introduce a Senate companion to H.R. 222 (Sustainable Budget Act) with Sen. Alex Padilla (D-CA).** _Stabilize the national debt · [H.R. 222](https://www.congress.gov/bill/119th-congress/house-bill/222) · priority 40_  
    There is no Senate version yet, and you sit on Budget (likely committee of jurisdiction). The House bill is in committee with 8 sponsors and cosponsors (6 R, 2 D, 5 PSC).
 5. **Introduce a Senate companion to H.R. 2979 (BUILD Act for police and fire facilities) with Sen. Alex Padilla (D-CA).** _Rebuild roads, transit and first-responder facilities · [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) · priority 40_  
@@ -29,9 +29,9 @@ Senator for UT · 16 years in the Senate
 
 **H.R. 9340, Ratepayer Protection Act: Keep data center power costs off household bills**
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
-- 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
+- 43 members back it: 35 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 5 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -45,7 +45,7 @@ Senator for UT · 16 years in the Senate
 
 **H.R. 3289, Fiscal Commission Act: Stabilize the national debt**
 - Creates a congressionally led bipartisan commission to propose ways to stabilize the debt.
-- 43 members back it: 22 Republicans and 21 Democrats, including 13 Problem Solvers.
+- 45 members back it: 23 Republicans and 22 Democrats, including 14 Problem Solvers.
 - 1 of your UT colleagues is on it: Blake D. Moore.
 
 ## Position on each goal
@@ -76,4 +76,4 @@ Senator for UT · 16 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-28 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

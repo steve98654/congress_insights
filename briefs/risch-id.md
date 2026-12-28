@@ -2,22 +2,22 @@
 
 Senator for ID · 18 years in the Senate
 
-**Priority tier B** · leverage score 32 (rank 99 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
+**Priority tier B** · leverage score 32 (rank 98 of 100 in the Senate) · supports 1 of 5 caucus bills in their chamber
 
 **Committees:** Energy and Natural Resources; Foreign Relations (Chairman); Small Business and Entrepreneurship; Ethics; Intelligence; United States Senate Caucus on International Narcotics Control
 
 ## Top actions
 
-1. **Help find the 3 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 65_  
+1. **Help find the 5 votes H.R. 9340 still needs: start with Sen. Ruben Gallego (D-AZ), Sen. Mark Kelly (D-AZ), Sen. Alex Padilla (D-CA).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 65_  
    You voted yes on cloture. These no votes are your home-state or committee colleagues.
 
 ## Talking points
 
 **H.R. 9340, Ratepayer Protection Act: Keep data center power costs off household bills**
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
-- 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
+- 43 members back it: 35 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 5 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted yea.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -42,7 +42,7 @@ Senator for ID · 18 years in the Senate
 
 - [Sen. Christopher A. Coons (D-DE)](coons-de.md): shared committees: Ethics, Foreign Relations, Small Business and Entrepreneurship
 - [Sen. Jeanne Shaheen (D-NH)](shaheen-nh.md): shared committees: Ethics, Foreign Relations, Small Business and Entrepreneurship
-- [Sen. Martin Heinrich (D-NM)](heinrich-nm.md): shared committees: Intelligence, Energy and Natural Resources
+- [Sen. Angus S. King, Jr. (I-ME)](king-me.md): shared committees: Intelligence, Energy and Natural Resources
 
 ## Sources
 
@@ -50,4 +50,4 @@ Senator for ID · 18 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-28 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

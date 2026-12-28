@@ -2,14 +2,14 @@
 
 Representative for PA-01 · 10 years in the House · Problem Solvers Caucus Cochair in the 119th Congress
 
-**Priority tier A** · leverage score 89 (rank 7 of 439 in the House) · supports 19 of 20 caucus bills in their chamber
+**Priority tier A** · leverage score 89 (rank 8 of 437 in the House) · supports 19 of 20 caucus bills in their chamber
 
 **Committees:** Ways and Means; Intelligence
 
 ## Top actions
 
 1. **Ask Rep. Tim Walberg, chair of Education and Workforce, to mark up H.R. 1464 (MODERN WIC Act).** _Cut costs for caregivers and young families · [H.R. 1464](https://www.congress.gov/bill/119th-congress/house-bill/1464) · priority 90_  
-   You lead the bill. It has 81 sponsors and cosponsors (10 R, 71 D, 16 PSC) and has not had a committee vote.
+   You lead the bill. It has 82 sponsors and cosponsors (10 R, 72 D, 16 PSC) and has not had a committee vote.
 2. **Ask Rep. Jim Jordan, chair of Judiciary, to mark up H.J.Res. 4 (Filibuster amendment).** _Protect the Senate filibuster · [H.J.Res. 4](https://www.congress.gov/bill/119th-congress/house-joint-resolution/4) · priority 90_  
    You lead the bill. It has 5 sponsors and cosponsors (2 R, 3 D, 4 PSC) and has not had a committee vote.
 3. **Ask Rep. Jim Jordan, chair of Judiciary, to mark up H.R. 10380 (Independent Commissions Act).** _End partisan gerrymandering · [H.R. 10380](https://www.congress.gov/bill/119th-congress/house-bill/10380) · priority 90_  
@@ -29,7 +29,7 @@ Representative for PA-01 · 10 years in the House · Problem Solvers Caucus Coch
 
 **H.R. 1464, MODERN WIC Act: Cut costs for caregivers and young families**
 - Lets families complete WIC certification and receive benefits remotely.
-- 81 members back it: 10 Republicans and 71 Democrats, including 16 Problem Solvers.
+- 82 members back it: 10 Republicans and 72 Democrats, including 16 Problem Solvers.
 - 5 of your PA colleagues are on it: Robert P. Bresnahan, Jr., Madeleine Dean, Dwight Evans and others.
 - Your record: sponsor.
 
@@ -72,4 +72,4 @@ Representative for PA-01 · 10 years in the House · Problem Solvers Caucus Coch
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-28 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

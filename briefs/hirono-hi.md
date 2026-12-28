@@ -9,7 +9,7 @@ Senator for HI · 14 years in the Senate
 ## Top actions
 
 1. **Name the changes that would get your vote on H.R. 9340 (Ratepayer Protection Act).** _Keep data center power costs off household bills · [H.R. 9340](https://www.congress.gov/bill/119th-congress/house-bill/9340) · priority 85_  
-   You voted no on cloture. It passed the House 417-3 and needs 3 more votes in the Senate.
+   You voted no on cloture. It passed the House 417-3 and needs 5 more votes in the Senate.
 2. **Introduce a Senate companion to H.R. 3694 (VALID Act) with Sen. Jim Banks (R-IN).** _Lower housing and home energy costs · [H.R. 3694](https://www.congress.gov/bill/119th-congress/house-bill/3694) · priority 40_  
    There is no Senate version yet, and you sit on Veterans' Affairs (likely committee of jurisdiction). The House bill is in committee with 95 sponsors and cosponsors (37 R, 58 D, 20 PSC).
 3. **Introduce a Senate companion to H.R. 2979 (BUILD Act for police and fire facilities) with Sen. Mike Lee (R-UT).** _Rebuild roads, transit and first-responder facilities · [H.R. 2979](https://www.congress.gov/bill/119th-congress/house-bill/2979) · priority 40_  
@@ -29,9 +29,9 @@ Senator for HI · 14 years in the Senate
 
 **H.R. 9340, Ratepayer Protection Act: Keep data center power costs off household bills**
 - Directs state regulators to consider standards making large-load customers such as data centers cover the full cost of new generation, transmission and distribution.
-- 43 members back it: 36 Republicans and 7 Democrats, including 10 Problem Solvers.
+- 43 members back it: 35 Republicans and 7 Democrats, including 10 Problem Solvers.
 - It passed the House 417-3.
-- It is 3 votes short of 60 in the Senate.
+- It is 5 votes short of 60 in the Senate.
 - CBO published a cost estimate on 2026-09-09 (as ordered reported by the House Committee on Energy and Commerce on July 21, 2026).
 - Your record: voted nay.
 - [CBO cost estimate](https://www.cbo.gov/publication/62762)
@@ -73,4 +73,4 @@ Senator for HI · 14 years in the Senate
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-28 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._

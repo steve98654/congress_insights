@@ -444,6 +444,162 @@
    "party": "D",
    "state": "VA",
    "date": "2026-10-26"
+  },
+  {
+   "bioguide": "S001223",
+   "party": "D",
+   "state": "OH",
+   "date": "2026-11-17"
+  },
+  {
+   "bioguide": "M001194",
+   "party": "R",
+   "state": "MI",
+   "date": "2026-11-17"
+  },
+  {
+   "bioguide": "E000301",
+   "party": "D",
+   "state": "MD",
+   "date": "2026-11-17"
+  },
+  {
+   "bioguide": "C001103",
+   "party": "R",
+   "state": "GA",
+   "date": "2026-11-18"
+  },
+  {
+   "bioguide": "W000795",
+   "party": "R",
+   "state": "SC",
+   "date": "2026-11-18"
+  },
+  {
+   "bioguide": "D000635",
+   "party": "D",
+   "state": "OR",
+   "date": "2026-11-18"
+  },
+  {
+   "bioguide": "F000478",
+   "party": "R",
+   "state": "SC",
+   "date": "2026-11-24"
+  },
+  {
+   "bioguide": "S001200",
+   "party": "D",
+   "state": "FL",
+   "date": "2026-11-24"
+  },
+  {
+   "bioguide": "H001086",
+   "party": "R",
+   "state": "TN",
+   "date": "2026-11-30"
+  },
+  {
+   "bioguide": "L000607",
+   "party": "D",
+   "state": "CA",
+   "date": "2026-11-30"
+  },
+  {
+   "bioguide": "L000600",
+   "party": "R",
+   "state": "NY",
+   "date": "2026-12-04"
+  },
+  {
+   "bioguide": "N000191",
+   "party": "D",
+   "state": "CO",
+   "date": "2026-12-04"
+  },
+  {
+   "bioguide": "F000459",
+   "party": "R",
+   "state": "TN",
+   "date": "2026-12-14"
+  },
+  {
+   "bioguide": "W000808",
+   "party": "D",
+   "state": "FL",
+   "date": "2026-12-14"
+  },
+  {
+   "bioguide": "W000831",
+   "party": "D",
+   "state": "VA",
+   "date": "2026-12-21"
+  },
+  {
+   "bioguide": "M001231",
+   "party": "D",
+   "state": "NY",
+   "date": "2026-12-21"
+  },
+  {
+   "bioguide": "L000557",
+   "party": "D",
+   "state": "CT",
+   "date": "2026-12-21"
+  },
+  {
+   "bioguide": "W000788",
+   "party": "D",
+   "state": "GA",
+   "date": "2026-12-21"
+  },
+  {
+   "bioguide": "M001196",
+   "party": "D",
+   "state": "MA",
+   "date": "2026-12-21"
+  },
+  {
+   "bioguide": "P000617",
+   "party": "D",
+   "state": "MA",
+   "date": "2026-12-21"
+  },
+  {
+   "bioguide": "B001285",
+   "party": "D",
+   "state": "CA",
+   "date": "2026-12-21"
+  },
+  {
+   "bioguide": "R000621",
+   "party": "D",
+   "state": "WA",
+   "date": "2026-12-21"
+  },
+  {
+   "bioguide": "F000468",
+   "party": "D",
+   "state": "TX",
+   "date": "2026-12-21"
+  },
+  {
+   "bioguide": "T000487",
+   "party": "D",
+   "state": "HI",
+   "date": "2026-12-21"
+  },
+  {
+   "bioguide": "B001326",
+   "party": "D",
+   "state": "OR",
+   "date": "2026-12-21"
+  },
+  {
+   "bioguide": "M001206",
+   "party": "D",
+   "state": "NY",
+   "date": "2026-12-21"
   }
  ],
  "cosponsors_complete": true,
@@ -456,6 +612,6 @@
  "policy_area": "Crime and Law Enforcement",
  "status": "in_committee",
  "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3562.xml",
- "fetched": "2026-11-04",
+ "fetched": "2026-12-28",
  "fetched_via": "govinfo BILLSTATUS XML"
 }

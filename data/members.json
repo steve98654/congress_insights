@@ -1304,7 +1304,7 @@
   "title": "Sen.",
   "voting": true,
   "first_served": "2024-12-09",
-  "years_in_chamber": 2.0,
+  "years_in_chamber": 2.1,
   "term_end": "2031-01-03",
   "senate_class": 1,
   "leadership": [],
@@ -2294,7 +2294,7 @@
   "voting": true,
   "first_served": "2025-01-21",
   "years_in_chamber": 1.9,
-  "term_end": "2026-11-03",
+  "term_end": "2029-01-03",
   "senate_class": 3,
   "leadership": [],
   "floor_leader": false,
@@ -4877,7 +4877,7 @@
    {
     "code": "SSHR11",
     "name": "Senate Committee on Health, Education, Labor, and Pensions: Employment and Workplace Safety",
-    "rank": 8,
+    "rank": 7,
     "side": "majority",
     "title": "Ex Officio",
     "parent": "SSHR"
@@ -4885,7 +4885,7 @@
    {
     "code": "SSHR12",
     "name": "Senate Committee on Health, Education, Labor, and Pensions: Primary Health and Retirement Security",
-    "rank": 10,
+    "rank": 9,
     "side": "majority",
     "title": "Ex Officio",
     "parent": "SSHR"
@@ -5060,7 +5060,7 @@
    "opensecrets": "N00026823"
   },
   "contact": {
-   "url": "https://www.kennedy.senate.gov/public",
+   "url": "https://www.kennedy.senate.gov",
    "phone": "202-224-4623",
    "office": "437 Russell Senate Office Building Washington DC 20510",
    "x": "SenJohnKennedy"
@@ -5082,7 +5082,7 @@
   "title": "Sen.",
   "voting": true,
   "first_served": "2013-07-16",
-  "years_in_chamber": 13.4,
+  "years_in_chamber": 13.5,
   "term_end": "2027-01-03",
   "senate_class": 2,
   "leadership": [],
@@ -5472,7 +5472,7 @@
    "opensecrets": "N00053033"
   },
   "contact": {
-   "url": "https://www.alsobrooks.senate.gov",
+   "url": "https://alsobrooks.senate.gov",
    "phone": "202-224-4524",
    "office": "374 Russell Senate Office Building Washington DC 20510",
    "x": null
@@ -5719,7 +5719,7 @@
    {
     "code": "SSAP18",
     "name": "Senate Committee on Appropriations: Departments of Labor, Health and Human Services, and Education, and Related Agencies",
-    "rank": 9,
+    "rank": 10,
     "side": "majority",
     "title": "Ex Officio",
     "parent": "SSAP"
@@ -5727,7 +5727,7 @@
    {
     "code": "SSAP22",
     "name": "Senate Committee on Appropriations: Energy and Water Development",
-    "rank": 9,
+    "rank": 10,
     "side": "majority",
     "title": "Ex Officio",
     "parent": "SSAP"
@@ -5735,7 +5735,7 @@
    {
     "code": "SSAP23",
     "name": "Senate Committee on Appropriations: Financial Services and General Government",
-    "rank": 5,
+    "rank": 6,
     "side": "majority",
     "title": "Ex Officio",
     "parent": "SSAP"
@@ -8620,7 +8620,7 @@
   "title": "Sen.",
   "voting": true,
   "first_served": "2013-10-31",
-  "years_in_chamber": 13.1,
+  "years_in_chamber": 13.2,
   "term_end": "2027-01-03",
   "senate_class": 2,
   "leadership": [
@@ -8765,7 +8765,7 @@
   "title": "Sen.",
   "voting": true,
   "first_served": "2024-12-09",
-  "years_in_chamber": 2.0,
+  "years_in_chamber": 2.1,
   "term_end": "2031-01-03",
   "senate_class": 1,
   "leadership": [],
@@ -9644,23 +9644,23 @@
   }
  },
  {
-  "bioguide": "H001104",
-  "slug": "husted-oh",
-  "name": "Jon Husted",
-  "first": "Jon",
-  "last": "Husted",
+  "bioguide": "B000944",
+  "slug": "brown-oh",
+  "name": "Sherrod Brown",
+  "first": "Sherrod",
+  "last": "Brown",
   "chamber": "senate",
   "state": "OH",
   "district": null,
   "seat": "OH",
-  "party": "R",
-  "caucus": "R",
-  "label": "R-OH",
+  "party": "D",
+  "caucus": "D",
+  "label": "D-OH",
   "title": "Sen.",
   "voting": true,
-  "first_served": "2025-01-21",
-  "years_in_chamber": 1.9,
-  "term_end": "2026-11-03",
+  "first_served": "2007-01-04",
+  "years_in_chamber": 20.0,
+  "term_end": "2029-01-03",
   "senate_class": 3,
   "leadership": [],
   "floor_leader": false,
@@ -9673,133 +9673,17 @@
    "source": null,
    "as_of": "2026-11-04"
   },
-  "committees": [
-   {
-    "code": "SSAP",
-    "name": "Senate Committee on Appropriations",
-    "rank": 14,
-    "side": "majority"
-   },
-   {
-    "code": "SSEV",
-    "name": "Senate Committee on Environment and Public Works",
-    "rank": 9,
-    "side": "majority"
-   },
-   {
-    "code": "SSHR",
-    "name": "Senate Committee on Health, Education, Labor, and Pensions",
-    "rank": 10,
-    "side": "majority"
-   },
-   {
-    "code": "SSSB",
-    "name": "Senate Committee on Small Business and Entrepreneurship",
-    "rank": 10,
-    "side": "majority"
-   },
-   {
-    "code": "SPAG",
-    "name": "Senate Special Committee on Aging",
-    "rank": 7,
-    "side": "majority"
-   }
-  ],
-  "subcommittees": [
-   {
-    "code": "SSAP01",
-    "name": "Senate Committee on Appropriations: Agriculture, Rural Development, Food and Drug Administration, and Related Agencies",
-    "rank": 8,
-    "side": "majority",
-    "parent": "SSAP"
-   },
-   {
-    "code": "SSAP17",
-    "name": "Senate Committee on Appropriations: Department of Interior, Environment, and Related Agencies",
-    "rank": 7,
-    "side": "majority",
-    "parent": "SSAP"
-   },
-   {
-    "code": "SSAP18",
-    "name": "Senate Committee on Appropriations: Departments of Labor, Health and Human Services, and Education, and Related Agencies",
-    "rank": 8,
-    "side": "majority",
-    "parent": "SSAP"
-   },
-   {
-    "code": "SSAP23",
-    "name": "Senate Committee on Appropriations: Financial Services and General Government",
-    "rank": 4,
-    "side": "majority",
-    "parent": "SSAP"
-   },
-   {
-    "code": "SSAP08",
-    "name": "Senate Committee on Appropriations: Legislative Branch",
-    "rank": 3,
-    "side": "majority",
-    "parent": "SSAP"
-   },
-   {
-    "code": "SSAP20",
-    "name": "Senate Committee on Appropriations: State, Foreign Operations, and Related Programs",
-    "rank": 7,
-    "side": "majority",
-    "parent": "SSAP"
-   },
-   {
-    "code": "SSEV09",
-    "name": "Senate Committee on Environment and Public Works: Chemical Safety, Waste Management, Environmental Justice, and Regulatory Oversight",
-    "rank": 4,
-    "side": "majority",
-    "parent": "SSEV"
-   },
-   {
-    "code": "SSEV10",
-    "name": "Senate Committee on Environment and Public Works: Clean Air, Climate, and Nuclear Innovation and Safety",
-    "rank": 7,
-    "side": "majority",
-    "parent": "SSEV"
-   },
-   {
-    "code": "SSEV15",
-    "name": "Senate Committee on Environment and Public Works: Fisheries, Water, and Wildlife",
-    "rank": 6,
-    "side": "majority",
-    "parent": "SSEV"
-   },
-   {
-    "code": "SSHR09",
-    "name": "Senate Committee on Health, Education, Labor, and Pensions: Education and the American Family",
-    "rank": 6,
-    "side": "majority",
-    "parent": "SSHR"
-   },
-   {
-    "code": "SSHR11",
-    "name": "Senate Committee on Health, Education, Labor, and Pensions: Employment and Workplace Safety",
-    "rank": 6,
-    "side": "majority",
-    "parent": "SSHR"
-   },
-   {
-    "code": "SSHR12",
-    "name": "Senate Committee on Health, Education, Labor, and Pensions: Primary Health and Retirement Security",
-    "rank": 7,
-    "side": "majority",
-    "parent": "SSHR"
-   }
-  ],
+  "committees": [],
+  "subcommittees": [],
   "ids": {
-   "lis": "S438",
-   "govtrack": 457032,
-   "opensecrets": null
+   "lis": "S307",
+   "govtrack": 400050,
+   "opensecrets": "N00003535"
   },
   "contact": {
-   "url": "https://www.husted.senate.gov",
-   "phone": "202-224-3353",
-   "office": "304 Russell Senate Office Building Washington DC 20510",
+   "url": null,
+   "phone": null,
+   "office": null,
    "x": null
   }
  },
@@ -9943,11 +9827,11 @@
   }
  },
  {
-  "bioguide": "A000383",
-  "slug": "armstrong-ok",
-  "name": "Alan Armstrong",
-  "first": "Alan",
-  "last": "Armstrong",
+  "bioguide": "H001082",
+  "slug": "hern-ok",
+  "name": "Kevin Hern",
+  "first": "Kevin",
+  "last": "Hern",
   "chamber": "senate",
   "state": "OK",
   "district": null,
@@ -9957,61 +9841,55 @@
   "label": "R-OK",
   "title": "Sen.",
   "voting": true,
-  "first_served": "2026-03-24",
-  "years_in_chamber": 0.8,
+  "first_served": "2026-11-30",
+  "years_in_chamber": 0.1,
   "term_end": "2027-01-03",
   "senate_class": 2,
   "leadership": [],
   "floor_leader": false,
   "psc": null,
   "election": {
-   "status": "retiring",
-   "detail": "Appointed interim senator; not running for the seat",
+   "status": "seeking_other_office",
+   "detail": "Running for U.S. Senate",
    "departing": true,
    "up_in_2026": true,
-   "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
+   "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
    "as_of": "2026-11-04"
   },
   "committees": [
    {
-    "code": "SSHR",
-    "name": "Senate Committee on Health, Education, Labor, and Pensions",
-    "rank": 12,
-    "side": "majority"
-   },
-   {
-    "code": "SLIA",
-    "name": "Senate Committee on Indian Affairs",
-    "rank": 6,
+    "code": "HSWM",
+    "name": "House Committee on Ways and Means",
+    "rank": 10,
     "side": "majority"
    }
   ],
   "subcommittees": [
    {
-    "code": "SSHR11",
-    "name": "Senate Committee on Health, Education, Labor, and Pensions: Employment and Workplace Safety",
-    "rank": 7,
+    "code": "HSWM02",
+    "name": "House Committee on Ways and Means: Health",
+    "rank": 5,
     "side": "majority",
-    "parent": "SSHR"
+    "parent": "HSWM"
    },
    {
-    "code": "SSHR12",
-    "name": "Senate Committee on Health, Education, Labor, and Pensions: Primary Health and Retirement Security",
-    "rank": 9,
+    "code": "HSWM05",
+    "name": "House Committee on Ways and Means: Tax",
+    "rank": 4,
     "side": "majority",
-    "parent": "SSHR"
+    "parent": "HSWM"
    }
   ],
   "ids": {
-   "lis": "S440",
-   "govtrack": 457040,
-   "opensecrets": null
+   "lis": "S442",
+   "govtrack": 412748,
+   "opensecrets": "N00040829"
   },
   "contact": {
-   "url": "https://www.armstrong.senate.gov",
+   "url": "https://www.hern.senate.gov",
    "phone": "202-224-4721",
-   "office": "330 Hart Senate Office Building Washington DC 20510",
-   "x": null
+   "office": "142 Hart Senate Office Building Washington DC 20510",
+   "x": "repkevinhern"
   }
  },
  {
@@ -10681,7 +10559,7 @@
    "opensecrets": "N00050244"
   },
   "contact": {
-   "url": "https://www.mccormick.senate.gov",
+   "url": "https://mccormick.senate.gov",
    "phone": "202-224-6324",
    "office": "702 Hart Senate Office Building Washington DC 20510",
    "x": null
@@ -11061,7 +10939,7 @@
   "title": "Sen.",
   "voting": true,
   "first_served": "2026-07-14",
-  "years_in_chamber": 0.4,
+  "years_in_chamber": 0.5,
   "term_end": "2027-01-03",
   "senate_class": 2,
   "leadership": [],
@@ -11075,8 +10953,125 @@
    "source": null,
    "as_of": "2026-11-04"
   },
-  "committees": [],
-  "subcommittees": [],
+  "committees": [
+   {
+    "code": "SSAP",
+    "name": "Senate Committee on Appropriations",
+    "rank": 15,
+    "side": "majority"
+   },
+   {
+    "code": "SSEV",
+    "name": "Senate Committee on Environment and Public Works",
+    "rank": 10,
+    "side": "majority"
+   },
+   {
+    "code": "SSBU",
+    "name": "Senate Committee on the Budget",
+    "rank": 11,
+    "side": "majority"
+   },
+   {
+    "code": "SSJU",
+    "name": "Senate Committee on the Judiciary",
+    "rank": 12,
+    "side": "majority"
+   }
+  ],
+  "subcommittees": [
+   {
+    "code": "SSAP16",
+    "name": "Senate Committee on Appropriations: Commerce, Justice, Science, and Related Agencies",
+    "rank": 9,
+    "side": "majority",
+    "parent": "SSAP"
+   },
+   {
+    "code": "SSAP18",
+    "name": "Senate Committee on Appropriations: Departments of Labor, Health and Human Services, and Education, and Related Agencies",
+    "rank": 9,
+    "side": "majority",
+    "parent": "SSAP"
+   },
+   {
+    "code": "SSAP22",
+    "name": "Senate Committee on Appropriations: Energy and Water Development",
+    "rank": 9,
+    "side": "majority",
+    "parent": "SSAP"
+   },
+   {
+    "code": "SSAP23",
+    "name": "Senate Committee on Appropriations: Financial Services and General Government",
+    "rank": 5,
+    "side": "majority",
+    "parent": "SSAP"
+   },
+   {
+    "code": "SSAP19",
+    "name": "Senate Committee on Appropriations: Military Construction, Veterans Affairs, and Related Agencies",
+    "rank": 9,
+    "side": "majority",
+    "parent": "SSAP"
+   },
+   {
+    "code": "SSAP24",
+    "name": "Senate Committee on Appropriations: Transportation, Housing and Urban Development, and Related Agencies",
+    "rank": 9,
+    "side": "majority",
+    "parent": "SSAP"
+   },
+   {
+    "code": "SSEV09",
+    "name": "Senate Committee on Environment and Public Works: Chemical Safety, Waste Management, Environmental Justice, and Regulatory Oversight",
+    "rank": 5,
+    "side": "majority",
+    "parent": "SSEV"
+   },
+   {
+    "code": "SSEV10",
+    "name": "Senate Committee on Environment and Public Works: Clean Air, Climate, and Nuclear Innovation and Safety",
+    "rank": 8,
+    "side": "majority",
+    "parent": "SSEV"
+   },
+   {
+    "code": "SSEV08",
+    "name": "Senate Committee on Environment and Public Works: Transportation and Infrastructure",
+    "rank": 8,
+    "side": "majority",
+    "parent": "SSEV"
+   },
+   {
+    "code": "SSJU04",
+    "name": "Senate Committee on the Judiciary: Border Security and Immigration",
+    "rank": 7,
+    "side": "majority",
+    "parent": "SSJU"
+   },
+   {
+    "code": "SSJU22",
+    "name": "Senate Committee on the Judiciary: Crime and Counterterrorism",
+    "rank": 6,
+    "side": "majority",
+    "parent": "SSJU"
+   },
+   {
+    "code": "SSJU25",
+    "name": "Senate Committee on the Judiciary: Federal Courts, Oversight, Agency Action, and Federal Rights",
+    "rank": 6,
+    "side": "majority",
+    "parent": "SSJU"
+   },
+   {
+    "code": "SSJU28",
+    "name": "Senate Committee on the Judiciary: Privacy, Technology, and the Law",
+    "rank": 6,
+    "side": "majority",
+    "parent": "SSJU"
+   }
+  ],
   "ids": {
    "lis": "S441",
    "govtrack": 457044,
@@ -13727,7 +13722,7 @@
    {
     "code": "SSEV09",
     "name": "Senate Committee on Environment and Public Works: Chemical Safety, Waste Management, Environmental Justice, and Regulatory Oversight",
-    "rank": 5,
+    "rank": 6,
     "side": "majority",
     "title": "Ex Officio",
     "parent": "SSEV"
@@ -13735,7 +13730,7 @@
    {
     "code": "SSEV10",
     "name": "Senate Committee on Environment and Public Works: Clean Air, Climate, and Nuclear Innovation and Safety",
-    "rank": 8,
+    "rank": 9,
     "side": "majority",
     "title": "Ex Officio",
     "parent": "SSEV"
@@ -13751,7 +13746,7 @@
    {
     "code": "SSEV08",
     "name": "Senate Committee on Environment and Public Works: Transportation and Infrastructure",
-    "rank": 8,
+    "rank": 9,
     "side": "majority",
     "title": "Ex Officio",
     "parent": "SSEV"
@@ -13785,7 +13780,7 @@
   "title": "Sen.",
   "voting": true,
   "first_served": "2025-01-14",
-  "years_in_chamber": 1.9,
+  "years_in_chamber": 2.0,
   "term_end": "2031-01-03",
   "senate_class": 1,
   "leadership": [],
@@ -15600,7 +15595,7 @@
    {
     "code": "HSFA07",
     "name": "House Committee on Foreign Affairs: Western Hemisphere",
-    "rank": 4,
+    "rank": 2,
     "side": "minority",
     "parent": "HSFA"
    },
@@ -15903,7 +15898,7 @@
    "url": "https://grijalva.house.gov",
    "phone": "202-225-2435",
    "office": "1203 Longworth House Office Building Washington DC 20515-0307",
-   "x": null
+   "x": "rep_grijalva"
   }
  },
  {
@@ -15996,7 +15991,7 @@
    "url": "https://hamadeh.house.gov",
    "phone": "202-225-4576",
    "office": "1722 Longworth House Office Building Washington DC 20515-0308",
-   "x": null
+   "x": "RepAbeHamadeh"
   }
  },
  {
@@ -16102,7 +16097,7 @@
   "title": "Rep.",
   "voting": true,
   "first_served": "2026-06-10",
-  "years_in_chamber": 0.5,
+  "years_in_chamber": 0.6,
   "term_end": "2027-01-03",
   "senate_class": null,
   "leadership": [],
@@ -16146,7 +16141,7 @@
    "url": "https://gallagher.house.gov/",
    "phone": "202-225-3076",
    "office": "408 Cannon House Office Building Washington DC 20515-0501",
-   "x": null
+   "x": "RepGallagherCA1"
   }
  },
  {
@@ -18317,7 +18312,7 @@
   "title": "Rep.",
   "voting": true,
   "first_served": "2009-07-16",
-  "years_in_chamber": 17.4,
+  "years_in_chamber": 17.5,
   "term_end": "2027-01-03",
   "senate_class": null,
   "leadership": [],
@@ -18723,9 +18718,8 @@
    {
     "code": "HSFA13",
     "name": "House Committee on Foreign Affairs: Middle East and North Africa",
-    "rank": 1,
+    "rank": 2,
     "side": "minority",
-    "title": "Ranking Member",
     "parent": "HSFA"
    }
   ],
@@ -18807,93 +18801,6 @@
    "phone": "202-225-3201",
    "office": "108 Cannon House Office Building Washington DC 20515-0533",
    "x": "RepPeteAguilar"
-  }
- },
- {
-  "bioguide": "G000585",
-  "slug": "gomez-ca-34",
-  "name": "Jimmy Gomez",
-  "first": "Jimmy",
-  "last": "Gomez",
-  "chamber": "house",
-  "state": "CA",
-  "district": 34,
-  "seat": "CA-34",
-  "party": "D",
-  "caucus": "D",
-  "label": "D-CA-34",
-  "title": "Rep.",
-  "voting": true,
-  "first_served": "2017-07-11",
-  "years_in_chamber": 9.5,
-  "term_end": "2027-01-03",
-  "senate_class": null,
-  "leadership": [],
-  "floor_leader": false,
-  "psc": null,
-  "election": {
-   "status": "up_for_reelection",
-   "detail": "",
-   "departing": false,
-   "up_in_2026": true,
-   "source": null,
-   "as_of": "2026-11-04"
-  },
-  "committees": [
-   {
-    "code": "HSWM",
-    "name": "House Committee on Ways and Means",
-    "rank": 16,
-    "side": "minority"
-   },
-   {
-    "code": "HLIG",
-    "name": "House Permanent Select Committee on Intelligence",
-    "rank": 9,
-    "side": "minority"
-   }
-  ],
-  "subcommittees": [
-   {
-    "code": "HSWM05",
-    "name": "House Committee on Ways and Means: Tax",
-    "rank": 5,
-    "side": "minority",
-    "parent": "HSWM"
-   },
-   {
-    "code": "HSWM03",
-    "name": "House Committee on Ways and Means: Work and Welfare",
-    "rank": 5,
-    "side": "minority",
-    "parent": "HSWM"
-   },
-   {
-    "code": "HLIG01",
-    "name": "House Permanent Select Committee on Intelligence: Central Intelligence Agency",
-    "rank": 1,
-    "side": "minority",
-    "title": "Ranking Member",
-    "parent": "HLIG"
-   },
-   {
-    "code": "HLIG06",
-    "name": "House Permanent Select Committee on Intelligence: National Intelligence Enterprise",
-    "rank": 4,
-    "side": "minority",
-    "parent": "HLIG"
-   }
-  ],
-  "ids": {
-   "lis": null,
-   "govtrack": 412739,
-   "opensecrets": "N00040597"
-  },
-  "contact": {
-   "url": "https://gomez.house.gov",
-   "phone": "202-225-6235",
-   "office": "506 Cannon House Office Building Washington DC 20515-0534",
-   "x": "RepJimmyGomez"
   }
  },
  {
@@ -19719,7 +19626,7 @@
    "url": "https://tran.house.gov",
    "phone": "202-225-2415",
    "office": "1127 Longworth House Office Building Washington DC 20515-0545",
-   "x": null
+   "x": "RepDerekTranCA"
   }
  },
  {
@@ -19891,7 +19798,7 @@
    "url": "https://min.house.gov",
    "phone": "202-225-5611",
    "office": "1034 Longworth House Office Building Washington DC 20515-0547",
-   "x": null
+   "x": "CongressMin"
   }
  },
  {
@@ -20216,7 +20123,7 @@
    {
     "code": "HSFA07",
     "name": "House Committee on Foreign Affairs: Western Hemisphere",
-    "rank": 3,
+    "rank": 4,
     "side": "minority",
     "parent": "HSFA"
    }
@@ -20594,100 +20501,6 @@
    "phone": "202-225-4676",
    "office": "1641 Longworth House Office Building Washington DC 20515-0603",
    "x": "RepJeffHurd"
-  }
- },
- {
-  "bioguide": "B000825",
-  "slug": "boebert-co-04",
-  "name": "Lauren Boebert",
-  "first": "Lauren",
-  "last": "Boebert",
-  "chamber": "house",
-  "state": "CO",
-  "district": 4,
-  "seat": "CO-04",
-  "party": "R",
-  "caucus": "R",
-  "label": "R-CO-04",
-  "title": "Rep.",
-  "voting": true,
-  "first_served": "2021-01-03",
-  "years_in_chamber": 6.0,
-  "term_end": "2027-01-03",
-  "senate_class": null,
-  "leadership": [],
-  "floor_leader": false,
-  "psc": null,
-  "election": {
-   "status": "up_for_reelection",
-   "detail": "",
-   "departing": false,
-   "up_in_2026": true,
-   "source": null,
-   "as_of": "2026-11-04"
-  },
-  "committees": [
-   {
-    "code": "HSII",
-    "name": "House Committee on Natural Resources",
-    "rank": 10,
-    "side": "majority"
-   },
-   {
-    "code": "HSGO",
-    "name": "House Committee on Oversight and Government Reform",
-    "rank": 18,
-    "side": "majority"
-   }
-  ],
-  "subcommittees": [
-   {
-    "code": "HSII15",
-    "name": "House Committee on Natural Resources: Oversight and Investigations",
-    "rank": 2,
-    "side": "majority",
-    "title": "Vice Chair",
-    "parent": "HSII"
-   },
-   {
-    "code": "HSII13",
-    "name": "House Committee on Natural Resources: Water, Wildlife and Fisheries",
-    "rank": 6,
-    "side": "majority",
-    "parent": "HSII"
-   },
-   {
-    "code": "HSGO16",
-    "name": "House Committee on Oversight and Government Reform: Delivering on Government Efficiency",
-    "rank": 6,
-    "side": "majority",
-    "parent": "HSGO"
-   },
-   {
-    "code": "HSGO05",
-    "name": "House Committee on Oversight and Government Reform: Economic Growth, Energy Policy, and Regulatory Affairs",
-    "rank": 6,
-    "side": "majority",
-    "parent": "HSGO"
-   },
-   {
-    "code": "HSGO33",
-    "name": "House Committee on Oversight and Government Reform: Federal Law Enforcement",
-    "rank": 6,
-    "side": "majority",
-    "parent": "HSGO"
-   }
-  ],
-  "ids": {
-   "lis": null,
-   "govtrack": 456805,
-   "opensecrets": "N00045974"
-  },
-  "contact": {
-   "url": "https://boebert.house.gov",
-   "phone": "202-225-4761",
-   "office": "1713 Longworth House Office Building Washington DC 20515-0604",
-   "x": "RepBoebert"
   }
  },
  {
@@ -21659,7 +21472,7 @@
    "url": "https://patronis.house.gov",
    "phone": "202-225-4136",
    "office": "2021 Rayburn House Office Building Washington DC 20515-0901",
-   "x": null
+   "x": "PatronisFL"
   }
  },
  {
@@ -22064,7 +21877,7 @@
    "url": "https://fine.house.gov",
    "phone": "202-225-2706",
    "office": "244 Cannon House Office Building Washington DC 20515-0906",
-   "x": null
+   "x": "RepFine"
   }
  },
  {
@@ -23456,8 +23269,8 @@
     "parent": "HSFA"
    },
    {
-    "code": "HSFA17",
-    "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
+    "code": "HSFA13",
+    "name": "House Committee on Foreign Affairs: Middle East and North Africa",
     "rank": 1,
     "side": "minority",
     "title": "Ranking Member",
@@ -23650,6 +23463,13 @@
     "side": "minority",
     "title": "Ranking Member",
     "parent": "HSAP"
+   },
+   {
+    "code": "HSFA17",
+    "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
+    "rank": 4,
+    "side": "minority",
+    "parent": "HSFA"
    }
   ],
   "ids": {
@@ -25039,7 +24859,14 @@
    "source": null,
    "as_of": "2026-11-04"
   },
-  "committees": [],
+  "committees": [
+   {
+    "code": "HSBA",
+    "name": "House Committee on Financial Services",
+    "rank": 24,
+    "side": "minority"
+   }
+  ],
   "subcommittees": [],
   "ids": {
    "lis": null,
@@ -25050,7 +24877,7 @@
    "url": "https://blair.house.gov/",
    "phone": "202-225-2939",
    "office": "468 Cannon House Office Building Washington DC 20515-1013",
-   "x": null
+   "x": "repevertonblair"
   }
  },
  {
@@ -25122,7 +24949,7 @@
    "url": "https://fuller.house.gov",
    "phone": "202-225-5211",
    "office": "2201 Rayburn House Office Building Washington DC 20515-1014",
-   "x": null
+   "x": "RepClayFuller"
   }
  },
  {
@@ -25990,6 +25817,14 @@
     "parent": "HSFA"
    },
    {
+    "code": "HSFA17",
+    "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
+    "rank": 1,
+    "side": "minority",
+    "title": "Ranking Member",
+    "parent": "HSFA"
+   },
+   {
     "code": "HSFA07",
     "name": "House Committee on Foreign Affairs: Western Hemisphere",
     "rank": 5,
@@ -26703,9 +26538,9 @@
   ],
   "subcommittees": [
    {
-    "code": "HSFA17",
-    "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
-    "rank": 3,
+    "code": "HSFA13",
+    "name": "House Committee on Foreign Affairs: Middle East and North Africa",
+    "rank": 6,
     "side": "minority",
     "parent": "HSFA"
    },
@@ -30050,7 +29885,7 @@
    {
     "code": "HSFA13",
     "name": "House Committee on Foreign Affairs: Middle East and North Africa",
-    "rank": 2,
+    "rank": 5,
     "side": "minority",
     "parent": "HSFA"
    }
@@ -32657,6 +32492,13 @@
     "parent": "HSAS"
    },
    {
+    "code": "HSFA07",
+    "name": "House Committee on Foreign Affairs: Western Hemisphere",
+    "rank": 7,
+    "side": "minority",
+    "parent": "HSFA"
+   },
+   {
     "code": "HSGO33",
     "name": "House Committee on Oversight and Government Reform: Federal Law Enforcement",
     "rank": 3,
@@ -33415,7 +33257,7 @@
   "title": "Rep.",
   "voting": true,
   "first_served": "2015-06-09",
-  "years_in_chamber": 11.5,
+  "years_in_chamber": 11.6,
   "term_end": "2027-01-03",
   "senate_class": null,
   "leadership": [],
@@ -34927,7 +34769,7 @@
    "url": "https://edwards.house.gov",
    "phone": "202-225-6401",
    "office": "1505 Longworth House Office Building Washington DC 20515-3311",
-   "x": "RepEdwards"
+   "x": "RepChuckEdwards"
   }
  },
  {
@@ -35695,6 +35537,20 @@
     "rank": 3,
     "side": "minority",
     "parent": "HSSM"
+   },
+   {
+    "code": "HSVR03",
+    "name": "House Committee on Veterans' Affairs: Health",
+    "rank": 5,
+    "side": "minority",
+    "parent": "HSVR"
+   },
+   {
+    "code": "HSVR11",
+    "name": "House Committee on Veterans' Affairs: Technology Modernization",
+    "rank": 2,
+    "side": "minority",
+    "parent": "HSVR"
    }
   ],
   "ids": {
@@ -36445,7 +36301,7 @@
    "url": "https://pou.house.gov",
    "phone": "202-225-5751",
    "office": "1007 Longworth House Office Building Washington DC 20515-3009",
-   "x": "caohouse"
+   "x": "RepNellie"
   }
  },
  {
@@ -36605,7 +36461,7 @@
    "url": "https://mejia.house.gov",
    "phone": "202-225-5034",
    "office": "1427 Longworth House Office Building Washington DC 20515-3011",
-   "x": null
+   "x": "RepAnalilia"
   }
  },
  {
@@ -36982,7 +36838,7 @@
    {
     "code": "HSFA07",
     "name": "House Committee on Foreign Affairs: Western Hemisphere",
-    "rank": 2,
+    "rank": 3,
     "side": "minority",
     "parent": "HSFA"
    },
@@ -38101,7 +37957,7 @@
    "url": "https://malliotakis.house.gov",
    "phone": "202-225-3371",
    "office": "1124 Longworth House Office Building Washington DC 20515-3211",
-   "x": "RepMalliotakis"
+   "x": "RepNicole"
   }
  },
  {
@@ -39853,7 +39709,7 @@
    "url": "https://rulli.house.gov",
    "phone": "202-225-5705",
    "office": "421 Cannon House Office Building Washington DC 20515-3506",
-   "x": null
+   "x": "repmichaelrulli"
   }
  },
  {
@@ -39958,7 +39814,7 @@
   "title": "Rep.",
   "voting": true,
   "first_served": "2016-06-09",
-  "years_in_chamber": 10.5,
+  "years_in_chamber": 10.6,
   "term_end": "2027-01-03",
   "senate_class": null,
   "leadership": [],
@@ -40033,7 +39889,7 @@
    "url": "https://davidson.house.gov",
    "phone": "202-225-6205",
    "office": "2113 Rayburn House Office Building Washington DC 20515-3508",
-   "x": "WarrenDavidson"
+   "x": "Rep_Davidson"
   }
  },
  {
@@ -40628,11 +40484,11 @@
   }
  },
  {
-  "bioguide": "H001082",
-  "slug": "hern-ok-01",
-  "name": "Kevin Hern",
-  "first": "Kevin",
-  "last": "Hern",
+  "bioguide": "T000493",
+  "slug": "tedford-ok-01",
+  "name": "Mark Tedford",
+  "first": "Mark",
+  "last": "Tedford",
   "chamber": "house",
   "state": "OK",
   "district": 1,
@@ -40642,57 +40498,33 @@
   "label": "R-OK-01",
   "title": "Rep.",
   "voting": true,
-  "first_served": "2018-11-13",
-  "years_in_chamber": 8.1,
+  "first_served": "2026-11-30",
+  "years_in_chamber": 0.1,
   "term_end": "2027-01-03",
   "senate_class": null,
-  "leadership": [
-   "House Republican Policy Committee Chair"
-  ],
+  "leadership": [],
   "floor_leader": false,
   "psc": null,
   "election": {
-   "status": "seeking_other_office",
-   "detail": "Running for U.S. Senate",
-   "departing": true,
+   "status": "up_for_reelection",
+   "detail": "",
+   "departing": false,
    "up_in_2026": true,
-   "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
+   "source": null,
    "as_of": "2026-11-04"
   },
-  "committees": [
-   {
-    "code": "HSWM",
-    "name": "House Committee on Ways and Means",
-    "rank": 10,
-    "side": "majority"
-   }
-  ],
-  "subcommittees": [
-   {
-    "code": "HSWM02",
-    "name": "House Committee on Ways and Means: Health",
-    "rank": 5,
-    "side": "majority",
-    "parent": "HSWM"
-   },
-   {
-    "code": "HSWM05",
-    "name": "House Committee on Ways and Means: Tax",
-    "rank": 4,
-    "side": "majority",
-    "parent": "HSWM"
-   }
-  ],
+  "committees": [],
+  "subcommittees": [],
   "ids": {
    "lis": null,
-   "govtrack": 412748,
-   "opensecrets": "N00040829"
+   "govtrack": 456789,
+   "opensecrets": null
   },
   "contact": {
-   "url": "https://hern.house.gov",
+   "url": null,
    "phone": "202-225-2211",
    "office": "171 Cannon House Office Building Washington DC 20515-3601",
-   "x": "repkevinhern"
+   "x": null
   }
  },
  {
@@ -41804,7 +41636,7 @@
    {
     "code": "HSFA17",
     "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
-    "rank": 4,
+    "rank": 3,
     "side": "minority",
     "parent": "HSFA"
    }
@@ -44653,7 +44485,7 @@
    "url": "https://vanepps.house.gov",
    "phone": "202-225-2811",
    "office": "2446 Rayburn House Office Building Washington DC 20515-4207",
-   "x": null
+   "x": "repvanepps"
   }
  },
  {
@@ -46422,7 +46254,7 @@
    "url": "https://menefee.house.gov",
    "phone": "202-225-3816",
    "office": "1318 Longworth House Office Building Washington DC 20515-4318",
-   "x": null
+   "x": "RepCDMenefee"
   }
  },
  {
@@ -47156,7 +46988,7 @@
    "url": "https://cloud.house.gov",
    "phone": "202-225-7742",
    "office": "304 Cannon House Office Building Washington DC 20515-4327",
-   "x": "RepCloudTX"
+   "x": "RepMichaelCloud"
   }
  },
  {
@@ -48045,7 +47877,7 @@
    "url": "https://hunt.house.gov",
    "phone": "202-225-5646",
    "office": "1520 Longworth House Office Building Washington DC 20515-0001",
-   "x": "RepWesleyHunt"
+   "x": "RepWPH"
   }
  },
  {
@@ -49413,7 +49245,7 @@
    "url": "https://walkinshaw.house.gov",
    "phone": "202-225-1492",
    "office": "2265 Rayburn House Office Building Washington DC 20515-4611",
-   "x": null
+   "x": "Rep_Walkinshaw"
   }
  },
  {
@@ -50513,6 +50345,13 @@
     "rank": 3,
     "side": "minority",
     "parent": "HSAP"
+   },
+   {
+    "code": "HSFA16",
+    "name": "House Committee on Foreign Affairs: Africa",
+    "rank": 5,
+    "side": "minority",
+    "parent": "HSFA"
    }
   ],
   "ids": {

@@ -2,7 +2,7 @@
 
 Representative for CA-36 · 12 years in the House · House Democratic Caucus Vice Chair
 
-**Priority tier B** · leverage score 68 (rank 48 of 439 in the House) · supports 6 of 20 caucus bills in their chamber
+**Priority tier B** · leverage score 68 (rank 46 of 437 in the House) · supports 6 of 20 caucus bills in their chamber
 
 **Committees:** Foreign Affairs; Judiciary
 
@@ -70,4 +70,4 @@ Representative for CA-36 · 12 years in the House · House Democratic Caucus Vic
 - Bill sponsors, cosponsors and status: govinfo BILLSTATUS (links on each bill above)
 - Caucus goals and roster: [problemsolverscaucus.house.gov](https://problemsolverscaucus.house.gov/)
 
-_Generated 2026-12-25 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
+_Generated 2026-12-28 by `scripts/build_insights.py`. Priorities rank the options; they are not predictions._
